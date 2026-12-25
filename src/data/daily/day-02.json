@@ -1,0 +1,912 @@
+{
+  "id": 2,
+  "series": "Daily Korean",
+  "lesson_number": "02",
+  "level": "Beginner",
+  "title": "Level 1: Hangul foundations — consonants and vowels",
+  "estimated_duration": "Approx. 15–20 minutes (the complete pronunciation reference is extra, for later review)",
+  "todays_goal": "Understand how the main Korean consonants and vowels are actually produced—not just memorize their approximate sounds. We will strengthen the foundations before moving on to more syllables and grammar.",
+  "important_rule": "Bangla and English spellings below are pronunciation guides, not exact equivalents. Korean has sounds that do not exist in either language.",
+  "quick_revision_from_lesson_01": {
+    "facts": [
+      "Korean is written using Hangul (한글).",
+      "Letters are arranged into syllable blocks.",
+      "The letter ㅇ is silent at the beginning of a syllable, but represents an ng sound at the end."
+    ],
+    "example": "In 아, the ㅇ is silent and the vowel ㅏ is pronounced."
+  },
+  "eight_important_consonants": {
+    "table": [
+      {
+        "letter": "ㄱ",
+        "korean_name": "기역 (giyeok)",
+        "main_sound": "Unaspirated k; sometimes g-like",
+        "bangla_approximation": "ক/গ মাঝামাঝি"
+      },
+      {
+        "letter": "ㄴ",
+        "korean_name": "니은 (nieun)",
+        "main_sound": "n",
+        "bangla_approximation": "ন"
+      },
+      {
+        "letter": "ㄷ",
+        "korean_name": "디귿 (digeut)",
+        "main_sound": "Unaspirated t; sometimes d-like",
+        "bangla_approximation": "ত/দ মাঝামাঝি"
+      },
+      {
+        "letter": "ㄹ",
+        "korean_name": "리을 (rieul)",
+        "main_sound": "Quick tongue tap; sometimes l",
+        "bangla_approximation": "অবস্থানভেদে র/ল"
+      },
+      {
+        "letter": "ㅁ",
+        "korean_name": "미음 (mieum)",
+        "main_sound": "m",
+        "bangla_approximation": "ম"
+      },
+      {
+        "letter": "ㅂ",
+        "korean_name": "비읍 (bieup)",
+        "main_sound": "Unaspirated p; sometimes b-like",
+        "bangla_approximation": "প/ব মাঝামাঝি"
+      },
+      {
+        "letter": "ㅅ",
+        "korean_name": "시옷 (siot)",
+        "main_sound": "s; sometimes sh-like",
+        "bangla_approximation": "স/শ-এর কাছাকাছি"
+      },
+      {
+        "letter": "ㅇ",
+        "korean_name": "이응 (ieung)",
+        "main_sound": "Silent initially; ng finally",
+        "bangla_approximation": "শুরুতে নীরব, শেষে ঙ"
+      }
+    ],
+    "mouth_movements": [
+      {
+        "letters": "ㄱ",
+        "focus": "back of the tongue",
+        "instruction": "Raise the back of your tongue toward the soft area at the back of your mouth. Close briefly, then release gently. Do not produce a strong burst of air."
+      },
+      {
+        "letters": "ㄴ and ㄷ",
+        "focus": "tongue tip",
+        "instruction": "Put your tongue tip near the raised ridge just behind your upper front teeth. For ㄴ, let air pass through your nose. For ㄷ, briefly stop the airflow and release."
+      },
+      {
+        "letters": "ㅁ and ㅂ",
+        "focus": "both lips",
+        "instruction": "Bring your lips together. For ㅁ, send the sound through your nose. For ㅂ, stop the air briefly and release without a strong puff."
+      },
+      {
+        "letters": "ㄹ",
+        "focus": "a quick tongue tap",
+        "instruction": "Between vowels, tap your tongue tip against the ridge behind your upper teeth very briefly. Do not roll it like a strongly trilled Spanish or Bengali-style r."
+      },
+      {
+        "letters": "ㅅ",
+        "focus": "narrow airflow",
+        "instruction": "Keep your tongue close to the ridge behind your upper teeth and let air pass through a narrow gap. Before ㅣ and certain y-glide vowels, it becomes softer and more sh-like."
+      }
+    ],
+    "extra_attention": [
+      {
+        "letters": "ㄱ, ㄷ and ㅂ",
+        "rule": "They are Korean plain consonants, not simply Bangla গ, দ and ব. At the beginning of a word, they are generally unaspirated to lightly aspirated and often sound closer to k, t and p without a strong burst of air. Between voiced sounds, they can become more voiced. This is why Korean ㄱ is sometimes written as g and sometimes sounds closer to k—it is one Korean consonant, not two separate letters."
+      },
+      {
+        "letters": "ㄹ",
+        "rule": "Changes with its position: between vowels it is a quick tap, approximately [ɾ]; at the end of a syllable it is generally an l-like sound [l]."
+      },
+      {
+        "letters": "ㅇ",
+        "rule": "Has two jobs: silent at the beginning, ng at the end (like the ending sound in the English word 'sing')."
+      }
+    ]
+  },
+  "six_essential_vowels": {
+    "table": [
+      {
+        "letter": "ㅏ",
+        "romanization": "a",
+        "sound_guide": "[a]",
+        "bangla_approximation": "আ"
+      },
+      {
+        "letter": "ㅓ",
+        "romanization": "eo",
+        "sound_guide": "[ʌ]",
+        "bangla_approximation": "অ-এর কাছাকাছি"
+      },
+      {
+        "letter": "ㅗ",
+        "romanization": "o",
+        "sound_guide": "[o]",
+        "bangla_approximation": "ও"
+      },
+      {
+        "letter": "ㅜ",
+        "romanization": "u",
+        "sound_guide": "[u]",
+        "bangla_approximation": "উ"
+      },
+      {
+        "letter": "ㅡ",
+        "romanization": "eu",
+        "sound_guide": "[ɯ]",
+        "bangla_approximation": "সরাসরি বাংলা সমতুল্য নেই"
+      },
+      {
+        "letter": "ㅣ",
+        "romanization": "i",
+        "sound_guide": "[i]",
+        "bangla_approximation": "ই"
+      }
+    ],
+    "mouth_positions": [
+      {
+        "letter": "ㅏ",
+        "sound_guide": "[a]",
+        "instruction": "Open your mouth comfortably. Keep your tongue low. It is close to Bangla আ."
+      },
+      {
+        "letter": "ㅓ",
+        "sound_guide": "[ʌ]",
+        "instruction": "Open your mouth less than for ㅏ. Keep your lips relaxed and unrounded. English 'uh' is a rough guide, not an exact match."
+      },
+      {
+        "letter": "ㅗ",
+        "sound_guide": "[o]",
+        "instruction": "Round your lips into a small opening. Keep your tongue toward the back of your mouth."
+      },
+      {
+        "letter": "ㅜ",
+        "sound_guide": "[u]",
+        "instruction": "Round your lips more tightly and raise the back of your tongue. Similar to Bangla উ."
+      },
+      {
+        "letter": "ㅡ",
+        "sound_guide": "[ɯ]",
+        "instruction": "Keep your tongue high and toward the back, like the position for ㅜ, but do not round your lips. This sound has no exact Bangla equivalent."
+      },
+      {
+        "letter": "ㅣ",
+        "sound_guide": "[i]",
+        "instruction": "Raise the front of your tongue and spread your lips slightly. Similar to Bangla ই."
+      }
+    ],
+    "key_contrasts": [
+      {
+        "contrast": "ㅓ versus ㅗ",
+        "details": [
+          {
+            "letter": "ㅓ",
+            "shape": "Unrounded",
+            "description": "Mouth relatively open; lips relaxed."
+          },
+          {
+            "letter": "ㅗ",
+            "shape": "Rounded",
+            "description": "Lips form a small round opening."
+          }
+        ],
+        "note": "Do not pronounce both as Bangla ও. The lip shape is an important difference."
+      },
+      {
+        "contrast": "ㅜ versus ㅡ",
+        "details": [
+          {
+            "letter": "ㅜ",
+            "shape": "Rounded lips",
+            "description": "High back tongue."
+          },
+          {
+            "letter": "ㅡ",
+            "shape": "Flat lips",
+            "description": "High back tongue."
+          }
+        ],
+        "note": "Try saying Bangla উ, then keep your tongue in a similar high-back position while relaxing your lips. That helps you approach ㅡ."
+      }
+    ]
+  },
+  "complete_pronunciation_reference": {
+    "how_to_use": "Reference section: do not memorize it all today. Korean in [square brackets] shows how a word is actually pronounced.",
+    "terms": {
+      "initial": "The consonant at the start of a word.",
+      "between_voiced_sounds": "Between vowels, or after ㄴ, ㄹ, ㅁ, ㅇ and before a vowel.",
+      "batchim": "A final consonant at the bottom of a syllable block."
+    },
+    "plain_consonants": [
+      {
+        "letter": "ㄱ",
+        "name": "기역 (giyeok)",
+        "bangla": "ক/গ",
+        "rules": [
+          {
+            "position": "Initial",
+            "sound": "k (soft, little air)",
+            "examples": ["가구 [가구] gagu: first ㄱ sounds k-like"]
+          },
+          {
+            "position": "Between voiced sounds",
+            "sound": "g",
+            "examples": [
+              "아기 [아기] agi (baby)",
+              "가구 [가구]: second ㄱ sounds g-like"
+            ]
+          },
+          {
+            "position": "Batchim",
+            "sound": "unreleased k",
+            "examples": ["국 [국] guk (soup)"]
+          },
+          {
+            "position": "Sound changes",
+            "sound": "ㄲ, ㅇ or ㅋ",
+            "examples": [
+              "학교 [학꾜] (school)",
+              "국물 [궁물] (broth)",
+              "축하 [추카] (congratulation)"
+            ]
+          }
+        ]
+      },
+      {
+        "letter": "ㄴ",
+        "name": "니은 (nieun)",
+        "bangla": "ন",
+        "rules": [
+          {
+            "position": "Initial, middle, batchim",
+            "sound": "n",
+            "examples": ["나 [나] (I)", "눈 [눈] (eye; snow)"]
+          },
+          {
+            "position": "Next to ㄹ (usual rule)",
+            "sound": "l",
+            "examples": ["신라 [실라] (Silla)", "설날 [설랄] (Lunar New Year)"]
+          }
+        ]
+      },
+      {
+        "letter": "ㄷ",
+        "name": "디귿 (digeut)",
+        "bangla": "ত/দ",
+        "rules": [
+          {
+            "position": "Initial",
+            "sound": "t (soft, little air)",
+            "examples": ["다리 [다리] (leg; bridge)"]
+          },
+          {
+            "position": "Between voiced sounds",
+            "sound": "d",
+            "examples": ["바다 [바다] (sea)"]
+          },
+          {
+            "position": "Batchim",
+            "sound": "unreleased t",
+            "examples": ["곧 [곧] (soon)"]
+          },
+          {
+            "position": "Sound changes",
+            "sound": "ㄸ, ㄴ, ㅌ or ㅈ",
+            "examples": [
+              "식당 [식땅] (restaurant)",
+              "닫는 [단는] (closing)",
+              "맏형 [마텽] (eldest brother)",
+              "굳이 [구지] (insistently)"
+            ]
+          }
+        ]
+      },
+      {
+        "letter": "ㄹ",
+        "name": "리을 (rieul)",
+        "bangla": "র/ল",
+        "rules": [
+          {
+            "position": "Between vowels",
+            "sound": "quick tap r",
+            "examples": ["나라 [나라] (country)"]
+          },
+          {
+            "position": "Batchim",
+            "sound": "l",
+            "examples": ["물 [물] (water)"]
+          },
+          {
+            "position": "Double ㄹㄹ",
+            "sound": "long l",
+            "examples": ["빨리 [빨리] (quickly)"]
+          },
+          {
+            "position": "Initial (mostly loanwords)",
+            "sound": "tap r",
+            "examples": ["라면 [라면] (ramyeon)"]
+          },
+          {
+            "position": "After ㅁ or ㅇ",
+            "sound": "n",
+            "examples": ["종로 [종노] (Jongno)"]
+          }
+        ]
+      },
+      {
+        "letter": "ㅁ",
+        "name": "미음 (mieum)",
+        "bangla": "ম",
+        "rules": [
+          {
+            "position": "All positions",
+            "sound": "m",
+            "examples": [
+              "마음 [마음] (heart, mind)",
+              "밤 [밤] (night; chestnut)"
+            ]
+          }
+        ]
+      },
+      {
+        "letter": "ㅂ",
+        "name": "비읍 (bieup)",
+        "bangla": "প/ব",
+        "rules": [
+          {
+            "position": "Initial",
+            "sound": "p (soft, little air)",
+            "examples": ["바지 [바지] (trousers)"]
+          },
+          {
+            "position": "Between voiced sounds",
+            "sound": "b",
+            "examples": ["아버지 [아버지] (father)"]
+          },
+          {
+            "position": "Batchim",
+            "sound": "unreleased p",
+            "examples": ["밥 [밥] (rice; meal)"]
+          },
+          {
+            "position": "Sound changes",
+            "sound": "ㅃ, ㅁ or ㅍ",
+            "examples": [
+              "학비 [학삐] (tuition)",
+              "입니다 [임니다] (is)",
+              "입학 [이팍] (school admission)"
+            ]
+          }
+        ]
+      },
+      {
+        "letter": "ㅅ",
+        "name": "시옷 (siot)",
+        "bangla": "স/শ",
+        "rules": [
+          {
+            "position": "Before most vowels",
+            "sound": "s",
+            "examples": ["사람 [사람] (person)"]
+          },
+          {
+            "position": "Before ㅣ, ㅑ, ㅕ, ㅛ, ㅠ, ㅟ",
+            "sound": "sh-like",
+            "examples": ["시 [시] (poem; o'clock)", "샤워 [샤워] (shower)"]
+          },
+          {
+            "position": "Batchim",
+            "sound": "unreleased t",
+            "examples": ["옷 [옫] (clothes)"]
+          },
+          {
+            "position": "Before a vowel ending or particle",
+            "sound": "s moves to the next syllable",
+            "examples": ["옷이 [오시]"]
+          },
+          {
+            "position": "After a ㄱ, ㄷ or ㅂ batchim sound",
+            "sound": "ㅆ",
+            "examples": ["학생 [학쌩] (student)"]
+          }
+        ]
+      },
+      {
+        "letter": "ㅇ",
+        "name": "이응 (ieung)",
+        "bangla": "নীরব / ঙ",
+        "rules": [
+          {
+            "position": "Initial",
+            "sound": "silent",
+            "examples": ["아이 [아이] (child)"]
+          },
+          {
+            "position": "Batchim",
+            "sound": "ng",
+            "examples": ["방 [방] (room)"]
+          }
+        ]
+      },
+      {
+        "letter": "ㅈ",
+        "name": "지읒 (jieut)",
+        "bangla": "চ/জ",
+        "rules": [
+          {
+            "position": "Initial",
+            "sound": "soft ch",
+            "examples": ["자 [자] (ruler)"]
+          },
+          {
+            "position": "Between voiced sounds",
+            "sound": "j",
+            "examples": ["아주 [아주] (very)"]
+          },
+          {
+            "position": "Batchim",
+            "sound": "unreleased t",
+            "examples": ["낮 [낟] (daytime)"]
+          },
+          {
+            "position": "Sound changes",
+            "sound": "ㅉ or ㅊ",
+            "examples": ["맥주 [맥쭈] (beer)", "좋지 [조치] (good, right?)"]
+          }
+        ]
+      },
+      {
+        "letter": "ㅎ",
+        "name": "히읗 (hieut)",
+        "bangla": "হ",
+        "rules": [
+          {
+            "position": "Initial",
+            "sound": "h",
+            "examples": ["하늘 [하늘] (sky)"]
+          },
+          {
+            "position": "Between voiced sounds",
+            "sound": "often weak in natural speech",
+            "examples": ["전화 (telephone): often sounds like [저놔]"]
+          },
+          {
+            "position": "Batchim before a vowel ending",
+            "sound": "silent",
+            "examples": ["좋아 [조아] (is good)"]
+          },
+          {
+            "position": "With ㄱ, ㄷ, ㅈ",
+            "sound": "makes ㅋ, ㅌ, ㅊ",
+            "examples": ["좋고 [조코]", "좋다 [조타]", "좋지 [조치]"]
+          },
+          {
+            "position": "Batchim before ㄴ",
+            "sound": "n",
+            "examples": ["놓는 [논는] (putting)"]
+          }
+        ]
+      }
+    ],
+    "aspirated_consonants": {
+      "rule": "Release with a clear puff of air. They do not become voiced between vowels.",
+      "letters": [
+        {
+          "letter": "ㅊ",
+          "name": "치읓 (chieut)",
+          "sound": "ch with air",
+          "bangla": "ছ",
+          "batchim": "t",
+          "examples": ["차 [차] (tea; car)", "꽃 [꼳] (flower)"]
+        },
+        {
+          "letter": "ㅋ",
+          "name": "키읔 (kieuk)",
+          "sound": "k with air",
+          "bangla": "খ",
+          "batchim": "k",
+          "examples": ["코 [코] (nose)", "부엌 [부억] (kitchen)"]
+        },
+        {
+          "letter": "ㅌ",
+          "name": "티읕 (tieut)",
+          "sound": "t with air",
+          "bangla": "থ",
+          "batchim": "t",
+          "examples": [
+            "타다 [타다] (to ride)",
+            "밑 [믿] (bottom)",
+            "같이 [가치] (together)"
+          ]
+        },
+        {
+          "letter": "ㅍ",
+          "name": "피읖 (pieup)",
+          "sound": "p with air (not f)",
+          "bangla": "প + জোরে বাতাস (ইংরেজি f নয়)",
+          "batchim": "p",
+          "examples": [
+            "포도 [포도] (grape)",
+            "앞 [압] (front)",
+            "앞에 [아페] (in front)"
+          ]
+        }
+      ]
+    },
+    "tense_consonants": {
+      "rule": "Tighten the throat and mouth, then release sharply with almost no air. Bangla doubled letters are only a rough guide.",
+      "letters": [
+        {
+          "letter": "ㄲ",
+          "name": "쌍기역 (ssang-giyeok)",
+          "sound": "kk",
+          "bangla": "ক্ক",
+          "batchim": "k",
+          "examples": ["까치 [까치] (magpie)", "밖 [박] (outside)"]
+        },
+        {
+          "letter": "ㄸ",
+          "name": "쌍디귿 (ssang-digeut)",
+          "sound": "tt",
+          "bangla": "ত্ত",
+          "batchim": "not used",
+          "examples": ["딸 [딸] (daughter)"]
+        },
+        {
+          "letter": "ㅃ",
+          "name": "쌍비읍 (ssang-bieup)",
+          "sound": "pp",
+          "bangla": "প্প",
+          "batchim": "not used",
+          "examples": ["빵 [빵] (bread)"]
+        },
+        {
+          "letter": "ㅆ",
+          "name": "쌍시옷 (ssang-siot)",
+          "sound": "tense ss",
+          "bangla": "স্স",
+          "batchim": "t",
+          "examples": ["쌀 [쌀] (uncooked rice)", "있다 [읻따] (to exist)"]
+        },
+        {
+          "letter": "ㅉ",
+          "name": "쌍지읒 (ssang-jieut)",
+          "sound": "jj",
+          "bangla": "চ্চ",
+          "batchim": "not used",
+          "examples": ["짜다 [짜다] (salty)"]
+        }
+      ]
+    },
+    "all_21_vowels": {
+      "basic_and_front": [
+        {
+          "letter": "ㅏ",
+          "sound": "a",
+          "bangla": "আ",
+          "example": "아이 (child)"
+        },
+        {
+          "letter": "ㅓ",
+          "sound": "eo",
+          "bangla": "অ-এর কাছাকাছি",
+          "example": "어머니 (mother)"
+        },
+        {
+          "letter": "ㅗ",
+          "sound": "o",
+          "bangla": "ও",
+          "example": "오이 (cucumber)"
+        },
+        {
+          "letter": "ㅜ",
+          "sound": "u",
+          "bangla": "উ",
+          "example": "우산 (umbrella)"
+        },
+        {
+          "letter": "ㅡ",
+          "sound": "eu",
+          "bangla": "সমতুল্য নেই",
+          "example": "그 (that)"
+        },
+        {
+          "letter": "ㅣ",
+          "sound": "i",
+          "bangla": "ই",
+          "example": "이 (tooth)"
+        },
+        {
+          "letter": "ㅐ",
+          "sound": "ae",
+          "bangla": "এ (একটু বেশি খোলা)",
+          "example": "개 (dog)"
+        },
+        { "letter": "ㅔ", "sound": "e", "bangla": "এ", "example": "게 (crab)" }
+      ],
+      "y_vowels": [
+        {
+          "letter": "ㅑ",
+          "sound": "ya",
+          "bangla": "ইয়া",
+          "example": "야구 (baseball)"
+        },
+        {
+          "letter": "ㅕ",
+          "sound": "yeo",
+          "bangla": "ইয়-অ",
+          "example": "여자 (woman)"
+        },
+        {
+          "letter": "ㅛ",
+          "sound": "yo",
+          "bangla": "ইয়ো",
+          "example": "요리 (cooking)"
+        },
+        {
+          "letter": "ㅠ",
+          "sound": "yu",
+          "bangla": "ইউ",
+          "example": "우유 (milk)"
+        },
+        {
+          "letter": "ㅒ",
+          "sound": "yae",
+          "bangla": "ইয়ে",
+          "example": "얘기 (talk)"
+        },
+        {
+          "letter": "ㅖ",
+          "sound": "ye",
+          "bangla": "ইয়ে",
+          "example": "예 (yes)"
+        }
+      ],
+      "w_vowels_and_ui": [
+        {
+          "letter": "ㅘ",
+          "sound": "wa",
+          "bangla": "ওয়া",
+          "example": "과자 (snack)"
+        },
+        {
+          "letter": "ㅙ",
+          "sound": "wae",
+          "bangla": "ওয়ে",
+          "example": "왜 (why)"
+        },
+        {
+          "letter": "ㅚ",
+          "sound": "oe, usually said we",
+          "bangla": "ওয়ে",
+          "example": "외국 (foreign country)"
+        },
+        {
+          "letter": "ㅝ",
+          "sound": "wo",
+          "bangla": "ওয়-অ",
+          "example": "원 (won)"
+        },
+        {
+          "letter": "ㅞ",
+          "sound": "we",
+          "bangla": "ওয়ে",
+          "example": "웨이터 (waiter)"
+        },
+        {
+          "letter": "ㅟ",
+          "sound": "wi",
+          "bangla": "উই",
+          "example": "귀 (ear)"
+        },
+        {
+          "letter": "ㅢ",
+          "sound": "ui",
+          "bangla": "ㅡ থেকে দ্রুত ই",
+          "example": "의사 (doctor)"
+        }
+      ],
+      "special_rules": [
+        "ㅐ and ㅔ sound almost the same for most speakers today. Learn the difference mainly through spelling.",
+        "ㅙ, ㅚ and ㅞ also sound almost the same in everyday speech.",
+        "ㅖ can sound like [ㅔ] after most consonants: 시계 [시계/시게] (clock).",
+        "ㅢ at the start of a word is [ㅢ]: 의사. Later in a word it may be [ㅣ]: 회의 [회의/회이] (meeting).",
+        "The possessive particle 의 is usually said [에]: 나의 [나에] (my).",
+        "After a consonant, ㅢ is said [ㅣ]: 희망 [히망] (hope)."
+      ]
+    },
+    "batchim_seven_sounds": [
+      { "sound": "[ㄱ] k", "written_as": ["ㄱ", "ㅋ", "ㄲ"] },
+      { "sound": "[ㄴ] n", "written_as": ["ㄴ"] },
+      {
+        "sound": "[ㄷ] t",
+        "written_as": ["ㄷ", "ㅌ", "ㅅ", "ㅆ", "ㅈ", "ㅊ", "ㅎ"]
+      },
+      { "sound": "[ㄹ] l", "written_as": ["ㄹ"] },
+      { "sound": "[ㅁ] m", "written_as": ["ㅁ"] },
+      { "sound": "[ㅂ] p", "written_as": ["ㅂ", "ㅍ"] },
+      { "sound": "[ㅇ] ng", "written_as": ["ㅇ"] }
+    ],
+    "double_batchim": {
+      "rule": "Before a consonant or at the end of a word, usually only one of the two is pronounced.",
+      "list": [
+        { "letters": "ㄳ", "sound": "ㄱ", "example": "몫 [목] (share)" },
+        { "letters": "ㄵ", "sound": "ㄴ", "example": "앉다 [안따] (to sit)" },
+        {
+          "letters": "ㄶ",
+          "sound": "ㄴ",
+          "example": "많다 [만타] (to be many)"
+        },
+        {
+          "letters": "ㄺ",
+          "sound": "usually ㄱ",
+          "example": "닭 [닥] (chicken); but 읽고 [일꼬]"
+        },
+        { "letters": "ㄻ", "sound": "ㅁ", "example": "삶 [삼] (life)" },
+        {
+          "letters": "ㄼ",
+          "sound": "usually ㄹ",
+          "example": "여덟 [여덜] (eight); but 밟다 [밥따]"
+        },
+        {
+          "letters": "ㄽ",
+          "sound": "ㄹ",
+          "example": "외곬 [외골] (single track)"
+        },
+        { "letters": "ㄾ", "sound": "ㄹ", "example": "핥다 [할따] (to lick)" },
+        {
+          "letters": "ㄿ",
+          "sound": "ㅂ",
+          "example": "읊다 [읍따] (to recite)"
+        },
+        {
+          "letters": "ㅀ",
+          "sound": "ㄹ",
+          "example": "싫다 [실타] (to dislike)"
+        },
+        { "letters": "ㅄ", "sound": "ㅂ", "example": "값 [갑] (price)" }
+      ]
+    },
+    "main_sound_change_rules": [
+      {
+        "rule": "Linking",
+        "explanation": "A batchim usually moves into a following silent ㅇ (the ㅇ batchim itself stays).",
+        "examples": ["음악 [으막] (music)", "한국어 [한구거] (Korean language)"]
+      },
+      {
+        "rule": "Nasalization",
+        "explanation": "Before ㄴ or ㅁ: k → ng, t → n, p → m.",
+        "examples": ["국물 [궁물]", "닫는 [단는]", "입니다 [임니다]"]
+      },
+      {
+        "rule": "ㄴ and ㄹ assimilation",
+        "explanation": "ㄴ next to ㄹ usually becomes ㄹ. Some compound words are exceptions.",
+        "examples": ["연락 [열락] (contact)"]
+      },
+      {
+        "rule": "Tensing",
+        "explanation": "After a k, t or p batchim sound, ㄱ ㄷ ㅂ ㅅ ㅈ become ㄲ ㄸ ㅃ ㅆ ㅉ.",
+        "examples": ["학교 [학꾜]", "식당 [식땅]"]
+      },
+      {
+        "rule": "Aspiration",
+        "explanation": "ㅎ combines with ㄱ ㄷ ㅂ ㅈ to make ㅋ ㅌ ㅍ ㅊ.",
+        "examples": ["축하 [추카]", "입학 [이팍]"]
+      },
+      {
+        "rule": "Palatalization",
+        "explanation": "ㄷ or ㅌ batchim before a grammatical 이 becomes ㅈ or ㅊ.",
+        "examples": ["해돋이 [해도지] (sunrise)", "같이 [가치]"]
+      }
+    ]
+  },
+  "guided_reading_practice": {
+    "vowel_practice": [
+      { "korean": "아", "romanization": "a", "bangla_guide": "আ" },
+      { "korean": "어", "romanization": "eo", "bangla_guide": "অ-এর কাছাকাছি" },
+      { "korean": "오", "romanization": "o", "bangla_guide": "ও" },
+      { "korean": "우", "romanization": "u", "bangla_guide": "উ" },
+      {
+        "korean": "으",
+        "romanization": "eu",
+        "bangla_guide": "বাংলা সমতুল্য নেই"
+      },
+      { "korean": "이", "romanization": "i", "bangla_guide": "ই" }
+    ],
+    "consonant_practice": [
+      { "korean": "가", "notice": "ㄱ" },
+      { "korean": "나", "notice": "ㄴ" },
+      { "korean": "다", "notice": "ㄷ" },
+      { "korean": "라", "notice": "ㄹ" },
+      { "korean": "마", "notice": "ㅁ" },
+      { "korean": "바", "notice": "ㅂ" },
+      { "korean": "사", "notice": "ㅅ" }
+    ],
+    "sequence": "가 → 나 → 다 → 라 → 마 → 바 → 사",
+    "tip": "Do not add an extra vowel after the consonant. For example, ㄴ in 나 should flow directly into ㅏ."
+  },
+  "vocabulary_revision": [
+    {
+      "korean": "나무",
+      "romanization": "namu",
+      "bangla": "গাছ",
+      "english": "Tree"
+    },
+    {
+      "korean": "바다",
+      "romanization": "bada",
+      "bangla": "সমুদ্র",
+      "english": "Sea"
+    },
+    {
+      "korean": "사람",
+      "romanization": "saram",
+      "bangla": "মানুষ",
+      "english": "Person"
+    },
+    {
+      "korean": "오이",
+      "romanization": "oi",
+      "bangla": "শসা",
+      "english": "Cucumber"
+    }
+  ],
+  "vocabulary_note": "Notice that the Romanization 'bada' does not mean you should force a fully voiced Bangla ব sound. Listen for the gentle, soft Korean ㅂ.",
+  "speaking_drill_5_minutes": [
+    "Say the six vowels in order five times.",
+    "Say ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ, ㅅ slowly.",
+    "Repeat the two vowel contrasts: ㅓ–ㅗ and ㅜ–ㅡ.",
+    "Read the four vocabulary words from Hangul, then check their Romanization.",
+    "Record yourself once. Listen for whether you are rounding your lips correctly."
+  ],
+  "mini_quiz": [
+    {
+      "question": "Which Korean consonant represents an m-like nasal sound?",
+      "options": ["ㄱ", "ㅁ", "ㄷ", "ㅅ"]
+    },
+    {
+      "question": "What happens to ㄹ between two vowels?",
+      "options": [
+        "It becomes a strong rolled r",
+        "It is usually a quick tongue tap",
+        "It becomes silent",
+        "It always sounds like ng"
+      ]
+    },
+    {
+      "question": "Which vowel has rounded lips and a high back tongue?",
+      "options": ["ㅡ", "ㅣ", "ㅜ", "ㅏ"]
+    },
+    {
+      "question": "What is the main difference between ㅜ and ㅡ?",
+      "options": [
+        "One is nasal",
+        "One is longer",
+        "Lip rounding",
+        "One is a consonant"
+      ]
+    },
+    {
+      "question": "What does ㅇ do at the beginning of a syllable?",
+      "options": [
+        "Makes an ng sound",
+        "Makes an m sound",
+        "It is silent",
+        "Makes an h sound"
+      ]
+    }
+  ],
+  "todays_recap": [
+    "Recognize and explain the first eight consonants.",
+    "Understand why ㄱ, ㄷ and ㅂ do not exactly match Bangla consonants.",
+    "Explain the two common sounds of ㄹ.",
+    "Recognize the six essential vowels.",
+    "Distinguish ㅓ from ㅗ and ㅜ from ㅡ.",
+    "Read the familiar syllables and vocabulary without immediately relying on Romanization."
+  ],
+  "next_lesson": "Lesson 03: We will deepen the remaining basic consonants (including aspirated and tense sounds), learn the remaining vowel contrasts, and begin comparing similar sounds carefully. We will not rush into complex grammar before these foundations are secure."
+}

@@ -1,0 +1,382 @@
+{
+  "id": 15,
+  "series": "Daily Korean",
+  "lesson_number": "15",
+  "level": "Beginner",
+  "title": "Location Particles 에 and 에서",
+  "subtitle": "আজকের পাঠ · Today's lesson",
+  "revision_from_lesson_12": [
+    "학교에 가요. — I go to school.",
+    "집에 가요. — I go home."
+  ],
+  "todays_goals": [
+    "I go to school.",
+    "I study at school.",
+    "I am at home.",
+    "I study at home."
+  ],
+  "main_difference": {
+    "e": {
+      "role": "Destination or location of existence",
+      "description": "Used with movement toward a place and with verbs such as 있어요 (to be located).",
+      "example": "학교에 가요. — I go to school. / আমি স্কুলে যাই।"
+    },
+    "eseo": {
+      "role": "Place where an action happens",
+      "description": "Used when an activity takes place at a location.",
+      "example": "학교에서 공부해요. — I study at school. / আমি স্কুলে পড়াশোনা করি।"
+    }
+  },
+  "e_going_to_a_place": {
+    "structure": "Place + 에 + movement verb",
+    "examples": [
+      {
+        "korean": "학교에 가요.",
+        "bangla_pronunciation": "হাক্ক্যো-এ গায়ো",
+        "english": "I go to school."
+      },
+      {
+        "korean": "집에 가요.",
+        "bangla_pronunciation": "চিব-এ গায়ো",
+        "english": "I go home."
+      },
+      {
+        "korean": "회사에 가요.",
+        "bangla_pronunciation": "হোয়ে-সা-এ গায়ো",
+        "english": "I go to the office."
+      },
+      {
+        "korean": "카페에 가요.",
+        "bangla_pronunciation": "কা-ফে-এ গায়ো",
+        "english": "I go to a café."
+      },
+      {
+        "korean": "병원에 가요.",
+        "bangla_pronunciation": "পিয়ং-ওন-এ গায়ো",
+        "english": "I go to the hospital."
+      }
+    ],
+    "more_examples": [
+      "친구가 집에 와요. — My friend comes home.",
+      "저는 도서관에 가요. — I go to the library.",
+      "내일 학교에 가요. — I go to school tomorrow."
+    ],
+    "new_movement_verbs": [
+      { "korean": "가요", "meaning": "Go" },
+      { "korean": "와요", "meaning": "Come" },
+      { "korean": "돌아가요", "meaning": "Return / go back" }
+    ]
+  },
+  "e_being_located_somewhere": {
+    "verbs": [
+      {
+        "dictionary_form": "있다",
+        "polite_form": "있어요",
+        "meaning": "To exist / be located"
+      },
+      {
+        "dictionary_form": "없다",
+        "polite_form": "없어요",
+        "meaning": "To not exist / not be present"
+      }
+    ],
+    "examples": [
+      {
+        "korean": "저는 집에 있어요.",
+        "english": "I am at home.",
+        "bangla": "আমি বাসায় আছি।"
+      },
+      {
+        "korean": "책이 가방에 있어요.",
+        "english": "The book is in the bag.",
+        "bangla": "বইটি ব্যাগে আছে।"
+      },
+      {
+        "korean": "친구가 학교에 있어요.",
+        "english": "My friend is at school.",
+        "bangla": "আমার বন্ধু স্কুলে আছে।"
+      }
+    ],
+    "it_vs_eop": [
+      "집에 있어요. — I am at home.",
+      "집에 없어요. — I am not at home.",
+      "가방에 책이 있어요. — There is a book in the bag.",
+      "가방에 책이 없어요. — There is no book in the bag.",
+      "시간이 없어요. — I don't have time. (বাংলা: আমার সময় নেই।)"
+    ]
+  },
+  "eseo_doing_an_activity": {
+    "structure": "Place + 에서 + action",
+    "examples": [
+      {
+        "korean": "학교에서 공부해요.",
+        "bangla_pronunciation": "হাক্ক্যো-এ-সঅ কংবুহেয়ো",
+        "english": "I study at school."
+      },
+      {
+        "korean": "집에서 쉬어요.",
+        "bangla_pronunciation": "চিব-এ-সঅ শুইয়ো",
+        "english": "I rest at home."
+      },
+      {
+        "korean": "식당에서 밥을 먹어요.",
+        "bangla_pronunciation": "শিক্তাং-এ-সঅ বাবুল মগঅয়ো",
+        "english": "I eat at a restaurant."
+      },
+      {
+        "korean": "도서관에서 책을 읽어요.",
+        "bangla_pronunciation": "তোসঅগওয়ান-এ-সঅ ছেগুল ইলগঅয়ো",
+        "english": "I read a book at the library."
+      },
+      {
+        "korean": "카페에서 커피를 마셔요.",
+        "bangla_pronunciation": "কাফে-এ-সঅ খপিরুল মাশয়ো",
+        "english": "I drink coffee at a café."
+      }
+    ],
+    "common_action_verbs": [
+      { "korean": "공부해요", "meaning": "Study" },
+      { "korean": "쉬어요", "meaning": "Rest" },
+      { "korean": "먹어요", "meaning": "Eat" },
+      { "korean": "마셔요", "meaning": "Drink" },
+      { "korean": "읽어요", "meaning": "Read" },
+      { "korean": "일해요", "meaning": "Work" },
+      { "korean": "만나요", "meaning": "Meet" },
+      { "korean": "운동해요", "meaning": "Exercise" }
+    ],
+    "more_examples": [
+      "공원에서 운동해요. — I exercise at the park.",
+      "회사에서 일해요. — I work at the office.",
+      "카페에서 친구를 만나요. — I meet a friend at a café.",
+      "집에서 한국어를 공부해요. — I study Korean at home."
+    ]
+  },
+  "most_important_comparison": {
+    "examples": [
+      {
+        "role": "Destination",
+        "korean": "학교에 가요.",
+        "english": "I go to school.",
+        "bangla": "আমি স্কুলে যাই।"
+      },
+      {
+        "role": "Action location",
+        "korean": "학교에서 공부해요.",
+        "english": "I study at school.",
+        "bangla": "আমি স্কুলে পড়াশোনা করি।"
+      },
+      {
+        "role": "Existence / location",
+        "korean": "학교에 있어요.",
+        "english": "I am at school.",
+        "bangla": "আমি স্কুলে আছি।"
+      }
+    ],
+    "common_mistake": {
+      "incorrect": "학교에 공부해요. ❌",
+      "correct": "학교에서 공부해요. ✅"
+    }
+  },
+  "eseo_from_a_place": {
+    "explanation": "에서 can also identify the starting point or origin of movement. 까지 means to / until.",
+    "examples": [
+      "한국에서 왔어요. — I came from Korea.",
+      "학교에서 집까지 가요. — I go from school to home.",
+      "집에서 출발해요. — I depart from home.",
+      "집에서 학교까지 가요. — I go from home to school."
+    ]
+  },
+  "questions_with_e_and_eseo": {
+    "table": [
+      { "korean": "어디에 가요?", "meaning": "Where are you going?" },
+      { "korean": "어디에 있어요?", "meaning": "Where are you located?" },
+      { "korean": "어디에서 공부해요?", "meaning": "Where do you study?" },
+      { "korean": "어디에서 먹어요?", "meaning": "Where do you eat?" },
+      { "korean": "어디에서 만나요?", "meaning": "Where shall we meet?" }
+    ],
+    "mini_conversation": [
+      {
+        "speaker": "Person A",
+        "korean": "어디에 가요?",
+        "english": "Where are you going?"
+      },
+      {
+        "speaker": "Person B",
+        "korean": "도서관에 가요.",
+        "english": "I'm going to the library."
+      },
+      {
+        "speaker": "Person A",
+        "korean": "도서관에서 뭐 해요?",
+        "english": "What do you do at the library?"
+      },
+      {
+        "speaker": "Person B",
+        "korean": "한국어를 공부해요.",
+        "english": "I study Korean."
+      }
+    ]
+  },
+  "new_vocabulary": [
+    {
+      "korean": "집",
+      "bangla_pronunciation": "চিপ",
+      "english": "Home",
+      "bangla": "বাড়ি"
+    },
+    {
+      "korean": "학교",
+      "bangla_pronunciation": "হাক্ক্যো",
+      "english": "School",
+      "bangla": "স্কুল"
+    },
+    {
+      "korean": "도서관",
+      "bangla_pronunciation": "তোসঅগওয়ান",
+      "english": "Library",
+      "bangla": "গ্রন্থাগার"
+    },
+    {
+      "korean": "식당",
+      "bangla_pronunciation": "শিক্তাং",
+      "english": "Restaurant",
+      "bangla": "রেস্তোরাঁ"
+    },
+    {
+      "korean": "카페",
+      "bangla_pronunciation": "কাফে",
+      "english": "Café",
+      "bangla": "ক্যাফে"
+    },
+    {
+      "korean": "회사",
+      "bangla_pronunciation": "হোয়ে-সা",
+      "english": "Company / office",
+      "bangla": "অফিস"
+    },
+    {
+      "korean": "병원",
+      "bangla_pronunciation": "পিয়ং-ওন",
+      "english": "Hospital",
+      "bangla": "হাসপাতাল"
+    },
+    {
+      "korean": "공원",
+      "bangla_pronunciation": "কং-ওন",
+      "english": "Park",
+      "bangla": "পার্ক"
+    },
+    {
+      "korean": "시장",
+      "bangla_pronunciation": "শিজাং",
+      "english": "Market",
+      "bangla": "বাজার"
+    },
+    {
+      "korean": "방",
+      "bangla_pronunciation": "পাং",
+      "english": "Room",
+      "bangla": "ঘর"
+    }
+  ],
+  "grammar_combination": {
+    "particles_plus_location": {
+      "korean": "저는 학교에서 한국어를 공부해요.",
+      "breakdown": [
+        "저는 = I (topic)",
+        "학교에서 = at school",
+        "한국어를 = Korean language (object)",
+        "공부해요 = study"
+      ],
+      "meaning": "I study Korean at school."
+    },
+    "negation_plus_location": [
+      "오늘 학교에 안 가요. — I am not going to school today.",
+      "오늘 카페에서 공부 안 해요. — I don't study at the café today."
+    ],
+    "questions_plus_location_plus_negation": [
+      "왜 집에 안 가요? — Why don't you go home?",
+      "어디에서 공부해요? — Where do you study?"
+    ]
+  },
+  "guided_practice": {
+    "prompts": [
+      "I go to school.",
+      "I study at school.",
+      "I am at home.",
+      "I eat at a restaurant.",
+      "My friend is at the library.",
+      "I don't go to the café today.",
+      "Where do you study Korean?",
+      "I came from Korea."
+    ],
+    "word_bank": [
+      "I = 저",
+      "friend = 친구",
+      "today = 오늘",
+      "Korean = 한국어",
+      "school = 학교",
+      "home = 집",
+      "restaurant = 식당",
+      "library = 도서관",
+      "go = 가요",
+      "study = 공부해요",
+      "eat = 먹어요",
+      "come = 와요"
+    ]
+  },
+  "quiz": [
+    {
+      "question": "Which sentence means “I go to school”?",
+      "options": ["학교에서 가요.", "학교에 가요.", "학교가 가요."]
+    },
+    {
+      "question": "Which particle fits: 학교___ 공부해요?",
+      "options": ["에", "에서", "을"]
+    },
+    {
+      "question": "How do you say “I am at home”?",
+      "options": ["집에서 있어요.", "집에 있어요.", "집을 있어요."]
+    },
+    {
+      "question": "Which sentence means “I eat at a restaurant”?",
+      "options": ["식당에 먹어요.", "식당에서 먹어요.", "식당을 먹어요."]
+    },
+    {
+      "question": "In 한국에서 왔어요, what does 에서 mean?",
+      "options": ["To Korea", "At Korea", "From Korea"]
+    }
+  ],
+  "cumulative_revision": [
+    {
+      "lesson": "11",
+      "grammar": "Basic particles",
+      "example": "저는 학생이에요."
+    },
+    {
+      "lesson": "12",
+      "grammar": "Present-tense verbs",
+      "example": "저는 밥을 먹어요."
+    },
+    {
+      "lesson": "13",
+      "grammar": "Negation",
+      "example": "저는 밥을 안 먹어요."
+    },
+    { "lesson": "14", "grammar": "Question words", "example": "뭐 먹어요?" },
+    {
+      "lesson": "15",
+      "grammar": "Location particles",
+      "example": "학교에서 공부해요."
+    }
+  ],
+  "five_sentences_to_remember": [
+    "학교에 가요. — I go to school.",
+    "학교에서 공부해요. — I study at school.",
+    "집에 있어요. — I am at home.",
+    "집에서 쉬어요. — I rest at home.",
+    "어디에서 공부해요? — Where do you study?"
+  ],
+  "key_rule": "에 = destination or existence/location; 에서 = place of action or starting point",
+  "next_lesson": "Lesson 16: Time expressions and the particle 에"
+}

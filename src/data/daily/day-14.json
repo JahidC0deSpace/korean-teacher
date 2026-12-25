@@ -1,0 +1,468 @@
+{
+  "id": 14,
+  "series": "Daily Korean",
+  "lesson_number": "14",
+  "level": "Beginner",
+  "title": "Location, Existence & Asking Questions (있어요, 없어요, 에, 에서, 뭐, 누구, 어디, 언제, 왜, 어떻게)",
+  "subtitle": "আজকের পাঠ · Today’s lesson",
+  "todays_goals": [
+    "There is a book. / I have a phone. / I don't have money.",
+    "I study at home. / Where is the school?",
+    "What are you doing? / Where are you going? / Who is coming?",
+    "When do you study? / Why can't you go? / How do you study Korean?"
+  ],
+  "part_1_location_and_existence": {
+    "verbs": {
+      "itda": {
+        "dictionary_form": "있다",
+        "meaning": "To exist / to have",
+        "polite_present": "있어요",
+        "english": "There is / There are / I have",
+        "bangla": "আছে / আমার আছে",
+        "pronunciation": "isseoyo",
+        "particle_note": "Use 이/가 before 있어요 (책이, 친구가).",
+        "examples": [
+          {
+            "korean": "책이 있어요.",
+            "english": "There is a book.",
+            "bangla": "একটি বই আছে।"
+          },
+          {
+            "korean": "물이 있어요.",
+            "english": "There is water.",
+            "bangla": "পানি আছে।"
+          },
+          {
+            "korean": "시간이 있어요.",
+            "english": "I have time.",
+            "bangla": "আমার সময় আছে।"
+          },
+          {
+            "korean": "친구가 있어요.",
+            "english": "I have a friend.",
+            "bangla": "আমার একজন বন্ধু আছে।"
+          }
+        ]
+      },
+      "eopda": {
+        "dictionary_form": "없다",
+        "meaning": "To not exist / to not have",
+        "polite_present": "없어요",
+        "english": "There isn't / There aren't / I don't have",
+        "bangla": "নেই / আমার নেই",
+        "pronunciation": "eopseoyo",
+        "note": "없어요 already expresses non-existence. You normally don't add 안 to make this negative.",
+        "examples": [
+          {
+            "korean": "책이 없어요.",
+            "english": "There is no book.",
+            "bangla": "বই নেই।"
+          },
+          {
+            "korean": "물이 없어요.",
+            "english": "There is no water.",
+            "bangla": "পানি নেই।"
+          },
+          {
+            "korean": "시간이 없어요.",
+            "english": "I don't have time.",
+            "bangla": "আমার সময় নেই।"
+          },
+          {
+            "korean": "친구가 없어요.",
+            "english": "I don't have friends.",
+            "bangla": "আমার বন্ধু নেই।"
+          }
+        ],
+        "comparison": [
+          "돈이 있어요. — I have money.",
+          "돈이 없어요. — I don't have money."
+        ]
+      }
+    },
+    "particles_e_vs_eseo": {
+      "e": {
+        "role": "Destination or location of existence",
+        "structure": "Place + 에 + 있다/없다",
+        "examples": [
+          {
+            "korean": "집에 있어요.",
+            "english": "I am at home.",
+            "bangla": "আমি বাসায় আছি।"
+          },
+          {
+            "korean": "학교에 있어요.",
+            "english": "I am at school.",
+            "bangla": "আমি স্কুলে আছি।"
+          },
+          {
+            "korean": "방에 있어요.",
+            "english": "It is in the room.",
+            "bangla": "এটি ঘরে আছে।"
+          },
+          {
+            "korean": "책상 위에 있어요.",
+            "english": "It is on the desk.",
+            "bangla": "এটি ডেস্কের উপরে আছে।"
+          }
+        ]
+      },
+      "eseo": {
+        "role": "Where an action takes place",
+        "examples": [
+          {
+            "korean": "저는 학교에서 공부해요.",
+            "english": "I study at school.",
+            "bangla": "আমি স্কুলে পড়াশোনা করি।"
+          },
+          { "korean": "집에서 자요.", "english": "I sleep at home." },
+          {
+            "korean": "식당에서 먹어요.",
+            "english": "I eat at the restaurant."
+          }
+        ]
+      },
+      "summary": "Being somewhere usually takes 에; doing an action somewhere usually takes 에서."
+    },
+    "location_words": [
+      { "korean": "집", "meaning": "Home / house" },
+      { "korean": "학교", "meaning": "School" },
+      { "korean": "방", "meaning": "Room" },
+      { "korean": "회사", "meaning": "Company / workplace" },
+      { "korean": "도서관", "meaning": "Library" },
+      { "korean": "식당", "meaning": "Restaurant" },
+      { "korean": "책상", "meaning": "Desk" },
+      { "korean": "위", "meaning": "Above / on top" },
+      { "korean": "아래", "meaning": "Below / underneath" },
+      { "korean": "안", "meaning": "Inside" }
+    ],
+    "new_particle": "도 = also / too (e.g., 저도 학생이에요. — I am also a student.)"
+  },
+  "part_2_asking_questions": {
+    "yes_no_questions": {
+      "rule": "Use the same polite verb form and add a question mark (?) / rising intonation. No extra 'do/does/are' word needed.",
+      "examples": [
+        {
+          "statement": "가요.",
+          "question": "가요?",
+          "meaning": "I go. / Do you go?"
+        },
+        {
+          "statement": "먹어요.",
+          "question": "먹어요?",
+          "meaning": "I eat. / Do you eat?"
+        },
+        {
+          "statement": "공부해요.",
+          "question": "공부해요?",
+          "meaning": "I study. / Do you study?"
+        },
+        {
+          "statement": "마셔요.",
+          "question": "마셔요?",
+          "meaning": "I drink. / Do you drink?"
+        }
+      ],
+      "answering": [
+        "네 = Yes / হ্যাঁ (e.g., 네, 공부해요.)",
+        "아니요 = No / না (e.g., 아니요, 공부 안 해요.)"
+      ]
+    },
+    "six_question_words": [
+      {
+        "korean": "뭐",
+        "rr": "mwo",
+        "bangla_guide": "ম্‌ও",
+        "meaning": "What? / কী?"
+      },
+      {
+        "korean": "누구",
+        "rr": "nugu",
+        "bangla_guide": "নুগু",
+        "meaning": "Who? / কে?"
+      },
+      {
+        "korean": "어디",
+        "rr": "eodi",
+        "bangla_guide": "অদি",
+        "meaning": "Where? / কোথায়?"
+      },
+      {
+        "korean": "언제",
+        "rr": "eonje",
+        "bangla_guide": "অনজে",
+        "meaning": "When? / কখন?"
+      },
+      {
+        "korean": "왜",
+        "rr": "wae",
+        "bangla_guide": "ওয়ে",
+        "meaning": "Why? / কেন?"
+      },
+      {
+        "korean": "어떻게",
+        "rr": "eotteoke",
+        "bangla_guide": "অত্তখে",
+        "meaning": "How? / কীভাবে?"
+      }
+    ],
+    "usage_details": [
+      {
+        "word": "뭐 (What)",
+        "examples": [
+          "뭐 먹어요?",
+          "뭐 해요?",
+          "뭐 마셔요?",
+          "뭘 먹어요? (뭘 = contraction of 뭐를)"
+        ]
+      },
+      {
+        "word": "누구 (Who)",
+        "examples": [
+          "누구를 만나요?",
+          "누구예요?",
+          "누가 와요? (누구 + 가 → 누가)"
+        ]
+      },
+      {
+        "word": "어디 (Where)",
+        "examples": [
+          "어디에 가요?",
+          "어디에 있어요?",
+          "학교가 어디에 있어요?",
+          "친구가 어디에 있어요?",
+          "책이 어디에 있어요?"
+        ]
+      },
+      {
+        "word": "언제 (When)",
+        "examples": [
+          "언제 공부해요?",
+          "언제 가요?",
+          "언제 먹어요?",
+          "언제 만나요?"
+        ]
+      },
+      {
+        "word": "왜 (Why)",
+        "examples": [
+          "왜 안 가요? (Why aren't you going?)",
+          "왜 못 가요? (Why can't you go?)",
+          "왜 안 먹어요?"
+        ]
+      },
+      {
+        "word": "어떻게 (How)",
+        "examples": [
+          "어떻게 한국어를 공부해요?",
+          "어떻게 가요?",
+          "어떻게 해요?",
+          "어떻게 읽어요?"
+        ]
+      }
+    ],
+    "word_order_rule": "Korean keeps its usual sentence structure; place the question word in the position of the information you want to know.",
+    "lesson_13_refinement": {
+      "rule": "With noun + 하다 verbs, everyday Korean commonly places 안 before 해요.",
+      "examples": [
+        { "dictionary_form": "공부하다", "natural_negative": "공부 안 해요" },
+        { "dictionary_form": "운동하다", "natural_negative": "운동 안 해요" },
+        { "dictionary_form": "일하다", "natural_negative": "일 안 해요" }
+      ]
+    }
+  },
+  "vocabulary": [
+    { "korean": "돈", "english": "Money", "bangla": "টাকা" },
+    { "korean": "가방", "english": "Bag", "bangla": "ব্যাগ" },
+    { "korean": "휴대폰", "english": "Mobile phone", "bangla": "মোবাইল ফোন" },
+    { "korean": "컴퓨터", "english": "Computer", "bangla": "কম্পিউটার" },
+    { "korean": "의자", "english": "Chair", "bangla": "চেয়ার" },
+    { "korean": "오늘", "english": "Today", "bangla": "আজ" },
+    { "korean": "내일", "english": "Tomorrow", "bangla": "আগামীকাল" },
+    { "korean": "매일", "english": "Every day", "bangla": "প্রতিদিন" },
+    { "korean": "아침", "english": "Morning", "bangla": "সকাল" },
+    { "korean": "저녁", "english": "Evening", "bangla": "সন্ধ্যা" },
+    {
+      "korean": "친구",
+      "rr": "chingu",
+      "english": "Friend",
+      "bangla": "বন্ধু"
+    },
+    {
+      "korean": "만나다",
+      "rr": "mannada",
+      "english": "To meet",
+      "bangla": "দেখা করা"
+    },
+    { "korean": "가게", "rr": "gage", "english": "Shop", "bangla": "দোকান" },
+    { "korean": "오다", "rr": "oda", "english": "To come", "bangla": "আসা" },
+    { "korean": "하다", "rr": "hada", "english": "To do", "bangla": "করা" },
+    {
+      "korean": "먹다",
+      "rr": "meokda",
+      "english": "To eat",
+      "bangla": "খাওয়া"
+    },
+    {
+      "korean": "마시다",
+      "rr": "masida",
+      "english": "To drink",
+      "bangla": "পান করা"
+    },
+    { "korean": "읽다", "rr": "ikda", "english": "To read", "bangla": "পড়া" },
+    {
+      "korean": "재미있다",
+      "rr": "jaemi-itda",
+      "english": "Interesting / fun",
+      "bangla": "মজার"
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "Dialogue 1: Where is the book?",
+      "lines": [
+        {
+          "speaker": "A",
+          "korean": "책이 어디에 있어요?",
+          "english": "Where is the book?"
+        },
+        {
+          "speaker": "B",
+          "korean": "가방 안에 있어요.",
+          "english": "It is inside the bag."
+        },
+        {
+          "speaker": "A",
+          "korean": "물도 있어요?",
+          "english": "Is there water too?"
+        },
+        {
+          "speaker": "B",
+          "korean": "아니요, 물은 없어요.",
+          "english": "No, there is no water."
+        }
+      ]
+    },
+    {
+      "title": "Dialogue 2: What are you doing today?",
+      "lines": [
+        {
+          "speaker": "Person A",
+          "korean": "오늘 뭐 해요?",
+          "english": "What are you doing today?"
+        },
+        {
+          "speaker": "Person B",
+          "korean": "한국어를 공부해요.",
+          "english": "I am studying Korean."
+        },
+        {
+          "speaker": "Person A",
+          "korean": "언제 공부해요?",
+          "english": "When do you study?"
+        },
+        {
+          "speaker": "Person B",
+          "korean": "매일 공부해요.",
+          "english": "I study every day."
+        },
+        {
+          "speaker": "Person A",
+          "korean": "왜 공부해요?",
+          "english": "Why do you study?"
+        },
+        {
+          "speaker": "Person B",
+          "korean": "한국어가 재미있어요.",
+          "english": "Korean is interesting."
+        }
+      ]
+    }
+  ],
+  "guided_practice": {
+    "location_translations": [
+      "I have a book.",
+      "I don't have money.",
+      "I am at home.",
+      "I study at the library.",
+      "Where is the phone?",
+      "The book is inside the bag."
+    ],
+    "question_translations": [
+      "Where are you going?",
+      "What are you eating?",
+      "Who is coming?",
+      "When do you study Korean?",
+      "Why can't you go?",
+      "Are you a student?",
+      "Whom are you meeting?"
+    ]
+  },
+  "quiz": [
+    {
+      "question": "Which means “I have time”?",
+      "options": ["시간이 없어요.", "시간이 있어요.", "시간에 있어요."]
+    },
+    {
+      "question": "Which particle fits: 학교___ 공부해요?",
+      "options": ["에", "에서", "을"]
+    },
+    {
+      "question": "How do you say “I am at home”?",
+      "options": ["집에서 있어요.", "집에 있어요.", "집을 있어요."]
+    },
+    {
+      "question": "What does 돈이 없어요 mean?",
+      "options": ["I have money.", "I don't have money.", "I am at the bank."]
+    },
+    { "question": "What does 어디 mean?", "options": ["When", "Why", "Where"] },
+    {
+      "question": "Which one means “Where are you going?”",
+      "options": ["A. 언제 가요?", "B. 어디에 가요?", "C. 왜 가요?"],
+      "answer": "B"
+    },
+    {
+      "question": "Which one means “Who is coming?”",
+      "options": ["A. 누가 와요?", "B. 누구를 와요?", "C. 어디에 와요?"],
+      "answer": "A"
+    },
+    {
+      "question": "How do you ask “Why can't you go?”",
+      "options": ["A. 왜 안 가요?", "B. 왜 못 가요?", "C. 언제 못 가요?"],
+      "answer": "B"
+    },
+    {
+      "question": "Choose the correct question word: “___ 공부해요?” — When do you study?",
+      "options": ["A. 왜", "B. 누구", "C. 언제"],
+      "answer": "C"
+    },
+    {
+      "question": "Which sentence asks “What are you doing?”",
+      "options": ["A. 뭐 해요?", "B. 어디 해요?", "C. 누가 해요?"],
+      "answer": "A"
+    }
+  ],
+  "cumulative_revision": [
+    {
+      "lesson": "11",
+      "topic": "Basic sentences and particles",
+      "example": "저는 학생이에요."
+    },
+    {
+      "lesson": "12",
+      "topic": "Present-tense verbs and 에",
+      "example": "저는 밥을 먹어요."
+    },
+    {
+      "lesson": "13",
+      "topic": "Negation (안, 못, 아니에요)",
+      "example": "저는 밥을 안 먹어요."
+    },
+    {
+      "lesson": "14",
+      "topic": "Existence (있어요/없어요), Location (에/에서) & Questions",
+      "example": "책이 있어요. / 집에서 공부해요. / 뭐 먹어요?"
+    }
+  ],
+  "next_lesson": "Lesson 15: Location particles 에 and 에서 in deeper practice."
+}

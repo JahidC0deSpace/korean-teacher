@@ -1,0 +1,309 @@
+{
+  "id": 12,
+  "series": "Daily Korean",
+  "lesson_number": "12",
+  "level": "A1 Beginner",
+  "title": "Level 1: Beginner — Present-tense verbs (아요 / 어요 / 해요)",
+  "estimated_duration": "20–25 minutes",
+  "todays_goals": [
+    "I eat rice.",
+    "I drink water.",
+    "I go to school.",
+    "I study Korean.",
+    "I watch movies.",
+    "I read books."
+  ],
+  "revision_sentence_order": {
+    "pattern": "Subject / Topic + Object + Verb",
+    "example": {
+      "korean": "저는 밥을 먹어요.",
+      "breakdown": ["저는 = I (topic)", "밥을 = rice (object)", "먹어요 = eat"],
+      "bangla": "আমি ভাত খাই।",
+      "english": "I eat rice."
+    }
+  },
+  "dictionary_verbs": {
+    "explanation": "In Korean dictionaries, verbs normally appear with the ending 다. To conjugate a regular verb into polite present tense, remove 다 and choose the appropriate ending (e.g., 먹다 → 먹 + 어요 → 먹어요).",
+    "table": [
+      { "dictionary_form": "먹다", "english": "To eat", "bangla": "খাওয়া" },
+      {
+        "dictionary_form": "마시다",
+        "english": "To drink",
+        "bangla": "পান করা"
+      },
+      { "dictionary_form": "가다", "english": "To go", "bangla": "যাওয়া" },
+      { "dictionary_form": "오다", "english": "To come", "bangla": "আসা" },
+      {
+        "dictionary_form": "보다",
+        "english": "To see/watch",
+        "bangla": "দেখা"
+      },
+      { "dictionary_form": "읽다", "english": "To read", "bangla": "পড়া" },
+      { "dictionary_form": "쓰다", "english": "To write", "bangla": "লেখা" },
+      { "dictionary_form": "자다", "english": "To sleep", "bangla": "ঘুমানো" },
+      {
+        "dictionary_form": "공부하다",
+        "english": "To study",
+        "bangla": "পড়াশোনা করা"
+      },
+      { "dictionary_form": "일하다", "english": "To work", "bangla": "কাজ করা" }
+    ]
+  },
+  "present_tense_patterns": {
+    "rule_a_ayo": {
+      "condition": "Use 아요 when the final vowel in the verb stem is ㅏ or ㅗ.",
+      "examples": [
+        {
+          "conjugation": "가다 → 가요",
+          "bangla_guide": "কা-য়ো",
+          "english_guide": "gayo",
+          "bangla": "যাওয়া → যাই / যায়",
+          "english": "To go → Go / goes"
+        },
+        {
+          "conjugation": "보다 → 봐요",
+          "bangla_guide": "বোয়া",
+          "english_guide": "bwayo",
+          "bangla": "দেখা → দেখি / দেখে",
+          "english": "To see → See / watches",
+          "note": "Contraction from 보아요"
+        },
+        {
+          "conjugation": "살다 → 살아요",
+          "bangla_guide": "সা-রা-য়ো",
+          "english_guide": "sarayo",
+          "bangla": "বসবাস করা",
+          "english": "To live"
+        }
+      ]
+    },
+    "rule_b_eoyo": {
+      "condition": "Use 어요 when the final vowel in the verb stem is not ㅏ or ㅗ.",
+      "examples": [
+        {
+          "conjugation": "먹다 → 먹어요",
+          "bangla_guide": "মগ-অ-য়ো",
+          "english_guide": "meogeoyo",
+          "bangla": "খাওয়া → খাই",
+          "english": "To eat → Eat"
+        },
+        {
+          "conjugation": "읽다 → 읽어요",
+          "spoken": "[일거요]",
+          "bangla": "পড়া → পড়ি",
+          "english": "To read → Read"
+        },
+        {
+          "conjugation": "마시다 → 마셔요",
+          "bangla_guide": "মা-শয়ো",
+          "english_guide": "masyeoyo",
+          "bangla": "পান করা → পান করি",
+          "english": "To drink → Drink"
+        },
+        {
+          "conjugation": "배우다 → 배워요",
+          "bangla_guide": "বে-ওয়ো",
+          "english_guide": "baewoyo",
+          "bangla": "শেখা → শিখি",
+          "english": "To learn → Learn"
+        }
+      ]
+    },
+    "rule_c_haeyo": {
+      "condition": "Verbs ending in 하다 commonly change to 해요.",
+      "table": [
+        {
+          "dictionary_form": "공부하다",
+          "present_tense": "공부해요",
+          "meaning": "Study"
+        },
+        {
+          "dictionary_form": "일하다",
+          "present_tense": "일해요",
+          "meaning": "Work"
+        },
+        {
+          "dictionary_form": "운동하다",
+          "present_tense": "운동해요",
+          "meaning": "Exercise"
+        },
+        {
+          "dictionary_form": "요리하다",
+          "present_tense": "요리해요",
+          "meaning": "Cook"
+        },
+        {
+          "dictionary_form": "전화하다",
+          "present_tense": "전화해요",
+          "meaning": "Make a phone call"
+        }
+      ],
+      "example": {
+        "korean": "저는 한국어를 공부해요.",
+        "bangla": "আমি কোরিয়ান ভাষা পড়াশোনা করি।",
+        "english": "I study Korean."
+      }
+    },
+    "beginner_summary": [
+      "Stem vowel ㅏ or ㅗ → usually 아요",
+      "Other vowels → usually 어요",
+      "하다 → 해요"
+    ]
+  },
+  "first_10_conjugated_verbs": [
+    { "dictionary_form": "가다", "polite_present": "가요", "bangla": "যাই" },
+    { "dictionary_form": "오다", "polite_present": "와요", "bangla": "আসি" },
+    { "dictionary_form": "먹다", "polite_present": "먹어요", "bangla": "খাই" },
+    {
+      "dictionary_form": "마시다",
+      "polite_present": "마셔요",
+      "bangla": "পান করি"
+    },
+    { "dictionary_form": "보다", "polite_present": "봐요", "bangla": "দেখি" },
+    { "dictionary_form": "읽다", "polite_present": "읽어요", "bangla": "পড়ি" },
+    { "dictionary_form": "쓰다", "polite_present": "써요", "bangla": "লিখি" },
+    { "dictionary_form": "자다", "polite_present": "자요", "bangla": "ঘুমাই" },
+    {
+      "dictionary_form": "공부하다",
+      "polite_present": "공부해요",
+      "bangla": "পড়াশোনা করি"
+    },
+    {
+      "dictionary_form": "일하다",
+      "polite_present": "일해요",
+      "bangla": "কাজ করি"
+    }
+  ],
+  "complete_sentences": [
+    {
+      "korean": "저는 물을 마셔요.",
+      "bangla_guide": "জো-নুন মু-রুল মা-শয়ো",
+      "bangla": "আমি পানি পান করি।",
+      "english": "I drink water.",
+      "breakdown": ["저는 = I", "물을 = water (object)", "마셔요 = drink"]
+    },
+    {
+      "korean": "저는 학교에 가요.",
+      "english_guide": "jeoneun hakgyoe gayo",
+      "bangla": "আমি স্কুলে যাই।",
+      "english": "I go to school.",
+      "breakdown": [
+        "저는 = I",
+        "학교에 = to school (에 indicates destination)",
+        "가요 = go"
+      ]
+    },
+    {
+      "korean": "저는 책을 읽어요.",
+      "spoken": "[저는 채글 일거요]",
+      "bangla": "আমি বই পড়ি।",
+      "english": "I read a book.",
+      "breakdown": ["책을 = book (object)", "읽어요 = read"]
+    },
+    {
+      "korean": "저는 영화를 봐요.",
+      "english_guide": "jeoneun yeonghwareul bwayo",
+      "bangla": "আমি সিনেমা দেখি।",
+      "english": "I watch movies.",
+      "breakdown": ["영화 = movie", "를 = object particle", "봐요 = watch"]
+    },
+    {
+      "korean": "저는 매일 운동해요.",
+      "english_guide": "jeoneun maeil undonghaeyo",
+      "bangla": "আমি প্রতিদিন ব্যায়াম করি।",
+      "english": "I exercise every day.",
+      "breakdown": ["매일 = every day", "운동해요 = exercise"]
+    }
+  ],
+  "everyday_activities_vocabulary": [
+    { "korean": "마시다", "bangla": "পান করা", "english": "To drink" },
+    { "korean": "읽다", "bangla": "পড়া", "english": "To read" },
+    { "korean": "쓰다", "bangla": "লেখা", "english": "To write" },
+    {
+      "korean": "운동하다",
+      "bangla": "ব্যায়াম করা",
+      "english": "To exercise"
+    },
+    { "korean": "자다", "bangla": "ঘুমানো", "english": "To sleep" },
+    { "korean": "요리하다", "bangla": "রান্না করা", "english": "To cook" }
+  ],
+  "subject_verb_agreement_note": {
+    "rule": "Korean polite present-tense verbs do not change according to the subject. The subject is often omitted when context makes it clear.",
+    "examples": [
+      "저는 먹어요. — I eat.",
+      "친구는 먹어요. — My friend eats.",
+      "우리는 먹어요. — We eat.",
+      "먹어요. — I/you/he/she eats (depending on context)."
+    ]
+  },
+  "guided_practice": {
+    "prompts": [
+      "I eat rice.",
+      "I drink water.",
+      "I go to school.",
+      "I study Korean.",
+      "I read a book."
+    ],
+    "word_bank": [
+      { "english": "I", "korean": "저" },
+      { "english": "Rice", "korean": "밥" },
+      { "english": "Water", "korean": "물" },
+      { "english": "School", "korean": "학교" },
+      { "english": "Korean language", "korean": "한국어" },
+      { "english": "Book", "korean": "책" },
+      { "english": "Every day", "korean": "매일" }
+    ]
+  },
+  "mini_quiz": [
+    {
+      "question": "What is the polite present form of 먹다?",
+      "options": ["먹아요", "먹어요", "먹해요"]
+    },
+    {
+      "question": "What is the polite present form of 가다?",
+      "options": ["가어요", "가해요", "가요"]
+    },
+    {
+      "question": "What is the polite present form of 공부하다?",
+      "options": ["공부어요", "공부해요", "공부아요"]
+    },
+    {
+      "question": "How do you say 'I drink water'?",
+      "options": ["저는 물을 마셔요.", "저는 물이 마셔요.", "저는 마셔요 물을."]
+    },
+    {
+      "question": "What does 읽어요 mean?",
+      "options": ["I write", "I go", "I read"]
+    },
+    {
+      "question": "Which sentence means 'I go to school'?",
+      "options": ["저는 학교를 가요.", "저는 학교에 가요.", "저는 학교가 가요."]
+    }
+  ],
+  "speaking_practice": [
+    "저는 밥을 먹어요.",
+    "저는 물을 마셔요.",
+    "저는 학교에 가요.",
+    "저는 책을 읽어요.",
+    "저는 한국어를 공부해요."
+  ],
+  "recap": {
+    "key_points": [
+      "Korean dictionary verbs usually end in 다.",
+      "Remove 다 to get the verb stem.",
+      "ㅏ/ㅗ stems generally take 아요.",
+      "Other regular stems generally take 어요.",
+      "하다 becomes 해요.",
+      "Korean polite present-tense verbs do not change according to the subject.",
+      "The main verb comes at the end of the sentence."
+    ],
+    "five_forms_to_memorize": [
+      { "dictionary": "가다", "present": "가요" },
+      { "dictionary": "먹다", "present": "먹어요" },
+      { "dictionary": "마시다", "present": "마셔요" },
+      { "dictionary": "보다", "present": "봐요" },
+      { "dictionary": "공부하다", "present": "공부해요" }
+    ]
+  },
+  "next_lesson": "Lesson 13: Negation — how to say 'not', 'cannot' and 'don't' (안 먹어요, 안 가요, 못 가요, 학생이 아니에요) and comparing 안 vs. 못."
+}

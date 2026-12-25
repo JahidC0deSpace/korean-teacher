@@ -1,0 +1,259 @@
+{
+  "id": 8,
+  "series": "Daily Korean",
+  "lesson_number": "08",
+  "level": "Beginner",
+  "title": "Level 1: Hangul foundations — 유음화 (Liquidization)",
+  "estimated_duration": "20–25 minutes",
+  "todays_goals": [
+    "Understand what happens when ㄴ and ㄹ meet.",
+    "Learn to pronounce both ㄴ + ㄹ and ㄹ + ㄴ combinations.",
+    "Recognize a few exceptions.",
+    "Review the sound changes from Lessons 05–07."
+  ],
+  "quick_revision": {
+    "table": [
+      {
+        "rule": "No change",
+        "written": "가",
+        "pronounced": "가",
+        "what_happens": "Basic syllable"
+      },
+      {
+        "rule": "연음 — linking",
+        "written": "밥을",
+        "pronounced": "바블",
+        "what_happens": "Final ㅂ links to the next vowel"
+      },
+      {
+        "rule": "비음화 — nasalization",
+        "written": "국물",
+        "pronounced": "궁물",
+        "what_happens": "ㄱ becomes ㅇ"
+      },
+      {
+        "rule": "된소리되기 — tensification",
+        "written": "학교",
+        "pronounced": "학꾜",
+        "what_happens": "ㄱ becomes tense ㄲ"
+      }
+    ],
+    "note": "The spelling generally stays the same. We are learning how actual Korean speech changes."
+  },
+  "todays_new_rule_liquidization": {
+    "term": "유음화 (yueumhwa)",
+    "meaning": "Liquidization",
+    "sounds": [
+      {
+        "letter": "ㄴ",
+        "ipa": "[n]",
+        "description": "Similar to the n sound in English 'no'. Put your tongue tip against the ridge just behind your upper front teeth and let air pass through your nose."
+      },
+      {
+        "letter": "ㄹ",
+        "ipa": "[l] or [ɾ]",
+        "description": "Between vowels, usually a quick tongue tap [ɾ]. At the end of a syllable, usually an l-like sound [l]. Not a strongly rolled Bengali র or Spanish-style trill."
+      }
+    ],
+    "patterns": [
+      {
+        "pattern": "Pattern A: ㄴ + ㄹ → ㄹ + ㄹ ([ㄹㄹ])",
+        "description": "The ㄴ changes to ㄹ."
+      },
+      {
+        "pattern": "Pattern B: ㄹ + ㄴ → ㄹ + ㄹ ([ㄹㄹ])",
+        "description": "Again, the ㄴ changes to ㄹ."
+      }
+    ],
+    "reference": "Korean Standard Pronunciation Rule, Article 20."
+  },
+  "pattern_a_examples": [
+    {
+      "written": "난로",
+      "spoken": "[날로]",
+      "english_guide": "nal-lo",
+      "bangla_approximation": "নাল্লো",
+      "meaning_bangla": "হিটার / ঘর গরম করার যন্ত্র",
+      "meaning_english": "Heater / stove",
+      "explanation": "The final ㄴ in 난 is followed by the initial ㄹ in 로. The ㄴ changes into ㄹ."
+    },
+    {
+      "written": "신라",
+      "spoken": "[실라]",
+      "english_guide": "shil-la",
+      "bangla_approximation": "শিল্লা",
+      "meaning_bangla": "প্রাচীন কোরিয়ার শিলা রাজ্য",
+      "meaning_english": "Silla, an ancient Korean kingdom",
+      "explanation": "ㄴ in 신 is followed by ㄹ in 라. The ㄴ becomes ㄹ."
+    }
+  ],
+  "pattern_b_examples": [
+    {
+      "written": "칼날",
+      "spoken": "[칼랄]",
+      "english_guide": "kal-lal",
+      "bangla_approximation": "কাল্লাল",
+      "meaning_bangla": "ছুরির ধার",
+      "meaning_english": "Knife blade / cutting edge",
+      "explanation": "The ㄹ at the end of 칼 is followed by ㄴ in 날. The ㄴ becomes ㄹ."
+    },
+    {
+      "written": "물난리",
+      "spoken": "[물랄리]",
+      "english_guide": "mul-lal-li",
+      "bangla_approximation": "মুল্লাল্লি",
+      "meaning_bangla": "পানিজনিত বিপর্যয় / বন্যার কারণে দুর্ভোগ",
+      "meaning_english": "Flood-related trouble / water disaster",
+      "explanation": "This word contains more than one adjacent ㄴ/ㄹ interaction. Learn the whole spoken form rather than splitting every change immediately."
+    }
+  ],
+  "mouth_movement": {
+    "first_n": "Touch the tongue tip to the ridge behind the upper teeth. Keep your mouth relatively relaxed and let air escape through your nose.",
+    "then_l": "Keep your tongue tip in approximately the same place, but let air flow around the sides of your tongue instead of through your nose.",
+    "practice_technique": "Say an ordinary n sound, then move directly into an l sound. Avoid making two completely separate sounds with a pause in between. For Korean ㄹㄹ, aim for a smooth, sustained lateral sound. Do not roll your tongue."
+  },
+  "more_examples": [
+    {
+      "written": "천리",
+      "spoken": "[철리]",
+      "english_guide": "cheol-li",
+      "meaning": "A thousand ri (distance)"
+    },
+    {
+      "written": "대관령",
+      "spoken": "[대괄령]",
+      "english_guide": "dae-gwal-lyeong",
+      "meaning": "Daegwallyeong, a Korean place name"
+    },
+    {
+      "written": "줄넘기",
+      "spoken": "[줄럼끼]",
+      "english_guide": "jul-leom-kki",
+      "meaning": "Jump rope"
+    },
+    {
+      "written": "설날",
+      "spoken": "[설랄]",
+      "english_guide": "seol-lal",
+      "meaning": "Korean Lunar New Year"
+    }
+  ],
+  "important_exceptions": {
+    "note": "Do not assume that every written combination of ㄴ and ㄹ automatically becomes ㄹㄹ. In some established words, the ㄹ is pronounced as [n] instead.",
+    "table": [
+      {
+        "written": "의견란",
+        "spoken": "[의견난]",
+        "meaning": "Opinion section / comments column"
+      },
+      {
+        "written": "생산량",
+        "spoken": "[생산냥]",
+        "meaning": "Production quantity"
+      },
+      { "written": "횡단로", "spoken": "[횡단노]", "meaning": "Crossing road" }
+    ]
+  },
+  "comparison_with_previous_rules": {
+    "table": [
+      { "written": "신라", "spoken": "[실라]", "rule": "Liquidization" },
+      { "written": "국물", "spoken": "[궁물]", "rule": "Nasalization" },
+      { "written": "학교", "spoken": "[학꾜]", "rule": "Tensification" },
+      { "written": "밥을", "spoken": "[바블]", "rule": "Linking" }
+    ],
+    "distinctions": [
+      "Liquidization: ㄴ becomes ㄹ next to ㄹ.",
+      "Nasalization: A final stop sound becomes nasal before ㄴ or ㅁ.",
+      "Tensification: A following plain consonant becomes tense in certain environments.",
+      "Linking: A final consonant connects to a vowel-initial syllable."
+    ]
+  },
+  "vocabulary_practice": [
+    {
+      "written": "난로",
+      "spoken": "[날로]",
+      "bangla": "হিটার",
+      "english": "Heater / stove"
+    },
+    {
+      "written": "설날",
+      "spoken": "[설랄]",
+      "bangla": "কোরিয়ান চন্দ্র নববর্ষ",
+      "english": "Korean Lunar New Year"
+    },
+    {
+      "written": "칼날",
+      "spoken": "[칼랄]",
+      "bangla": "ছুরির ধার",
+      "english": "Knife blade / cutting edge"
+    },
+    {
+      "written": "줄넘기",
+      "spoken": "[줄럼끼]",
+      "bangla": "দড়ি লাফ",
+      "english": "Jump rope / rope skipping"
+    }
+  ],
+  "guided_practice": {
+    "exercise_a_identify_sound_change": {
+      "options": ["Liquidization", "Nasalization", "Tensification", "Linking"],
+      "items": ["난로", "칼날", "신라", "국물", "학교", "밥을"]
+    },
+    "exercise_b_identify_order": [
+      {
+        "prompt": "Which words contain ㄴ before ㄹ?",
+        "options": ["난로", "칼날", "신라"]
+      },
+      {
+        "prompt": "Which word contains ㄹ before ㄴ?",
+        "options": ["난로", "칼날", "신라"]
+      }
+    ]
+  },
+  "mini_quiz": [
+    {
+      "question": "What usually happens when ㄴ is immediately before ㄹ?",
+      "options": [
+        "ㄴ becomes ㅁ",
+        "ㄴ becomes ㄹ",
+        "ㄹ becomes ㅇ",
+        "Both become silent"
+      ]
+    },
+    {
+      "question": "What is the standard pronunciation of 난로?",
+      "options": ["난노", "날로", "나로", "난로 with a strong pause"]
+    },
+    {
+      "question": "Which word has ㄹ followed by ㄴ?",
+      "options": ["신라", "난로", "칼날", "국물"]
+    },
+    {
+      "question": "Which item is a recognized exception to the usual ㄴ/ㄹ pattern?",
+      "options": [
+        "신라 [실라]",
+        "난로 [날로]",
+        "생산량 [생산냥]",
+        "칼날 [칼랄]"
+      ]
+    },
+    {
+      "question": "How is Korean ㄹ usually pronounced at the end of a syllable?",
+      "options": [
+        "Like a strongly rolled r",
+        "As a lateral l-like sound",
+        "Like an m",
+        "As a silent letter"
+      ]
+    }
+  ],
+  "revision_checklist": [
+    "I can distinguish ㄴ [n] from final ㄹ [l].",
+    "I understand ㄴ + ㄹ → [ㄹㄹ] in the usual pattern.",
+    "I understand ㄹ + ㄴ → [ㄹㄹ] in the usual pattern.",
+    "I can read 난로, 신라 and 칼날.",
+    "I can distinguish liquidization from nasalization.",
+    "I understand that there are standard exceptions."
+  ],
+  "next_lesson": "Lesson 09: Consolidate pronunciation rules, practise reading complete words and short word groups, and learn 구개음화 (palatalization) and ㅎ-related sound changes (aspiration)."
+}

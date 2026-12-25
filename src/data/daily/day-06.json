@@ -1,0 +1,280 @@
+{
+  "id": 6,
+  "series": "Daily Korean",
+  "lesson_number": "06",
+  "level": "Beginner",
+  "title": "Level 1: Hangul foundations — 연음 (Yeoneum), connecting sounds",
+  "estimated_duration": "20 minutes",
+  "todays_goal": "Learn what happens when a final consonant (batchim) is followed by a vowel in the next syllable, and understand why Korean words are sometimes pronounced differently from how their individual syllable blocks suggest.",
+  "quick_revision": {
+    "positions": [
+      "초성 — initial consonant",
+      "중성 — vowel",
+      "종성 — final consonant"
+    ],
+    "examples": [
+      {
+        "syllable": "밥",
+        "breakdown": "ㅂ + ㅏ + ㅂ",
+        "note": "Initial ㅂ + vowel ㅏ + final ㅂ"
+      },
+      {
+        "syllable": "을",
+        "breakdown": "ㅇ + ㅡ + ㄹ",
+        "note": "Initial silent ㅇ + vowel ㅡ + final ㄹ"
+      }
+    ],
+    "key_reminder": "Initial ㅇ is silent. This is the key to today's rule."
+  },
+  "what_is_yeoneum": {
+    "term": "연음 (yeoneum)",
+    "meaning": "Sound linking",
+    "rule": "When a syllable ends in a consonant and the next syllable begins with the silent placeholder ㅇ followed by a vowel, the final consonant usually connects to the beginning of the next syllable in pronunciation.",
+    "example": {
+      "written": "밥을",
+      "before_linking": "밥 (final ㅂ) + 을 (initial silent ㅇ)",
+      "after_linking": "바블 (ㅂ is pronounced as the initial consonant of the next syllable)"
+    },
+    "important_note": "We do not change the spelling. We change how the sounds connect when speaking."
+  },
+  "first_five_linking_examples": {
+    "table": [
+      {
+        "written": "밥을",
+        "pronunciation": "ba-beul (바블)",
+        "meaning": "ভাতকে / খাবারকে — rice/meal + object marker"
+      },
+      {
+        "written": "책이",
+        "pronunciation": "chae-gi (채기)",
+        "meaning": "বইটি / বই subject — book + subject marker"
+      },
+      {
+        "written": "문을",
+        "pronunciation": "mu-neul (무늘)",
+        "meaning": "দরজাকে — door + object marker"
+      },
+      {
+        "written": "집에",
+        "pronunciation": "ji-be (지베)",
+        "meaning": "বাড়িতে — at/to home"
+      },
+      {
+        "written": "한국어",
+        "pronunciation": "han-gu-geo (한구거)",
+        "meaning": "কোরীয় ভাষা — Korean language"
+      }
+    ],
+    "breakdowns": [
+      {
+        "written": "밥을",
+        "equation": "밥 + 을 = 밥을",
+        "steps": [
+          "밥 ends in ㅂ.",
+          "을 begins with silent ㅇ.",
+          "The final ㅂ connects to the next syllable."
+        ],
+        "spoken": "바블",
+        "bangla_approximation": "বা-বুল",
+        "meaning": "ভাতকে / খাবারকে — rice/meal as the object."
+      },
+      {
+        "written": "책이",
+        "equation": "책 + 이 = 책이",
+        "steps": [
+          "책 ends in ㄱ.",
+          "이 begins with silent ㅇ.",
+          "The ㄱ moves into the next syllable's pronunciation."
+        ],
+        "spoken": "채기",
+        "bangla_approximation": "চে-গি",
+        "meaning": "বইটি / বই subject — the book."
+      },
+      {
+        "written": "문을",
+        "equation": "문 + 을 = 문을",
+        "steps": [
+          "문 ends in ㄴ.",
+          "을 starts with silent ㅇ.",
+          "The ㄴ connects to the next syllable."
+        ],
+        "spoken": "무늘",
+        "bangla_approximation": "মু-নুল",
+        "meaning": "দরজাকে — the door as the object."
+      },
+      {
+        "written": "집에",
+        "equation": "집 + 에 = 집에",
+        "steps": [
+          "집 ends in ㅂ.",
+          "에 begins with silent ㅇ.",
+          "The ㅂ connects to the next syllable."
+        ],
+        "spoken": "지베",
+        "bangla_approximation": "জি-বে",
+        "meaning": "বাড়িতে / বাড়ির দিকে — at/to home."
+      }
+    ]
+  },
+  "exception_final_ieung": {
+    "rule": "The final ㅇ remains an ng sound and does not move into the next syllable.",
+    "example": {
+      "written": "강아지",
+      "pronunciation": "gangaji — গাং-আ-জি",
+      "bangla": "কুকুরছানা",
+      "english": "Puppy"
+    },
+    "reason": "Korean does not use [ŋ] as an ordinary syllable-initial consonant.",
+    "summary": [
+      "Final ㄴ, ㄹ, ㅁ, ㅂ, ㄱ and many other consonants can link to the next vowel.",
+      "Final ㅇ generally remains in its original syllable."
+    ]
+  },
+  "special_examples_s_and_ch": {
+    "explanation": "Final ㅅ is normally pronounced as an unreleased t-like sound before a pause, but when it connects to a following vowel, its original consonant identity becomes audible again.",
+    "table": [
+      { "word": "옷", "before_pause": "[ot̚]", "when_linked": "옷이 → 오시" },
+      { "word": "꽃", "before_pause": "[k͈ot̚]", "when_linked": "꽃이 → 꼬치" }
+    ],
+    "notes": [
+      "옷 by itself ends with an unreleased t-like sound.",
+      "옷이 links the ㅅ to 이, so it sounds like an s/sh-like onset.",
+      "꽃이 links the final ㅊ, so you hear the aspirated ch-like sound."
+    ]
+  },
+  "next_syllable_starts_with_consonant": {
+    "rule": "Simple linking does not happen in the same way when the next syllable begins with an actual consonant.",
+    "comparison_table": [
+      {
+        "korean": "밥을",
+        "what_happens": "Final ㅂ links to vowel-initial 을"
+      },
+      {
+        "korean": "밥도",
+        "what_happens": "Next syllable begins with ㄷ, so no simple linking"
+      },
+      {
+        "korean": "책이",
+        "what_happens": "Final ㄱ links to vowel-initial 이"
+      },
+      {
+        "korean": "책상",
+        "what_happens": "Next syllable begins with ㅅ, so no simple linking"
+      }
+    ],
+    "note": "Other sound-change rules like nasal assimilation and tensification will be studied separately."
+  },
+  "vocabulary": [
+    {
+      "korean": "밥을",
+      "romanization": "babeul",
+      "bangla": "ভাতকে / খাবারকে",
+      "english": "Rice/meal as an object"
+    },
+    {
+      "korean": "책이",
+      "romanization": "chaegi",
+      "bangla": "বইটি",
+      "english": "The book (subject)"
+    },
+    {
+      "korean": "문을",
+      "romanization": "muneul",
+      "bangla": "দরজাকে",
+      "english": "The door (object)"
+    },
+    {
+      "korean": "집에",
+      "romanization": "jibe",
+      "bangla": "বাড়িতে / বাড়ির দিকে",
+      "english": "At/to home"
+    },
+    {
+      "korean": "강아지",
+      "romanization": "gangaji",
+      "bangla": "কুকুরছানা",
+      "english": "Puppy"
+    }
+  ],
+  "guided_pronunciation_practice": {
+    "rounds": [
+      {
+        "round": "Round 1 — final ㅂ",
+        "pairs": ["밥을 → 바블", "집에 → 지베"]
+      },
+      {
+        "round": "Round 2 — final ㄱ",
+        "pairs": ["책이 → 채기", "한국어 → 한구거"]
+      },
+      {
+        "round": "Round 3 — final ㄴ and ㄹ",
+        "pairs": ["문을 → 무늘", "물이 → 무리"]
+      },
+      {
+        "round": "Round 4 — final ㅅ and ㅊ",
+        "pairs": ["옷이 → 오시", "꽃이 → 꼬치"]
+      }
+    ],
+    "mouth_position_tip": "When linking, avoid closing your mouth completely between the two syllables. For final ㅂ, release the lips into the following vowel rather than stopping and adding a new vowel. For ㄴ and ㄹ, let your tongue move smoothly into the next syllable."
+  },
+  "guided_practice": {
+    "exercise_a_connected_pronunciation": [
+      { "written": "밥을", "answer": "바블" },
+      { "written": "집에", "answer": "지베" },
+      { "written": "책이", "answer": "채기" },
+      { "written": "문을", "answer": "무늘" },
+      { "written": "옷이", "answer": "오시" }
+    ],
+    "exercise_b_stays_in_place": {
+      "items": ["강아지", "물이", "밥을"],
+      "answer": "In 강아지, final ㅇ stays in place. In 물이 and 밥을, the final ㄹ and ㅂ link to the following vowel."
+    }
+  },
+  "mini_quiz": [
+    {
+      "question": "What does 연음 mean?",
+      "options": [
+        "Adding a new vowel",
+        "Connecting sounds between syllables",
+        "Changing the written spelling",
+        "Removing a consonant"
+      ]
+    },
+    {
+      "question": "How is 밥을 pronounced in connected speech?",
+      "options": ["바블", "밥을 with a strong pause", "바파", "바망"]
+    },
+    {
+      "question": "What happens to final ㅇ in 강아지?",
+      "options": [
+        "It becomes silent",
+        "It moves to the next syllable",
+        "It remains as ng",
+        "It becomes an m"
+      ]
+    },
+    {
+      "question": "Why does 옷이 sound different from 옷 before a pause?",
+      "options": [
+        "The spelling changes",
+        "The ㅅ links to the following vowel",
+        "The vowel disappears",
+        "The word gains an extra syllable"
+      ]
+    },
+    {
+      "question": "Which word demonstrates linking of final ㄱ?",
+      "options": ["강아지", "책이", "밥도", "산"]
+    }
+  ],
+  "todays_recap": [
+    "I understand what 연음 means.",
+    "I can recognize when a final consonant links to the following vowel.",
+    "I know that initial ㅇ is a silent placeholder.",
+    "I understand why final ㅇ remains in 강아지.",
+    "I can read 밥을, 책이, 문을 and 집에.",
+    "I understand why 옷이 sounds different from 옷 before a pause."
+  ],
+  "key_distinction": "Korean spelling generally stays the same even when connected pronunciation changes. Learn both the written form and the spoken form.",
+  "next_lesson": "Lesson 07: Consolidate batchim and learn 비음화 (nasalization) and 된소리되기 (tensification)."
+}

@@ -1,0 +1,342 @@
+{
+  "id": 19,
+  "series": "Daily Korean",
+  "lesson_number": "19",
+  "level": "Beginner",
+  "title": "Connecting Sentences Naturally",
+  "subtitle": "আজকের পাঠ · Today's lesson",
+  "todays_goals": [
+    "I studied Korean and watched a movie.",
+    "I was tired, so I rested.",
+    "I wanted to go, but I couldn't.",
+    "I will eat and then study."
+  ],
+  "main_expressions": ["그리고", "그래서", "하지만", "-고"],
+  "connectors": {
+    "geurigo": {
+      "word": "그리고",
+      "meaning": "And / এবং",
+      "structure": "Sentence 1 + 그리고 + Sentence 2",
+      "pronunciation": "geu-ri-go (Bangla approx.: গুরিগো)",
+      "examples": [
+        {
+          "korean": "저는 한국어를 공부해요. 그리고 영어도 공부해요.",
+          "romanization": "jeoneun hangugeoreul gongbuhaeyo. geurigo yeongeodo gongbuhaeyo.",
+          "english": "I study Korean. And I also study English.",
+          "bangla": "আমি কোরিয়ান পড়ি। এবং ইংরেজিও পড়ি।"
+        },
+        {
+          "korean": "아침을 먹었어요. 그리고 학교에 갔어요.",
+          "english": "I ate breakfast. And then I went to school.",
+          "bangla": "আমি নাশতা খেয়েছিলাম। তারপর স্কুলে গিয়েছিলাম।"
+        },
+        {
+          "korean": "친구를 만났어요. 그리고 영화를 봤어요.",
+          "english": "I met my friend. And I watched a movie.",
+          "bangla": "বন্ধুর সঙ্গে দেখা করেছিলাম। এবং একটি সিনেমা দেখেছিলাম।"
+        }
+      ]
+    },
+    "geuraeseo": {
+      "word": "그래서",
+      "meaning": "So / Therefore / তাই",
+      "structure": "Reason + 그래서 + Result",
+      "pronunciation": "geu-rae-seo (Bangla approx.: গুরেসঅ)",
+      "examples": [
+        {
+          "korean": "피곤해요. 그래서 쉬어요.",
+          "english": "I'm tired. So I rest.",
+          "bangla": "আমি ক্লান্ত। তাই বিশ্রাম নিই।"
+        },
+        {
+          "korean": "배가 고팠어요. 그래서 밥을 먹었어요.",
+          "english": "I was hungry. So I ate.",
+          "bangla": "আমার ক্ষুধা লেগেছিল। তাই খেয়েছিলাম।"
+        },
+        {
+          "korean": "비가 왔어요. 그래서 집에 있었어요.",
+          "english": "It rained. So I stayed home.",
+          "bangla": "বৃষ্টি হয়েছিল। তাই বাড়িতে ছিলাম।"
+        }
+      ]
+    },
+    "hajiman": {
+      "word": "하지만",
+      "meaning": "But / কিন্তু",
+      "structure": "Sentence 1 + 하지만 + Sentence 2",
+      "pronunciation": "ha-ji-man (Bangla approx.: হাজিমান)",
+      "examples": [
+        {
+          "korean": "한국어는 어려워요. 하지만 재미있어요.",
+          "english": "Korean is difficult. But it's interesting.",
+          "bangla": "কোরিয়ান কঠিন। কিন্তু মজার।"
+        },
+        {
+          "korean": "가고 싶었어요. 하지만 시간이 없었어요.",
+          "english": "I wanted to go. But I didn't have time.",
+          "bangla": "আমি যেতে চেয়েছিলাম। কিন্তু সময় ছিল না।"
+        },
+        {
+          "korean": "피곤해요. 하지만 공부할 거예요.",
+          "english": "I'm tired. But I will study.",
+          "bangla": "আমি ক্লান্ত। কিন্তু পড়াশোনা করব।"
+        }
+      ]
+    },
+    "go": {
+      "word": "-고",
+      "meaning": "And / and then (attaches directly to verb or adjective stem)",
+      "formation": "Verb stem + 고 (works with both vowel-ending and consonant-ending stems)",
+      "table": [
+        { "dictionary_form": "먹다", "stem": "먹", "connected_form": "먹고" },
+        { "dictionary_form": "가다", "stem": "가", "connected_form": "가고" },
+        { "dictionary_form": "보다", "stem": "보", "connected_form": "보고" },
+        { "dictionary_form": "읽다", "stem": "읽", "connected_form": "읽고" },
+        {
+          "dictionary_form": "공부하다",
+          "stem": "공부하",
+          "connected_form": "공부하고"
+        },
+        { "dictionary_form": "쉬다", "stem": "쉬", "connected_form": "쉬고" },
+        {
+          "dictionary_form": "예쁘다",
+          "stem": "예쁘",
+          "connected_form": "예쁘고"
+        },
+        { "dictionary_form": "크다", "stem": "크", "connected_form": "크고" }
+      ],
+      "examples": [
+        {
+          "korean": "밥을 먹고 학교에 갔어요.",
+          "romanization": "babeul meokgo hakgyoe gasseoyo",
+          "english": "I ate and went to school.",
+          "bangla": "ভাত খেয়ে স্কুলে গিয়েছিলাম।"
+        },
+        {
+          "korean": "친구를 만나고 영화를 봤어요.",
+          "english": "I met my friend and watched a movie.",
+          "bangla": "বন্ধুর সঙ্গে দেখা করে সিনেমা দেখেছিলাম।"
+        },
+        {
+          "korean": "한국어를 공부하고 책을 읽어요.",
+          "english": "I study Korean and read books.",
+          "bangla": "কোরিয়ান পড়ি এবং বই পড়ি।"
+        }
+      ],
+      "sequence_note": "Can express a sequence (밥을 먹고 잤어요) or simply connect two actions/descriptions (키가 크고 친절해요)."
+    }
+  },
+  "geurigo_vs_go": {
+    "geurigo": "Connects separate sentences or ideas (저는 공부해요. 그리고 운동해요.). Cannot attach directly to a verb stem.",
+    "go": "Attaches to a verb/adjective stem (저는 공부하고 운동해요.)."
+  },
+  "combining_with_tenses": {
+    "key_principle": "In a connected action sequence, the first verb takes -고, while the final verb carries the tense ending.",
+    "table": [
+      { "korean": "먹고 잤어요.", "english": "I ate and slept." },
+      { "korean": "공부하고 있어요.", "english": "I am studying." },
+      { "korean": "공부하고 쉬었어요.", "english": "I studied and rested." },
+      { "korean": "공부하고 쉴 거예요.", "english": "I will study and rest." },
+      {
+        "korean": "학교에 가고 친구를 만날 거예요.",
+        "english": "I will go to school and meet a friend."
+      }
+    ]
+  },
+  "go_sipeoyo": {
+    "pattern": "Verb stem + 고 싶어요",
+    "meaning": "Want to do something (used for your own desires in ordinary beginner conversations)",
+    "examples": [
+      {
+        "korean": "가고 싶어요.",
+        "english": "I want to go.",
+        "bangla": "যেতে চাই।"
+      },
+      {
+        "korean": "먹고 싶어요.",
+        "english": "I want to eat.",
+        "bangla": "খেতে চাই।"
+      },
+      {
+        "korean": "배우고 싶어요.",
+        "english": "I want to learn.",
+        "bangla": "শিখতে চাই।"
+      },
+      {
+        "korean": "자고 싶어요.",
+        "english": "I want to sleep.",
+        "bangla": "ঘুমাতে চাই।"
+      },
+      {
+        "korean": "한국에 가고 싶어요.",
+        "english": "I want to go to Korea.",
+        "bangla": "কোরিয়ায় যেতে চাই।"
+      }
+    ],
+    "comparison": [
+      "가요 = I go.",
+      "갈 거예요 = I will go.",
+      "가고 싶어요 = I want to go."
+    ]
+  },
+  "new_vocabulary": [
+    {
+      "korean": "피곤하다",
+      "romanization": "pigonhada",
+      "bangla_approx": "পিগোনহাদা",
+      "meaning": "To be tired"
+    },
+    {
+      "korean": "배고프다",
+      "romanization": "baegopeuda",
+      "bangla_approx": "বেগোপুদা",
+      "meaning": "To be hungry"
+    },
+    {
+      "korean": "재미있다",
+      "romanization": "jaemiitda",
+      "bangla_approx": "জেমিইত্তা",
+      "meaning": "To be interesting/fun"
+    },
+    {
+      "korean": "어렵다",
+      "romanization": "eoryeopda",
+      "bangla_approx": "অরিয়পদা",
+      "meaning": "To be difficult"
+    },
+    {
+      "korean": "쉽다",
+      "romanization": "swipda",
+      "bangla_approx": "শুইপদা",
+      "meaning": "To be easy"
+    },
+    {
+      "korean": "비",
+      "romanization": "bi",
+      "bangla_approx": "বি",
+      "meaning": "Rain"
+    },
+    {
+      "korean": "시간",
+      "romanization": "sigan",
+      "bangla_approx": "শিগান",
+      "meaning": "Time"
+    },
+    {
+      "korean": "돈",
+      "romanization": "don",
+      "bangla_approx": "দোন",
+      "meaning": "Money"
+    },
+    {
+      "korean": "운동",
+      "romanization": "undong",
+      "bangla_approx": "উন্দোং",
+      "meaning": "Exercise"
+    },
+    {
+      "korean": "쉬다",
+      "romanization": "swida",
+      "bangla_approx": "শুইদা",
+      "meaning": "To rest"
+    },
+    {
+      "korean": "원하다",
+      "romanization": "wonhada",
+      "bangla_approx": "ওনহাদা",
+      "meaning": "To want"
+    },
+    {
+      "korean": "재미",
+      "romanization": "jaemi",
+      "bangla_approx": "জেমি",
+      "meaning": "Fun / interest"
+    }
+  ],
+  "reading_practice": {
+    "korean": "어제는 조금 피곤했어요. 그래서 집에서 쉬었어요. 밥을 먹고 한국어를 공부했어요. 한국어는 조금 어려워요. 하지만 재미있어요. 내일도 한국어를 공부할 거예요.",
+    "english": "Yesterday, I was a little tired. So I rested at home. I ate and studied Korean. Korean is a little difficult. But it's interesting. I will study Korean tomorrow too.",
+    "bangla": "গতকাল আমি একটু ক্লান্ত ছিলাম। তাই বাড়িতে বিশ্রাম নিয়েছিলাম। খাবার খেয়ে কোরিয়ান পড়েছিলাম। কোরিয়ান একটু কঠিন। কিন্তু মজার। আগামীকালও কোরিয়ান পড়ব।"
+  },
+  "guided_practice": [
+    "I am tired, so I will rest.",
+    "I ate breakfast and went to school.",
+    "Korean is difficult, but interesting.",
+    "I met my friend and watched a movie.",
+    "I want to learn Korean.",
+    "I wanted to go, but I didn't have time.",
+    "I will study and exercise tomorrow.",
+    "I am hungry, so I will eat.",
+    "I want to go to Korea.",
+    "I studied Korean and then slept."
+  ],
+  "quiz": [
+    {
+      "question": "Which word means 'therefore / so'?",
+      "options": ["그리고", "그래서", "하지만"]
+    },
+    {
+      "question": "Which word means 'but'?",
+      "options": ["하지만", "그리고", "그래서"]
+    },
+    {
+      "question": "What is the -고 form of 먹다?",
+      "options": ["먹어고", "먹고", "먹이고"]
+    },
+    {
+      "question": "How do you say 'I want to go'?",
+      "options": ["갈 거예요", "갔어요", "가고 싶어요"]
+    },
+    {
+      "question": "Which sentence means 'I ate and went to school'?",
+      "options": [
+        "밥을 먹고 학교에 갔어요.",
+        "밥을 그래서 학교에 갔어요.",
+        "밥을 먹지만 학교에 갔어요."
+      ]
+    },
+    {
+      "question": "Complete: 피곤해요. ____ 쉬어요.",
+      "options": ["하지만", "그래서", "그리고"]
+    }
+  ],
+  "cumulative_revision": [
+    {
+      "lesson": "11",
+      "topic": "Basic sentence structure",
+      "example": "저는 학생이에요."
+    },
+    { "lesson": "12", "topic": "Present tense", "example": "밥을 먹어요." },
+    { "lesson": "13", "topic": "Negation", "example": "밥을 안 먹어요." },
+    { "lesson": "14", "topic": "Questions", "example": "뭐 먹어요?" },
+    {
+      "lesson": "15",
+      "topic": "Location particles",
+      "example": "학교에서 공부해요."
+    },
+    {
+      "lesson": "16",
+      "topic": "Time expressions",
+      "example": "내일 공부해요."
+    },
+    { "lesson": "17", "topic": "Past tense", "example": "어제 공부했어요." },
+    {
+      "lesson": "18",
+      "topic": "Future tense",
+      "example": "내일 공부할 거예요."
+    },
+    {
+      "lesson": "19",
+      "topic": "Connecting sentences",
+      "example": "공부하고 쉬어요."
+    }
+  ],
+  "five_sentences_to_memorize": [
+    "한국어를 공부하고 싶어요. — I want to study Korean.",
+    "피곤해요. 그래서 쉬어요. — I'm tired, so I rest.",
+    "어렵지만 재미있어요. — It's difficult, but interesting.",
+    "밥을 먹고 학교에 갔어요. — I ate and went to school.",
+    "내일 공부하고 운동할 거예요. — Tomorrow I'll study and exercise."
+  ],
+  "next_lesson": "Lesson 20: Making Requests and Giving Instructions (-(으)세요, 주세요)"
+}

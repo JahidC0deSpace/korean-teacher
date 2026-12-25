@@ -1,0 +1,391 @@
+{
+  "id": 22,
+  "series": "Daily Korean",
+  "lesson_number": "22",
+  "level": "Beginner",
+  "title": "Comparisons: 더, 보다, 제일",
+  "subtitle": "আজকের পাঠ · Today's lesson",
+  "todays_goals": [
+    "Korean is easier than Japanese.",
+    "This book is more interesting.",
+    "Which one is better?",
+    "This is the most expensive.",
+    "I like tea more than coffee."
+  ],
+  "main_expressions": ["보다 — than", "더 — more", "제일 / 가장 — the most"],
+  "grammar_points": {
+    "boda": {
+      "word": "보다",
+      "meaning": "Than (marks the comparison, similar to 'চেয়ে' in Bangla)",
+      "structure": "A + 보다 + B + adjective",
+      "lead_example": {
+        "korean": "한국어가 영어보다 어려워요.",
+        "romanization": "hangugeo-ga yeongeo-boda eoryeowoyo",
+        "bangla_pronunciation": "হানগুগঅ-গা ইয়ংগঅ-বোদা অরিয়ওয়োয়ো",
+        "english": "Korean is more difficult than English."
+      },
+      "examples": [
+        {
+          "korean": "오늘이 어제보다 더 추워요.",
+          "english": "Today is colder than yesterday.",
+          "bangla": "আজ গতকালের চেয়ে বেশি ঠান্ডা।"
+        },
+        {
+          "korean": "서울이 부산보다 커요.",
+          "english": "Seoul is bigger than Busan.",
+          "bangla": "সিউল বুসানের চেয়ে বড়।"
+        },
+        {
+          "korean": "이 책이 저 책보다 재미있어요.",
+          "english": "This book is more interesting than that book.",
+          "bangla": "এই বইটি ওই বইটির চেয়ে বেশি মজার।"
+        },
+        {
+          "korean": "수학이 과학보다 어려워요.",
+          "english": "Mathematics is more difficult than science.",
+          "bangla": "গণিত বিজ্ঞানের চেয়ে কঠিন।"
+        }
+      ]
+    },
+    "deo": {
+      "word": "더",
+      "meaning": "More / to a greater degree",
+      "examples": [
+        {
+          "korean": "더 커요.",
+          "romanization": "deo keoyo",
+          "english": "It's bigger.",
+          "bangla": "আরও বড়।"
+        },
+        {
+          "korean": "더 비싸요.",
+          "romanization": "deo bissayo",
+          "english": "It's more expensive.",
+          "bangla": "আরও দামি।"
+        },
+        {
+          "korean": "더 빨라요.",
+          "romanization": "deo ppallayo",
+          "english": "It's faster.",
+          "bangla": "আরও দ্রুত।"
+        },
+        {
+          "korean": "더 공부해요.",
+          "romanization": "deo gongbuhaeyo",
+          "english": "I study more.",
+          "bangla": "আমি আরও পড়াশোনা করি।"
+        }
+      ],
+      "combining_boda_and_deo": {
+        "structure": "A보다 B가 더 + adjective",
+        "examples": [
+          "영어보다 한국어가 더 재미있어요. — Korean is more interesting than English.",
+          "커피보다 차가 더 좋아요. — Tea is better than coffee.",
+          "어제보다 오늘이 더 따뜻해요. — Today is warmer than yesterday."
+        ],
+        "omission_note": "더 can be omitted (서울이 부산보다 커요 vs. 서울이 부산보다 더 커요)."
+      }
+    },
+    "jeil_and_gajang": {
+      "words": ["제일", "가장"],
+      "meaning": "The most (generally interchangeable in everyday use)",
+      "structure": "Subject + 제일/가장 + adjective",
+      "examples": [
+        {
+          "korean": "이게 제일 좋아요.",
+          "english": "This is the best.",
+          "bangla": "এটা সবচেয়ে ভালো।"
+        },
+        {
+          "korean": "한국어가 가장 재미있어요.",
+          "english": "Korean is the most interesting.",
+          "bangla": "কোরিয়ান সবচেয়ে মজার।"
+        },
+        {
+          "korean": "여기가 제일 조용해요.",
+          "english": "This place is the quietest.",
+          "bangla": "এই জায়গাটি সবচেয়ে শান্ত।"
+        },
+        {
+          "korean": "이 가방이 가장 비싸요.",
+          "english": "This bag is the most expensive.",
+          "bangla": "এই ব্যাগটি সবচেয়ে দামি।"
+        }
+      ],
+      "degree_comparison": [
+        {
+          "dictionary_form": "작다",
+          "base": "작아요 (Small)",
+          "comparative": "더 작아요 (Smaller)",
+          "superlative": "제일 작아요 (Smallest)"
+        },
+        {
+          "dictionary_form": "비싸다",
+          "base": "비싸요 (Expensive)",
+          "comparative": "더 비싸요 (More expensive)",
+          "superlative": "제일 비싸요 (Most expensive)"
+        }
+      ]
+    }
+  },
+  "asking_comparisons": {
+    "questions": [
+      {
+        "korean": "뭐가 더 좋아요?",
+        "english": "Which is better?",
+        "bangla": "কোনটা বেশি ভালো?"
+      },
+      {
+        "korean": "어느 것이 더 커요?",
+        "english": "Which one is bigger?",
+        "bangla": "কোনটি বেশি বড়?"
+      },
+      {
+        "korean": "뭐가 제일 맛있어요?",
+        "english": "Which is the most delicious?",
+        "bangla": "কোনটি সবচেয়ে সুস্বাদু?"
+      },
+      {
+        "korean": "어느 쪽이 더 가까워요?",
+        "english": "Which side is closer?",
+        "bangla": "কোন দিকটি বেশি কাছে?"
+      },
+      {
+        "korean": "어떤 게 더 편해요?",
+        "english": "Which one is more comfortable?",
+        "bangla": "কোনটি বেশি আরামদায়ক?"
+      }
+    ],
+    "question_words": [
+      "뭐 = what",
+      "어느 = which",
+      "어떤 = what kind of / which",
+      "것 = thing",
+      "게 = shortened form of 것이"
+    ]
+  },
+  "expressing_preferences": {
+    "structure": "A보다 B를 더 좋아해요 (I like B more than A)",
+    "examples": [
+      {
+        "korean": "커피보다 차를 더 좋아해요.",
+        "english": "I like tea more than coffee.",
+        "bangla": "আমি কফির চেয়ে চা বেশি পছন্দ করি।"
+      },
+      {
+        "korean": "영화보다 드라마를 더 좋아해요.",
+        "english": "I like dramas more than movies."
+      },
+      {
+        "korean": "여름보다 겨울을 더 좋아해요.",
+        "english": "I like winter more than summer."
+      },
+      {
+        "korean": "축구보다 농구를 더 좋아해요.",
+        "english": "I like basketball more than football/soccer."
+      }
+    ],
+    "distinction": [
+      "차가 더 좋아요. — Tea is better / I prefer tea. (uses 좋아요)",
+      "차를 더 좋아해요. — I like tea more. (uses 좋아하다 with 를)"
+    ]
+  },
+  "comparison_vocabulary": {
+    "opposite_pairs": [
+      {
+        "korean": "크다 / 작다",
+        "english": "Big / Small",
+        "bangla": "বড় / ছোট"
+      },
+      {
+        "korean": "길다 / 짧다",
+        "english": "Long / Short",
+        "bangla": "লম্বা / খাটো"
+      },
+      {
+        "korean": "높다 / 낮다",
+        "english": "High / Low",
+        "bangla": "উঁচু / নিচু"
+      },
+      {
+        "korean": "빠르다 / 느리다",
+        "english": "Fast / Slow",
+        "bangla": "দ্রুত / ধীর"
+      },
+      {
+        "korean": "비싸다 / 싸다",
+        "english": "Expensive / Cheap",
+        "bangla": "দামি / সস্তা"
+      },
+      {
+        "korean": "쉽다 / 어렵다",
+        "english": "Easy / Difficult",
+        "bangla": "সহজ / কঠিন"
+      },
+      {
+        "korean": "좋다 / 나쁘다",
+        "english": "Good / Bad",
+        "bangla": "ভালো / খারাপ"
+      },
+      {
+        "korean": "맛있다 / 맛없다",
+        "english": "Delicious / Not tasty",
+        "bangla": "সুস্বাদু / বিস্বাদ"
+      },
+      {
+        "korean": "따뜻하다 / 춥다",
+        "english": "Warm / Cold",
+        "bangla": "উষ্ণ / ঠান্ডা"
+      },
+      {
+        "korean": "가깝다 / 멀다",
+        "english": "Near / Far",
+        "bangla": "কাছে / দূরে"
+      },
+      {
+        "korean": "재미있다 / 재미없다",
+        "english": "Interesting / Boring",
+        "bangla": "মজার / বিরক্তিকর"
+      },
+      {
+        "korean": "편하다 / 불편하다",
+        "english": "Comfortable / Uncomfortable",
+        "bangla": "আরামদায়ক / অস্বস্তিকর"
+      }
+    ],
+    "b_irregular_note": [
+      "쉽다 → 쉬워요 (not 쉽어요)",
+      "어렵다 → 어려워요",
+      "가깝다 → 가까워요"
+    ]
+  },
+  "pronunciation_workshop": [
+    { "korean": "보다", "romanization": "bo-da", "bangla": "বো-দা" },
+    { "korean": "더", "romanization": "deo", "bangla": "দঅ (approximation)" },
+    { "korean": "제일", "romanization": "je-il", "bangla": "জে-ইল" },
+    { "korean": "좋아요", "romanization": "jo-a-yo", "approx": "[조아요]" }
+  ],
+  "mini_dialogue": {
+    "title": "Choosing a drink",
+    "lines": [
+      {
+        "speaker": "A",
+        "korean": "커피하고 차 중에 뭐가 더 좋아요?",
+        "english": "Between coffee and tea, which do you prefer?"
+      },
+      {
+        "speaker": "B",
+        "korean": "저는 차를 더 좋아해요.",
+        "english": "I prefer tea."
+      },
+      { "speaker": "A", "korean": "왜요?", "english": "Why?" },
+      {
+        "speaker": "B",
+        "korean": "차가 커피보다 더 편안해요.",
+        "english": "Tea is more relaxing than coffee."
+      },
+      {
+        "speaker": "A",
+        "korean": "어떤 차가 제일 좋아요?",
+        "english": "Which tea do you like best?"
+      },
+      {
+        "speaker": "B",
+        "korean": "녹차가 제일 좋아요.",
+        "english": "I like green tea best."
+      }
+    ],
+    "new_vocabulary": [
+      "중에 = among / between",
+      "왜 = why",
+      "편안하다 = to be comfortable / relaxing",
+      "녹차 = green tea"
+    ]
+  },
+  "guided_practice": [
+    "Today is colder than yesterday.",
+    "This book is more interesting than that book.",
+    "I like tea more than coffee.",
+    "Which one is bigger?",
+    "This is the most expensive.",
+    "Korean is easier than Japanese.",
+    "Which food is the most delicious?",
+    "I like winter the most."
+  ],
+  "quiz": [
+    {
+      "question": "What does 보다 mean in a comparison?",
+      "options": ["More", "Than", "The most"]
+    },
+    {
+      "question": "How do you say 'more expensive'?",
+      "options": ["제일 비싸요", "더 비싸요", "비싸보다"]
+    },
+    {
+      "question": "Which means 'the most delicious'?",
+      "options": ["더 맛있어요", "맛있어요", "제일 맛있어요"]
+    },
+    {
+      "question": "How do you say 'I like tea more than coffee'?",
+      "options": [
+        "커피보다 차를 더 좋아해요.",
+        "차보다 커피를 더 좋아해요.",
+        "커피가 차보다 제일 좋아요."
+      ]
+    },
+    {
+      "question": "Which question means 'Which one is better?'",
+      "options": ["뭐가 더 좋아요?", "뭐가 더 비싸요?", "어디에 있어요?"]
+    },
+    {
+      "question": "What does 한국어가 영어보다 쉬워요 mean?",
+      "options": [
+        "English is easier than Korean.",
+        "Korean is easier than English.",
+        "Korean is the most difficult."
+      ]
+    }
+  ],
+  "cumulative_revision": [
+    {
+      "lesson": "11",
+      "topic": "Sentence structure and particles",
+      "example": "저는 학생이에요."
+    },
+    { "lesson": "12", "topic": "Present tense", "example": "밥을 먹어요." },
+    { "lesson": "13", "topic": "Negation", "example": "안 먹어요." },
+    { "lesson": "14", "topic": "Questions", "example": "뭐 해요?" },
+    { "lesson": "15", "topic": "Location", "example": "학교에서 공부해요." },
+    {
+      "lesson": "16",
+      "topic": "Time expressions",
+      "example": "아침에 운동해요."
+    },
+    { "lesson": "17", "topic": "Past tense", "example": "공부했어요." },
+    { "lesson": "18", "topic": "Future tense", "example": "공부할 거예요." },
+    {
+      "lesson": "19",
+      "topic": "Sentence connectors",
+      "example": "공부하고 쉬어요."
+    },
+    { "lesson": "20", "topic": "Polite requests", "example": "도와주세요." },
+    {
+      "lesson": "21",
+      "topic": "Ability and permission",
+      "example": "읽을 수 있어요."
+    },
+    {
+      "lesson": "22",
+      "topic": "Comparisons",
+      "example": "한국어가 더 재미있어요."
+    }
+  ],
+  "five_sentences_to_remember": [
+    "한국어가 영어보다 쉬워요. — Korean is easier than English.",
+    "오늘이 어제보다 더 추워요. — Today is colder than yesterday.",
+    "커피보다 차를 더 좋아해요. — I like tea more than coffee.",
+    "뭐가 제일 맛있어요? — What is the most delicious?",
+    "이 책이 제일 재미있어요. — This book is the most interesting."
+  ],
+  "next_lesson": "Lesson 23: Wanting to Do Something with -고 싶어요"
+}

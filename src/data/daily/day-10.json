@@ -1,0 +1,381 @@
+{
+  "id": 10,
+  "series": "Daily Korean",
+  "lesson_number": "10",
+  "level": "Beginner",
+  "title": "Level 1: Hangul foundations — 겹받침 (Double final consonants)",
+  "estimated_duration": "20–25 minutes",
+  "todays_goals": [
+    "Recognize all 11 double batchim combinations.",
+    "Understand which consonant is pronounced before a pause or another consonant.",
+    "Learn what happens when a vowel follows.",
+    "Practise common words such as 읽다, 앉다, 없다 and 많다."
+  ],
+  "quick_revision": {
+    "table": [
+      { "rule": "Basic batchim", "written": "밥", "pronounced": "[밥]" },
+      { "rule": "Sound linking", "written": "밥을", "pronounced": "[바블]" },
+      { "rule": "Nasalization", "written": "국물", "pronounced": "[궁물]" },
+      { "rule": "Tensification", "written": "학교", "pronounced": "[학꾜]" },
+      { "rule": "Liquidization", "written": "신라", "pronounced": "[실라]" },
+      { "rule": "Palatalization", "written": "같이", "pronounced": "[가치]" },
+      { "rule": "ㅎ aspiration", "written": "좋다", "pronounced": "[조타]" }
+    ]
+  },
+  "gyeop_batchim_vs_ssang_batchim": {
+    "gyeop_batchim": {
+      "definition": "Two different consonant letters occupying the final position.",
+      "examples": ["ㄺ (닭)", "ㄻ (삶)", "ㄳ (넋)", "ㅄ (값)"]
+    },
+    "ssang_batchim": {
+      "definition": "One tense consonant letter, not two different consonants sharing the final position.",
+      "examples": ["ㄲ (밖)", "ㅆ (있다)"]
+    }
+  },
+  "eleven_double_batchim": [
+    "ㄳ",
+    "ㄵ",
+    "ㄶ",
+    "ㄺ",
+    "ㄻ",
+    "ㄼ",
+    "ㄽ",
+    "ㄾ",
+    "ㄿ",
+    "ㅀ",
+    "ㅄ"
+  ],
+  "rule_one_before_pause_or_consonant": {
+    "explanation": "Korean syllables generally cannot pronounce two separate final consonant sounds in the same final position. When followed by a pause or consonant, one consonant is usually selected.",
+    "group_a_keep_first": [
+      {
+        "double_batchim": "ㄳ",
+        "remaining_sound": "ㄱ",
+        "example": "넋",
+        "pronunciation": "[넉]"
+      },
+      {
+        "double_batchim": "ㄵ",
+        "remaining_sound": "ㄴ",
+        "example": "앉다",
+        "pronunciation": "[안따]"
+      },
+      {
+        "double_batchim": "ㄼ",
+        "remaining_sound": "ㄹ",
+        "example": "넓다",
+        "pronunciation": "[널따]"
+      },
+      {
+        "double_batchim": "ㄽ",
+        "remaining_sound": "ㄹ",
+        "example": "외곬",
+        "pronunciation": "[외골]"
+      },
+      {
+        "double_batchim": "ㄾ",
+        "remaining_sound": "ㄹ",
+        "example": "핥다",
+        "pronunciation": "[할따]"
+      },
+      {
+        "double_batchim": "ㅄ",
+        "remaining_sound": "ㅂ",
+        "example": "값",
+        "pronunciation": "[갑]"
+      }
+    ],
+    "group_b_keep_second": [
+      {
+        "double_batchim": "ㄺ",
+        "remaining_sound": "ㄱ",
+        "example": "닭",
+        "pronunciation": "[닥]"
+      },
+      {
+        "double_batchim": "ㄻ",
+        "remaining_sound": "ㅁ",
+        "example": "삶",
+        "pronunciation": "[삼]"
+      },
+      {
+        "double_batchim": "ㄿ",
+        "remaining_sound": "ㅂ",
+        "example": "읊다",
+        "pronunciation": "[읍따]"
+      }
+    ],
+    "group_c_special_h": [
+      {
+        "double_batchim": "ㄶ",
+        "remaining_sound": "ㄴ",
+        "example": "많다",
+        "pronunciation": "[만타]"
+      },
+      {
+        "double_batchim": "ㅀ",
+        "remaining_sound": "ㄹ",
+        "example": "싫다",
+        "pronunciation": "[실타]"
+      }
+    ],
+    "memory_trick": [
+      "ㄺ, ㄻ and ㄿ: usually keep the second consonant.",
+      "Most other double batchim: keep the first consonant.",
+      "ㄶ and ㅀ: remember the special behaviour of ㅎ (aspirates a following consonant)."
+    ],
+    "reference": "Articles 10 and 11 of the Korean Standard Pronunciation Rules."
+  },
+  "common_combinations": [
+    {
+      "cluster": "ㄺ",
+      "examples": [
+        {
+          "written": "닭",
+          "spoken": "[닥]",
+          "before_vowel": "닭이 → [달기]",
+          "meaning_bangla": "মুরগি",
+          "meaning_english": "Chicken"
+        },
+        {
+          "written": "읽다",
+          "spoken": "[익따]",
+          "before_vowel": "읽어요 → [일거요]",
+          "meaning_bangla": "পড়া",
+          "meaning_english": "To read"
+        }
+      ],
+      "exception": "When a verb stem ending in ㄺ is followed by an ending beginning with ㄱ, the ㄹ is retained instead (e.g., 읽고 → [일꼬], 맑게 → [말께])."
+    },
+    {
+      "cluster": "ㄵ",
+      "examples": [
+        {
+          "written": "앉다",
+          "spoken": "[안따]",
+          "before_vowel": "앉아요 → [안자요]",
+          "meaning_bangla": "বসা",
+          "meaning_english": "To sit"
+        }
+      ]
+    },
+    {
+      "cluster": "ㄶ",
+      "examples": [
+        {
+          "written": "많다",
+          "spoken": "[만타]",
+          "before_vowel": "많아요 → [마나요]",
+          "meaning_bangla": "অনেক / বেশি",
+          "meaning_english": "Many / much"
+        }
+      ]
+    },
+    {
+      "cluster": "ㄻ",
+      "examples": [
+        {
+          "written": "삶",
+          "spoken": "[삼]",
+          "before_vowel": "삶이 → [살미]",
+          "meaning_bangla": "জীবন",
+          "meaning_english": "Life"
+        }
+      ]
+    },
+    {
+      "cluster": "ㄼ",
+      "examples": [
+        {
+          "written": "넓다",
+          "spoken": "[널따]",
+          "before_vowel": "넓어 → [널버]",
+          "meaning_bangla": "চওড়া / প্রশস্ত",
+          "meaning_english": "Wide"
+        }
+      ],
+      "exception": "밟다 (to step on) is pronounced [밥따] before a consonant (e.g., 밟고 → [밥꼬], 밟아요 → [발바요])."
+    },
+    {
+      "cluster": "ㅄ",
+      "examples": [
+        {
+          "written": "없다",
+          "spoken": "[업따]",
+          "before_vowel": "없어요 → [업써요]",
+          "meaning_bangla": "নেই / অস্তিত্ব নেই",
+          "meaning_english": "To not exist / to be absent"
+        },
+        {
+          "written": "값",
+          "spoken": "[갑]",
+          "before_vowel": "값이 → [갑씨]",
+          "meaning_bangla": "দাম / মূল্য",
+          "meaning_english": "Price / value"
+        }
+      ],
+      "rule_note": "When the second consonant is ㅅ and it links into the following syllable, it is pronounced as ㅆ (e.g., 넋이 → [넉씨], 곬이 → [골씨])."
+    }
+  ],
+  "when_a_vowel_follows": {
+    "rules": [
+      "The first consonant stays at the bottom of the original syllable.",
+      "The second consonant moves to the beginning of the next syllable.",
+      "Special rules apply to ㅅ (becomes ㅆ) and ㅎ (disappears)."
+    ],
+    "comparison": {
+      "alone": "닭 → [닥]",
+      "before_vowel": "닭이 → [달기]",
+      "before_consonant": "닭도 → [닥또]"
+    },
+    "practice_table": [
+      {
+        "written": "닭이",
+        "spoken": "[달기]",
+        "what_happens": "ㄱ moves forward"
+      },
+      {
+        "written": "앉아",
+        "spoken": "[안자]",
+        "what_happens": "ㅈ moves forward"
+      },
+      {
+        "written": "삶이",
+        "spoken": "[살미]",
+        "what_happens": "ㅁ moves forward"
+      },
+      {
+        "written": "넓어",
+        "spoken": "[널버]",
+        "what_happens": "ㅂ moves forward"
+      },
+      {
+        "written": "핥아",
+        "spoken": "[할타]",
+        "what_happens": "ㅌ moves forward"
+      },
+      {
+        "written": "읊어",
+        "spoken": "[을퍼]",
+        "what_happens": "ㅍ moves forward"
+      },
+      {
+        "written": "값이",
+        "spoken": "[갑씨]",
+        "what_happens": "ㅅ moves and becomes ㅆ"
+      },
+      {
+        "written": "많아요",
+        "spoken": "[마나요]",
+        "what_happens": "ㅎ disappears; ㄴ links"
+      },
+      {
+        "written": "싫어요",
+        "spoken": "[시러요]",
+        "what_happens": "ㅎ disappears; ㄹ links"
+      }
+    ]
+  },
+  "practice_tips": [
+    "For ㄺ: begin with the first consonant's position, finish the first syllable, then move the second consonant into the next syllable when a vowel follows.",
+    "For ㄻ: keep the lips closed for ㅁ and let the nasal sound finish naturally.",
+    "For ㅄ: finish the first syllable with closed lips, then release into the next syllable's ㅆ sound when a vowel follows.",
+    "Do not insert a vowel between the two consonants."
+  ],
+  "vocabulary": [
+    {
+      "korean": "닭",
+      "spoken": "[닥]",
+      "bangla": "মুরগি",
+      "english": "Chicken"
+    },
+    {
+      "korean": "읽다",
+      "spoken": "[익따]",
+      "bangla": "পড়া",
+      "english": "To read"
+    },
+    {
+      "korean": "앉다",
+      "spoken": "[안따]",
+      "bangla": "বসা",
+      "english": "To sit"
+    },
+    {
+      "korean": "없다",
+      "spoken": "[업따]",
+      "bangla": "নেই / থাকা নয়",
+      "english": "To be absent / not exist"
+    },
+    {
+      "korean": "넓다",
+      "spoken": "[널따]",
+      "bangla": "প্রশস্ত / চওড়া",
+      "english": "Wide"
+    },
+    { "korean": "삶", "spoken": "[삼]", "bangla": "জীবন", "english": "Life" },
+    {
+      "korean": "값",
+      "spoken": "[갑]",
+      "bangla": "দাম / মূল্য",
+      "english": "Price / value"
+    },
+    {
+      "korean": "싫다",
+      "spoken": "[실타]",
+      "bangla": "অপছন্দ করা / ভালো না লাগা",
+      "english": "To dislike"
+    }
+  ],
+  "guided_practice": {
+    "exercise_a_identify_cluster": ["닭", "앉다", "삶", "없다", "넓다"],
+    "exercise_b_choose_pronunciation": [
+      { "word": "닭 alone", "options": ["[닥]", "[달]", "[달그]"] },
+      { "word": "읽어요", "options": ["[익어요]", "[일거요]", "[일크요]"] },
+      { "word": "앉아요", "options": ["[안자요]", "[안짜요]", "[안따요]"] },
+      {
+        "word": "없어요",
+        "options": [
+          "[업서요]",
+          "[업써요]",
+          "[없어요] with both consonants fully pronounced"
+        ]
+      },
+      { "word": "많아요", "options": ["[만타요]", "[마나요]", "[마하요]"] }
+    ]
+  },
+  "mini_quiz": [
+    {
+      "question": "Which one is a true double batchim?",
+      "options": ["ㄲ", "ㅆ", "ㄺ", "ㄸ"]
+    },
+    {
+      "question": "How is 닭 pronounced when it stands alone?",
+      "options": ["[달]", "[닥]", "[달그]", "[당]"]
+    },
+    {
+      "question": "What is the pronunciation of 읽어요?",
+      "options": ["[익어요]", "[일거요]", "[일크요]", "[이러요]"]
+    },
+    {
+      "question": "Which pronunciation is correct for 값이?",
+      "options": ["[가비]", "[갑씨]", "[갑이]", "[감씨]"]
+    },
+    {
+      "question": "Which word has a special ㄼ pronunciation before a consonant?",
+      "options": ["넓다 → [널따]", "밟다 → [밥따]", "삶 → [삼]", "닭 → [닥]"]
+    }
+  ],
+  "revision_checklist": [
+    "I can recognize all 11 double batchim.",
+    "I can distinguish 겹받침 from 쌍받침.",
+    "I know that most clusters retain one consonant before a pause.",
+    "I remember the special group ㄺ, ㄻ and ㄿ.",
+    "I can read 닭, 읽다, 앉다 and 없다.",
+    "I understand how double batchim split when a vowel follows.",
+    "I know why a moved ㅅ becomes ㅆ.",
+    "I remember the special ㄼ pronunciation in 밟다."
+  ],
+  "key_takeaway": "Never memorize a double batchim only as one fixed sound. Ask yourself what comes next: pause, consonant, or vowel-initial particle/ending.",
+  "next_lesson": "Lesson 11: Consolidate all Hangul pronunciation rules through mixed reading practice, then begin building complete Korean sentences (SOV order, nouns, verbs, particles)."
+}

@@ -1,0 +1,347 @@
+{
+  "file": 1,
+  "entries": [
+    {
+      "id": 1,
+      "course_title": "Complete Korean Language Learning Course",
+      "subtitle": "Korean from Zero to Advanced",
+      "overview": {
+        "approach": "Approach Korean as if you're a child learning their first language: from zero knowledge to complete practical language proficiency, one step at a time.",
+        "level": "Absolute beginner",
+        "support_languages": ["Bangla", "English"],
+        "format": "Step-by-step curriculum",
+        "core_rule": "We will not rush into sentence-making before you understand the Korean alphabet and how its sounds work.",
+        "skills_covered": [
+          "reading",
+          "writing",
+          "pronunciation",
+          "grammar",
+          "vocabulary",
+          "listening",
+          "speaking"
+        ]
+      },
+      "learning_roadmap": [
+        {
+          "level": "01",
+          "title": "Korean alphabet – Hangul (한글)",
+          "topics": [
+            "What is Hangul?",
+            "All 14 basic consonants",
+            "All 10 basic vowels",
+            "Five additional double consonants",
+            "Compound vowels",
+            "Correct pronunciation in Bangla and English",
+            "Writing each letter and recognizing its sound"
+          ]
+        },
+        {
+          "level": "02",
+          "title": "Combining letters into syllables",
+          "topics": [
+            "How Korean syllable blocks work",
+            "Consonant + vowel combinations",
+            "Three-part syllables",
+            "Reading and writing simple syllables",
+            "Understanding 받침 (final consonants)"
+          ]
+        },
+        {
+          "level": "03",
+          "title": "First Korean words",
+          "topics": [
+            "Greetings and introductions",
+            "Numbers, days, months and time",
+            "Family, food, colors and objects",
+            "Common verbs and adjectives",
+            "Vocabulary with Bangla and English meanings"
+          ]
+        },
+        {
+          "level": "04",
+          "title": "Pronunciation mastery",
+          "topics": [
+            "Aspirated and tense sounds",
+            "Batchim pronunciation rules",
+            "Sound linking",
+            "Nasalization and sound changes",
+            "Natural Korean pronunciation"
+          ]
+        },
+        {
+          "level": "05",
+          "title": "Sentence construction",
+          "topics": [
+            "Korean sentence order (SOV)",
+            "Subject, object and topic particles",
+            "이다 and 아니다",
+            "Making positive and negative sentences",
+            "Questions and answers"
+          ]
+        },
+        {
+          "level": "06",
+          "title": "Korean grammar",
+          "topics": [
+            "Verb conjugation",
+            "Present, past and future tense",
+            "Formal and informal speech",
+            "Particles and grammatical endings",
+            "Modifiers, conjunctions and clauses"
+          ]
+        },
+        {
+          "level": "07",
+          "title": "Everyday conversations",
+          "topics": [
+            "Introducing yourself",
+            "Shopping and ordering food",
+            "Asking directions",
+            "Talking about your family",
+            "Phone conversations and social situations"
+          ]
+        },
+        {
+          "level": "08",
+          "title": "Listening and speaking",
+          "topics": [
+            "Understanding native speakers",
+            "Listening exercises",
+            "Pronunciation practice",
+            "Shadowing exercises",
+            "Building speaking confidence"
+          ]
+        },
+        {
+          "level": "09",
+          "title": "Reading and writing",
+          "topics": [
+            "Reading short paragraphs",
+            "Writing diary entries",
+            "Understanding signs and messages",
+            "Reading stories and articles",
+            "Writing longer paragraphs"
+          ]
+        },
+        {
+          "level": "10",
+          "title": "Intermediate Korean",
+          "topics": [
+            "Complex grammar",
+            "Honorifics and speech levels",
+            "Natural expressions and idioms",
+            "Longer conversations",
+            "Understanding Korean media"
+          ]
+        },
+        {
+          "level": "11",
+          "title": "Advanced Korean",
+          "topics": [
+            "Advanced sentence structures",
+            "Nuances and implied meanings",
+            "Academic and professional vocabulary",
+            "Formal presentations and discussions",
+            "Native-level reading comprehension"
+          ]
+        },
+        {
+          "level": "12",
+          "title": "Fluency development",
+          "topics": [
+            "Real-world conversations",
+            "Understanding natural-speed Korean",
+            "Expressing complex opinions",
+            "Professional communication",
+            "Independent reading, writing and speaking"
+          ]
+        }
+      ],
+      "lesson_format": [
+        { "element": "Korean", "description": "Original Korean script" },
+        { "element": "Bangla pronunciation", "description": "বাংলা উচ্চারণ" },
+        {
+          "element": "English pronunciation",
+          "description": "Readable English sound guide"
+        },
+        { "element": "Meaning", "description": "বাংলা ও English অর্থ" },
+        { "element": "Explanation", "description": "Why and how it works" },
+        { "element": "Examples", "description": "Multiple practical examples" },
+        { "element": "Practice", "description": "Exercises to solve yourself" },
+        {
+          "element": "Revision",
+          "description": "Questions from previous lessons"
+        }
+      ],
+      "format_examples": [
+        {
+          "korean": "안녕",
+          "bangla": "আন-নিয়ং",
+          "english": "An-nyeong",
+          "meaning": "Hello / Bye (informal)"
+        },
+        {
+          "korean": "물",
+          "bangla": "মুল",
+          "english": "Mul",
+          "meaning": "Water"
+        },
+        {
+          "korean": "사람",
+          "bangla": "সা-রাম",
+          "english": "Sa-ram",
+          "meaning": "Person"
+        },
+        {
+          "korean": "사랑",
+          "bangla": "সা-রাং",
+          "english": "Sa-rang",
+          "meaning": "Love"
+        }
+      ],
+      "format_note": "Bangla and English pronunciations are learning approximations. We'll gradually train your ears to recognize the actual Korean sounds rather than depending on transliteration.",
+      "lesson": {
+        "lesson_number": "01",
+        "level": "Beginner",
+        "title": "Introduction to Hangul (한글)",
+        "what_is_hangul": {
+          "description": "Hangul (한글) is the Korean writing system. Unlike English, where letters are generally written one after another in a horizontal sequence, Korean letters are combined into square-shaped syllable blocks.",
+          "example": {
+            "consonant": "ㄱ",
+            "vowel": "ㅏ",
+            "combined": "가"
+          }
+        },
+        "basic_consonants": [
+          { "letter": "ㄱ", "bangla": "গ / ক", "english": "g / k" },
+          { "letter": "ㄴ", "bangla": "ন", "english": "n" },
+          { "letter": "ㄷ", "bangla": "দ / ত", "english": "d / t" },
+          { "letter": "ㄹ", "bangla": "র / ল", "english": "r / l" },
+          { "letter": "ㅁ", "bangla": "ম", "english": "m" },
+          { "letter": "ㅂ", "bangla": "ব / প", "english": "b / p" },
+          { "letter": "ㅅ", "bangla": "স", "english": "s" },
+          { "letter": "ㅇ", "bangla": "নীরব", "english": "silent initially" },
+          { "letter": "ㅈ", "bangla": "জ", "english": "j" },
+          { "letter": "ㅊ", "bangla": "ছ / চ্‌হ", "english": "ch" },
+          { "letter": "ㅋ", "bangla": "খ", "english": "k (aspirated)" },
+          { "letter": "ㅌ", "bangla": "থ", "english": "t (aspirated)" },
+          { "letter": "ㅍ", "bangla": "ফ", "english": "p (aspirated)" },
+          { "letter": "ㅎ", "bangla": "হ", "english": "h" }
+        ],
+        "consonant_pronunciation_notes": [
+          "ㄱ is between English G and K depending on position.",
+          "ㄷ is between D and T.",
+          "ㄹ is not exactly Bangla র or ল; its sound changes with position.",
+          "ㅇ is silent at the beginning of a syllable, but sounds like 'ng' at the end.",
+          "ㅅ can sound closer to 'sh' before certain i/y vowels.",
+          "ㅋ, ㅌ and ㅍ have stronger bursts of air than their unaspirated counterparts."
+        ],
+        "basic_vowels": [
+          { "letter": "ㅏ", "bangla": "আ", "english": "a (ah)" },
+          { "letter": "ㅓ", "bangla": "অ / আও-এর কাছাকাছি", "english": "eo" },
+          { "letter": "ㅗ", "bangla": "ও", "english": "o" },
+          { "letter": "ㅜ", "bangla": "উ", "english": "u" },
+          { "letter": "ㅡ", "bangla": "উ (ঠোঁট গোল না করে)", "english": "eu" },
+          { "letter": "ㅣ", "bangla": "ই", "english": "i (ee)" },
+          { "letter": "ㅐ", "bangla": "অ্যা / এ", "english": "ae" },
+          { "letter": "ㅔ", "bangla": "এ", "english": "e" },
+          { "letter": "ㅑ", "bangla": "ইয়া", "english": "ya" },
+          { "letter": "ㅕ", "bangla": "ইয়অ", "english": "yeo" }
+        ],
+        "vowel_pronunciation_notes": [
+          "ㅓ and ㅗ are different vowels: keep lips relatively unrounded for ㅓ, round lips for ㅗ.",
+          "ㅡ is not the same as ㅜ: keep lips unrounded for ㅡ."
+        ],
+        "practice_syllables": [
+          { "korean": "가", "bangla": "গা", "english": "ga" },
+          { "korean": "나", "bangla": "না", "english": "na" },
+          { "korean": "다", "bangla": "দা", "english": "da" },
+          { "korean": "라", "bangla": "রা", "english": "ra" },
+          { "korean": "마", "bangla": "মা", "english": "ma" },
+          { "korean": "바", "bangla": "বা", "english": "ba" },
+          { "korean": "사", "bangla": "সা", "english": "sa" },
+          { "korean": "아", "bangla": "আ", "english": "a" },
+          { "korean": "자", "bangla": "জা", "english": "ja" }
+        ],
+        "first_words": [
+          {
+            "korean": "나",
+            "bangla": "না",
+            "english": "Na",
+            "meaning": "I / Me (informal)"
+          },
+          {
+            "korean": "너",
+            "bangla": "নঅ",
+            "english": "Neo",
+            "meaning": "You (informal)"
+          },
+          {
+            "korean": "나무",
+            "bangla": "না-মু",
+            "english": "Na-mu",
+            "meaning": "Tree"
+          },
+          {
+            "korean": "바다",
+            "bangla": "বা-দা",
+            "english": "Ba-da",
+            "meaning": "Sea"
+          },
+          {
+            "korean": "오이",
+            "bangla": "ও-ই",
+            "english": "O-i",
+            "meaning": "Cucumber"
+          },
+          {
+            "korean": "아이",
+            "bangla": "আ-ই",
+            "english": "A-i",
+            "meaning": "Child"
+          }
+        ],
+        "first_sentence": {
+          "korean": "안녕하세요",
+          "bangla": "আন-নিয়ং-হা-সে-য়ো",
+          "english": "An-nyeong-ha-se-yo",
+          "meaning": "Hello (polite greeting).",
+          "note": "Standard polite greeting for strangers, teachers, older people, and everyday situations."
+        },
+        "progress_tracking": [
+          "New knowledge: What you learned.",
+          "Vocabulary: New Korean words.",
+          "Pronunciation: Sounds you can recognize and produce.",
+          "Practice: Reading, writing and sentence exercises.",
+          "Assessment: A short test.",
+          "Revision: Previously learned material.",
+          "Progress tracking: Completed topics, weak areas and the next lesson."
+        ],
+        "knowledge_check": [
+          {
+            "question": "Which Korean letter represents the sound 'm'?",
+            "options": ["ㄴ", "ㅁ", "ㅂ", "ㄱ"]
+          },
+          {
+            "question": "Which vowel represents the 'i' sound?",
+            "options": ["ㅏ", "ㅗ", "ㅜ", "ㅣ"]
+          },
+          {
+            "question": "What is the meaning of 바다?",
+            "options": ["Tree", "Sea", "Water", "Person"]
+          },
+          {
+            "question": "What happens to ㅇ at the beginning of a syllable?",
+            "options": [
+              "Sounds like ng",
+              "It is silent",
+              "Sounds like m",
+              "Sounds like h"
+            ]
+          }
+        ],
+        "next_lesson": "Hangul consonants in depth – how to pronounce each letter, how the tongue and lips move, differences between similar sounds, and how to write the letters correctly."
+      }
+    }
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "id": 4,
+  "series": "Daily Korean",
+  "lesson_number": "04",
+  "level": "Beginner",
+  "title": "Level 1: Hangul foundations — compound vowels and syllable blocks",
+  "estimated_duration": "20 minutes",
+  "todays_goals": [
+    "Complete your introduction to the 21 Korean vowels.",
+    "Understand how compound vowels are formed and pronounced.",
+    "Learn how consonants and vowels fit together into Hangul syllable blocks.",
+    "Read simple syllables without relying entirely on Romanization."
+  ],
+  "scope_note": "We will not study final consonants (받침) in depth yet. That comes after you are comfortable building syllables.",
+  "quick_revision": {
+    "facts": [
+      "Korean uses Hangul (한글).",
+      "A syllable is written as a block, not as a horizontal string of separate letters.",
+      "ㅇ is silent at the beginning of a syllable and represents an ng sound at the end.",
+      "You have studied the basic consonants, aspirated consonants and tense consonants.",
+      "You know the basic vowels and the y-glide vowels."
+    ],
+    "reading_practice": [
+      "가 · 나 · 다 · 라 · 마 · 바 · 사",
+      "아 · 어 · 오 · 우 · 으 · 이"
+    ]
+  },
+  "complete_vowel_system": {
+    "total": 21,
+    "groups": [
+      {
+        "group": "Basic vowels (10)",
+        "vowels": ["ㅏ", "ㅑ", "ㅓ", "ㅕ", "ㅗ", "ㅛ", "ㅜ", "ㅠ", "ㅡ", "ㅣ"]
+      },
+      {
+        "group": "Additional vowels (11)",
+        "vowels": [
+          "ㅐ",
+          "ㅒ",
+          "ㅔ",
+          "ㅖ",
+          "ㅘ",
+          "ㅙ",
+          "ㅚ",
+          "ㅝ",
+          "ㅞ",
+          "ㅟ",
+          "ㅢ"
+        ]
+      }
+    ]
+  },
+  "compound_vowels": {
+    "description": "A compound vowel combines vowel elements into one written vowel. Some contain a quick w or y glide.",
+    "table": [
+      {
+        "korean": "ㅒ",
+        "romanization": "yae",
+        "bangla_approximation": "ইয়্যে / ইয়ে",
+        "sound_guide": "y + ae"
+      },
+      {
+        "korean": "ㅖ",
+        "romanization": "ye",
+        "bangla_approximation": "ইয়ে",
+        "sound_guide": "y + e"
+      },
+      {
+        "korean": "ㅘ",
+        "romanization": "wa",
+        "bangla_approximation": "ওয়া",
+        "sound_guide": "w + a"
+      },
+      {
+        "korean": "ㅙ",
+        "romanization": "wae",
+        "bangla_approximation": "ওয়ে",
+        "sound_guide": "w + ae"
+      },
+      {
+        "korean": "ㅚ",
+        "romanization": "oe",
+        "bangla_approximation": "ওয়ে-এর কাছাকাছি",
+        "sound_guide": "often we"
+      },
+      {
+        "korean": "ㅝ",
+        "romanization": "wo",
+        "bangla_approximation": "ও-অ মিশ্রিত",
+        "sound_guide": "w + eo"
+      },
+      {
+        "korean": "ㅞ",
+        "romanization": "we",
+        "bangla_approximation": "ওয়ে",
+        "sound_guide": "w + e"
+      },
+      {
+        "korean": "ㅟ",
+        "romanization": "wi",
+        "bangla_approximation": "উই",
+        "sound_guide": "w + i"
+      },
+      {
+        "korean": "ㅢ",
+        "romanization": "ui",
+        "bangla_approximation": "ㅡ থেকে ই-এর দিকে",
+        "sound_guide": "eu + i"
+      }
+    ],
+    "note": "There are nine letters in this table because we are including ㅒ and ㅖ as well as the seven other compound vowels.",
+    "y_glide_vowels": {
+      "letters": [
+        { "korean": "ㅒ", "romanization": "yae", "bangla": "ইয়ে-এর কাছাকাছি" },
+        { "korean": "ㅖ", "romanization": "ye", "bangla": "ইয়ে" }
+      ],
+      "practice": "First make a quick y-like glide with your tongue near the front of your mouth, then move into the vowel. Do not insert a long separate 'ই' syllable."
+    },
+    "w_glide_vowels": {
+      "letters": [
+        { "korean": "ㅘ", "romanization": "wa", "bangla": "ওয়া" },
+        { "korean": "ㅙ", "romanization": "wae", "bangla": "ওয়ে-এর কাছাকাছি" },
+        {
+          "korean": "ㅚ",
+          "romanization": "oe",
+          "bangla": "আধুনিক উচ্চারণে প্রায়ই we"
+        },
+        {
+          "korean": "ㅝ",
+          "romanization": "wo",
+          "bangla": "ও + অ-এর দ্রুত মিশ্রণ"
+        },
+        { "korean": "ㅞ", "romanization": "we", "bangla": "ওয়ে" },
+        { "korean": "ㅟ", "romanization": "wi", "bangla": "উই" }
+      ],
+      "how_to_make": "Begin with rounded lips, as if preparing to say ㅜ, and move quickly into the second vowel. For ㅟ, finish with the tongue high and toward the front."
+    },
+    "special_vowel_ui": {
+      "korean": "ㅢ",
+      "romanization": "ui",
+      "bangla": "ㅡ থেকে ই-এর দিকে যাওয়া একটি ধ্বনি।",
+      "explanation": "This vowel begins with the unrounded, high-back tongue position of ㅡ and moves toward ㅣ. It has no exact Bangla or English equivalent. Practise it slowly at first, without adding an extra syllable."
+    },
+    "pronunciation_notes": [
+      "ㅐ and ㅔ are pronounced almost identically by many modern Seoul speakers.",
+      "ㅒ and ㅖ can also sound very similar.",
+      "ㅙ, ㅚ and ㅞ often sound alike or nearly alike in contemporary speech.",
+      "ㅚ was historically associated with a rounded front vowel [ø], but many speakers pronounce it closer to [we]."
+    ]
+  },
+  "syllable_blocks": {
+    "structure": "Consonant + Vowel (e.g., ㄱ + ㅏ = 가)",
+    "note": "A block can also have a final consonant at the bottom, which we will study later.",
+    "rules": [
+      {
+        "rule": "Rule 1: Vertical vowels go to the right",
+        "examples": [
+          { "combination": "ㄱ + ㅏ", "result": "가" },
+          { "combination": "ㄴ + ㅓ", "result": "너" },
+          { "combination": "ㅁ + ㅣ", "result": "미" },
+          { "combination": "ㅅ + ㅏ", "result": "사" },
+          { "combination": "ㄷ + ㅓ", "result": "더" },
+          { "combination": "ㅂ + ㅐ", "result": "배" }
+        ]
+      },
+      {
+        "rule": "Rule 2: Horizontal vowels go underneath",
+        "examples": [
+          { "combination": "ㄱ + ㅗ", "result": "고" },
+          { "combination": "ㄴ + ㅜ", "result": "누" },
+          { "combination": "ㅅ + ㅡ", "result": "스" },
+          { "combination": "ㅁ + ㅗ", "result": "모" },
+          { "combination": "ㅂ + ㅜ", "result": "부" },
+          { "combination": "ㄷ + ㅛ", "result": "됴" }
+        ]
+      },
+      {
+        "rule": "Rule 3: Silent ㅇ placeholder when a syllable starts with a vowel",
+        "description": "Korean syllable blocks need an initial consonant position, even when the syllable begins with a vowel sound. Initial ㅇ does not add an ng sound.",
+        "examples": [
+          { "letters": "ㅇ + ㅏ", "block": "아", "pronunciation": "a" },
+          { "letters": "ㅇ + ㅓ", "block": "어", "pronunciation": "eo" },
+          { "letters": "ㅇ + ㅗ", "block": "오", "pronunciation": "o" },
+          { "letters": "ㅇ + ㅜ", "block": "우", "pronunciation": "u" },
+          { "letters": "ㅇ + ㅣ", "block": "이", "pronunciation": "i" },
+          { "letters": "ㅇ + ㅘ", "block": "와", "pronunciation": "wa" },
+          { "letters": "ㅇ + ㅝ", "block": "워", "pronunciation": "wo" },
+          { "letters": "ㅇ + ㅟ", "block": "위", "pronunciation": "wi" }
+        ]
+      }
+    ]
+  },
+  "compound_vowel_blocks_practice": {
+    "table": [
+      {
+        "combination": "ㄱ + ㅘ",
+        "syllable": "과",
+        "romanization": "gwa",
+        "bangla_guide": "গোয়া-এর কাছাকাছি"
+      },
+      {
+        "combination": "ㄷ + ㅙ",
+        "syllable": "돼",
+        "romanization": "dwae",
+        "bangla_guide": "ডুয়ে/দুয়ে-এর কাছাকাছি"
+      },
+      {
+        "combination": "ㄱ + ㅚ",
+        "syllable": "괴",
+        "romanization": "goe",
+        "bangla_guide": "গ্যে/ওয়ে-ধাঁচের কাছাকাছি"
+      },
+      {
+        "combination": "ㅇ + ㅝ",
+        "syllable": "워",
+        "romanization": "wo",
+        "bangla_guide": "ও-অ মিশ্রণ"
+      },
+      {
+        "combination": "ㅅ + ㅟ",
+        "syllable": "쉬",
+        "romanization": "swi",
+        "bangla_guide": "সুই-এর কাছাকাছি"
+      },
+      {
+        "combination": "ㅇ + ㅢ",
+        "syllable": "의",
+        "romanization": "ui",
+        "bangla_guide": "বিশেষ ㅡ-ই ধ্বনি"
+      }
+    ],
+    "note": "Romanization is not a substitute for the Korean sound. In particular, do not pronounce every written vowel as two separate full vowels."
+  },
+  "new_vocabulary": [
+    {
+      "korean": "과자",
+      "romanization": "gwaja",
+      "bangla": "বিস্কুট / স্ন্যাকস",
+      "english": "Snack / confectionery"
+    },
+    {
+      "korean": "돼지",
+      "romanization": "dwaeji",
+      "bangla": "শূকর",
+      "english": "Pig"
+    },
+    {
+      "korean": "회사",
+      "romanization": "hoesa",
+      "bangla": "কোম্পানি / প্রতিষ্ঠান",
+      "english": "Company"
+    },
+    {
+      "korean": "의자",
+      "romanization": "uija",
+      "bangla": "চেয়ার",
+      "english": "Chair"
+    },
+    {
+      "korean": "위",
+      "romanization": "wi",
+      "bangla": "উপরে / ওপরের অংশ",
+      "english": "Above / upper part"
+    }
+  ],
+  "guided_practice": {
+    "exercise_a_combine": [
+      { "prompt": "ㄱ + ㅏ = ?", "answer": "가" },
+      { "prompt": "ㄴ + ㅜ = ?", "answer": "누" },
+      { "prompt": "ㅇ + ㅣ = ?", "answer": "이" },
+      { "prompt": "ㅅ + ㅟ = ?", "answer": "쉬" },
+      { "prompt": "ㄱ + ㅘ = ?", "answer": "과" }
+    ],
+    "exercise_b_identify_vowel": [
+      { "prompt": "In 과, which vowel is used?", "answer": "ㅘ" },
+      { "prompt": "In 워, which vowel is used?", "answer": "ㅝ" },
+      { "prompt": "In 위, which vowel is used?", "answer": "ㅟ" },
+      { "prompt": "In 의, which vowel is used?", "answer": "ㅢ" }
+    ]
+  },
+  "mini_quiz": [
+    {
+      "question": "Which vowel is represented by the Romanization 'wa'?",
+      "options": ["ㅝ", "ㅘ", "ㅚ", "ㅟ"]
+    },
+    {
+      "question": "Where does a vertical vowel usually appear in a basic syllable block?",
+      "options": [
+        "Below the consonant",
+        "Above the consonant",
+        "To the right of the consonant",
+        "At the bottom of the block"
+      ]
+    },
+    {
+      "question": "What is the role of initial ㅇ in 아?",
+      "options": [
+        "It makes an ng sound",
+        "It is silent",
+        "It makes an h sound",
+        "It changes ㅏ into ㅓ"
+      ]
+    },
+    {
+      "question": "Which vowel is written in the syllable 위?",
+      "options": ["ㅢ", "ㅝ", "ㅟ", "ㅙ"]
+    },
+    {
+      "question": "Which statement about ㅐ and ㅔ is accurate?",
+      "options": [
+        "They are always completely different",
+        "Many modern speakers pronounce them similarly",
+        "One is a consonant",
+        "They are always silent"
+      ]
+    }
+  ],
+  "homework_and_revision": [
+    "Write all 21 vowel letters once.",
+    "Write 10 syllable blocks using vertical vowels.",
+    "Write 10 syllable blocks using horizontal vowels.",
+    "Practise ㅘ, ㅝ, ㅟ and ㅢ separately.",
+    "Read 과자, 돼지, 회사, 의자 and 위 from Hangul without checking Romanization.",
+    "Explain why initial ㅇ is silent."
+  ],
+  "next_lesson": "Lesson 05: 받침 (batchim), the final consonant position — how a third letter fits at the bottom of a syllable, reading blocks such as 간, 밥, 문 and 책, why some final consonants sound different from their written letters, the seven basic final consonant sound categories, and distinguishing a syllable's initial consonant from its final consonant."
+}

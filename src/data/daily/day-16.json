@@ -1,0 +1,526 @@
+{
+  "id": 16,
+  "series": "Daily Korean",
+  "lesson_number": "16",
+  "level": "Beginner",
+  "title": "Telling Time and Talking About Days",
+  "subtitle": "আজকের পাঠ · Today's lesson",
+  "todays_goals": [
+    "It is 8 o'clock.",
+    "I study at 9 o'clock.",
+    "I go to school on Monday.",
+    "I exercise every morning.",
+    "I study Korean at home at 8 AM."
+  ],
+  "number_systems": {
+    "overview": "Korean has two main number systems: Native Korean numbers (for hours/시) and Sino-Korean numbers (for minutes/분).",
+    "native_korean_numbers_hours": {
+      "table": [
+        {
+          "number": 1,
+          "korean": "하나",
+          "bangla_approximation": "হানা",
+          "romanization": "hana",
+          "hour_form": "한 시",
+          "meaning": "1 o'clock"
+        },
+        {
+          "number": 2,
+          "korean": "둘",
+          "bangla_approximation": "তুল",
+          "romanization": "dul",
+          "hour_form": "두 시",
+          "meaning": "2 o'clock"
+        },
+        {
+          "number": 3,
+          "korean": "셋",
+          "bangla_approximation": "সেত",
+          "romanization": "set",
+          "hour_form": "세 시",
+          "meaning": "3 o'clock"
+        },
+        {
+          "number": 4,
+          "korean": "넷",
+          "bangla_approximation": "নেত",
+          "romanization": "net",
+          "hour_form": "네 시",
+          "meaning": "4 o'clock"
+        },
+        {
+          "number": 5,
+          "korean": "다섯",
+          "bangla_approximation": "তাসঅত",
+          "romanization": "daseot",
+          "hour_form": "다섯 시",
+          "meaning": "5 o'clock"
+        },
+        {
+          "number": 6,
+          "korean": "여섯",
+          "bangla_approximation": "ইয়সঅত",
+          "romanization": "yeoseot",
+          "hour_form": "여섯 시",
+          "meaning": "6 o'clock"
+        },
+        {
+          "number": 7,
+          "korean": "일곱",
+          "bangla_approximation": "ইলগপ",
+          "romanization": "ilgop",
+          "hour_form": "일곱 시",
+          "meaning": "7 o'clock"
+        },
+        {
+          "number": 8,
+          "korean": "여덟",
+          "bangla_approximation": "ইয়দল",
+          "romanization": "yeodeol",
+          "hour_form": "여덟 시",
+          "meaning": "8 o'clock"
+        },
+        {
+          "number": 9,
+          "korean": "아홉",
+          "bangla_approximation": "আহপ",
+          "romanization": "ahop",
+          "hour_form": "아홉 시",
+          "meaning": "9 o'clock"
+        },
+        {
+          "number": 10,
+          "korean": "열",
+          "bangla_approximation": "ইয়ল",
+          "romanization": "yeol",
+          "hour_form": "열 시",
+          "meaning": "10 o'clock"
+        },
+        {
+          "number": 11,
+          "korean": "열하나",
+          "bangla_approximation": "ইয়লহানা",
+          "romanization": "yeolhana",
+          "hour_form": "열한 시",
+          "meaning": "11 o'clock"
+        },
+        {
+          "number": 12,
+          "korean": "열둘",
+          "bangla_approximation": "ইয়লতুল",
+          "romanization": "yeoldul",
+          "hour_form": "열두 시",
+          "meaning": "12 o'clock"
+        }
+      ],
+      "important_changes_before_si": [
+        "하나 → 한 시",
+        "둘 → 두 시",
+        "셋 → 세 시",
+        "넷 → 네 시"
+      ],
+      "warning": "Do not say 하나 시, 둘 시, 셋 시, or 넷 시 when telling the clock time."
+    },
+    "sino_korean_numbers_minutes": {
+      "basic": [
+        { "number": 1, "korean": "일", "romanization": "il" },
+        { "number": 2, "korean": "이", "romanization": "i" },
+        { "number": 3, "korean": "삼", "romanization": "sam" },
+        { "number": 4, "korean": "사", "romanization": "sa" },
+        { "number": 5, "korean": "오", "romanization": "o" },
+        { "number": 6, "korean": "육", "romanization": "yuk" },
+        { "number": 7, "korean": "칠", "romanization": "chil" },
+        { "number": 8, "korean": "팔", "romanization": "pal" },
+        { "number": 9, "korean": "구", "romanization": "gu" },
+        { "number": 10, "korean": "십", "romanization": "sip" }
+      ],
+      "larger_numbers": [
+        { "number": 11, "korean": "십일" },
+        { "number": 12, "korean": "십이" },
+        { "number": 13, "korean": "십삼" },
+        { "number": 14, "korean": "십사" },
+        { "number": 15, "korean": "십오" },
+        { "number": 20, "korean": "이십" },
+        { "number": 25, "korean": "이십오" },
+        { "number": 30, "korean": "삼십" },
+        { "number": 40, "korean": "사십" },
+        { "number": 45, "korean": "사십오" },
+        { "number": 50, "korean": "오십" },
+        { "number": 55, "korean": "오십오" }
+      ],
+      "minutes_examples": [
+        "1 minute = 일 분",
+        "5 minutes = 오 분",
+        "10 minutes = 십 분",
+        "15 minutes = 십오 분",
+        "30 minutes = 삼십 분",
+        "45 minutes = 사십오 분"
+      ],
+      "distinction": "3 o'clock = 세 시 (Native Korean) vs. 3 minutes = 삼 분 (Sino-Korean)."
+    }
+  },
+  "telling_time": {
+    "structure": "Native number + 시 + Sino number + 분",
+    "examples": [
+      { "time": "1:00", "korean": "한 시", "english": "One o'clock" },
+      { "time": "2:10", "korean": "두 시 십 분", "english": "Two ten" },
+      { "time": "3:15", "korean": "세 시 십오 분", "english": "Three fifteen" },
+      {
+        "time": "8:30",
+        "korean": "여덟 시 삼십 분",
+        "english": "Eight thirty"
+      },
+      {
+        "time": "9:45",
+        "korean": "아홉 시 사십오 분",
+        "english": "Nine forty-five"
+      }
+    ],
+    "half_past_ban": {
+      "meaning": "반 = half (half past the hour)",
+      "examples": ["세 시 반 = 3:30", "네 시 반 = 4:30", "여덟 시 반 = 8:30"]
+    },
+    "am_pm": [
+      {
+        "korean": "오전",
+        "romanization": "ojeon",
+        "meaning": "AM / before noon"
+      },
+      { "korean": "오후", "romanization": "ohu", "meaning": "PM / after noon" }
+    ],
+    "am_pm_examples": [
+      { "korean": "오전 여덟 시", "english": "8 AM" },
+      { "korean": "오전 열 시", "english": "10 AM" },
+      { "korean": "오후 한 시", "english": "1 PM" },
+      { "korean": "오후 세 시", "english": "3 PM" },
+      { "korean": "오후 여덟 시", "english": "8 PM" },
+      { "korean": "오후 열 시", "english": "10 PM" }
+    ],
+    "other_time_expressions": [
+      { "korean": "아침", "bangla": "সকাল", "english": "Morning" },
+      { "korean": "점심", "bangla": "দুপুর", "english": "Lunchtime" },
+      { "korean": "저녁", "bangla": "সন্ধ্যা", "english": "Evening" },
+      { "korean": "밤", "bangla": "রাত", "english": "Night" },
+      { "korean": "정오", "bangla": "দুপুর ১২টা", "english": "Noon" },
+      { "korean": "자정", "bangla": "রাত ১২টা", "english": "Midnight" }
+    ]
+  },
+  "asking_time": {
+    "expressions": [
+      {
+        "korean": "몇 시예요?",
+        "english": "What time is it?",
+        "bangla": "কয়টা বাজে?"
+      },
+      { "korean": "지금 몇 시예요?", "english": "What time is it now?" },
+      { "korean": "몇 시에 공부해요?", "english": "At what time do you study?" }
+    ],
+    "example_dialogue": [
+      {
+        "speaker": "A",
+        "korean": "지금 몇 시예요?",
+        "english": "What time is it now?"
+      },
+      {
+        "speaker": "B",
+        "korean": "오전 아홉 시예요.",
+        "english": "It is 9 AM."
+      }
+    ]
+  },
+  "time_particle_e": {
+    "rule": "Attach 에 to a specific time when you mean 'at that time'.",
+    "table": [
+      {
+        "time_expression": "한 시",
+        "with_e": "한 시에",
+        "meaning": "At one o'clock"
+      },
+      {
+        "time_expression": "오전 여덟 시",
+        "with_e": "오전 여덟 시에",
+        "meaning": "At 8 AM"
+      },
+      {
+        "time_expression": "오후 세 시",
+        "with_e": "오후 세 시에",
+        "meaning": "At 3 PM"
+      },
+      {
+        "time_expression": "십오 분",
+        "with_e": "십오 분에",
+        "meaning": "At fifteen minutes"
+      },
+      {
+        "time_expression": "월요일",
+        "with_e": "월요일에",
+        "meaning": "On Monday"
+      },
+      {
+        "time_expression": "아침",
+        "with_e": "아침에",
+        "meaning": "In the morning"
+      }
+    ],
+    "examples": [
+      "저는 오전 여덟 시에 일어나요. — I wake up at 8 AM.",
+      "저는 오후 세 시에 공부해요. — I study at 3 PM.",
+      "저는 아침에 운동해요. — I exercise in the morning."
+    ],
+    "exception_when_not_to_use_e": {
+      "words": ["오늘", "내일", "어제", "매일"],
+      "natural_examples": [
+        "오늘 공부해요. — I study today.",
+        "내일 학교에 가요. — I go to school tomorrow.",
+        "어제 친구를 만났어요. — I met a friend yesterday.",
+        "매일 운동해요. — I exercise every day."
+      ],
+      "avoid": [
+        "오늘에 공부해요. ❌",
+        "내일에 학교에 가요. ❌",
+        "매일에 운동해요. ❌"
+      ],
+      "combined_note": "내일 아침에 가요, 오늘 오후 세 시에 공부해요, 매일 아침에 운동해요 are correct because 아침 and specific clock times take 에."
+    }
+  },
+  "days_of_the_week": {
+    "table": [
+      {
+        "korean": "월요일",
+        "romanization": "woryoil",
+        "english": "Monday",
+        "bangla": "সোমবার"
+      },
+      {
+        "korean": "화요일",
+        "romanization": "hwayoil",
+        "english": "Tuesday",
+        "bangla": "মঙ্গলবার"
+      },
+      {
+        "korean": "수요일",
+        "romanization": "suyoil",
+        "english": "Wednesday",
+        "bangla": "বুধবার"
+      },
+      {
+        "korean": "목요일",
+        "romanization": "mogyoil",
+        "english": "Thursday",
+        "bangla": "বৃহস্পতিবার"
+      },
+      {
+        "korean": "금요일",
+        "romanization": "geumyoil",
+        "english": "Friday",
+        "bangla": "শুক্রবার"
+      },
+      {
+        "korean": "토요일",
+        "romanization": "toyoil",
+        "english": "Saturday",
+        "bangla": "শনিবার"
+      },
+      {
+        "korean": "일요일",
+        "romanization": "iryoil",
+        "english": "Sunday",
+        "bangla": "রবিবার"
+      }
+    ],
+    "sentences": [
+      "월요일에 가요. — I go on Monday.",
+      "화요일에 공부해요. — I study on Tuesday.",
+      "금요일에 친구를 만나요. — I meet a friend on Friday.",
+      "일요일에 쉬어요. — I rest on Sunday."
+    ],
+    "useful_expressions": [
+      { "korean": "주말", "english": "Weekend" },
+      { "korean": "평일", "english": "Weekday" },
+      { "korean": "매주", "english": "Every week" },
+      { "korean": "매주 월요일", "english": "Every Monday" },
+      { "korean": "매일", "english": "Every day" },
+      { "korean": "매일 아침", "english": "Every morning" }
+    ]
+  },
+  "combining_time_and_location": {
+    "structure": "Topic + Time + Place + Object + Verb",
+    "examples": [
+      {
+        "korean": "저는 오전 여덟 시에 집에서 아침을 먹어요.",
+        "english": "I eat breakfast at home at 8 AM.",
+        "bangla": "আমি সকাল আটটায় বাসায় নাশতা খাই।",
+        "breakdown": [
+          "저는 = I",
+          "오전 여덟 시에 = At 8 AM",
+          "집에서 = At home",
+          "아침을 = Breakfast",
+          "먹어요 = Eat"
+        ]
+      },
+      {
+        "korean": "저는 월요일에 학교에서 한국어를 공부해요.",
+        "english": "I study Korean at school on Monday."
+      }
+    ]
+  },
+  "daily_routine": {
+    "schedule": [
+      {
+        "time": "7:00 AM",
+        "korean": "오전 일곱 시에 일어나요.",
+        "english": "I wake up at 7 AM."
+      },
+      {
+        "time": "8:00 AM",
+        "korean": "오전 여덟 시에 아침을 먹어요.",
+        "english": "I eat breakfast at 8 AM."
+      },
+      {
+        "time": "9:00 AM",
+        "korean": "오전 아홉 시에 공부해요.",
+        "english": "I study at 9 AM."
+      },
+      {
+        "time": "1:00 PM",
+        "korean": "오후 한 시에 점심을 먹어요.",
+        "english": "I eat lunch at 1 PM."
+      },
+      {
+        "time": "6:00 PM",
+        "korean": "오후 여섯 시에 운동해요.",
+        "english": "I exercise at 6 PM."
+      }
+    ],
+    "vocabulary": [
+      {
+        "korean": "일어나다",
+        "romanization": "ireonada",
+        "meaning": "To wake up"
+      },
+      {
+        "korean": "아침을 먹다",
+        "romanization": "achimeul meokda",
+        "meaning": "To eat breakfast"
+      },
+      {
+        "korean": "점심을 먹다",
+        "romanization": "jeomsimeul meokda",
+        "meaning": "To eat lunch"
+      },
+      {
+        "korean": "저녁을 먹다",
+        "romanization": "jeonyeogeul meokda",
+        "meaning": "To eat dinner"
+      },
+      { "korean": "자다", "romanization": "jada", "meaning": "To sleep" },
+      {
+        "korean": "시작하다",
+        "romanization": "sijakhada",
+        "meaning": "To start"
+      },
+      {
+        "korean": "끝나다",
+        "romanization": "kkeutnada",
+        "meaning": "To finish"
+      }
+    ]
+  },
+  "pronunciation_notes": [
+    "Korean ㅓ in 오전 and 여덟 is not identical to English 'o' or Bangla অ.",
+    "Avoid adding an extra vowel after final consonants like 십, 육, and 월.",
+    "Practice clock expressions smoothly: 한 시, 두 시, 세 시, 네 시, 여덟 시."
+  ],
+  "guided_practice": {
+    "prompts": [
+      "It is 8 o'clock.",
+      "It is 3:30 PM.",
+      "I study Korean at 9 AM.",
+      "I go to school on Monday.",
+      "I exercise every morning.",
+      "I eat breakfast at home at 8 AM.",
+      "What time do you study?",
+      "I meet my friend on Friday."
+    ],
+    "word_bank": [
+      "Korean language = 한국어",
+      "friend = 친구",
+      "breakfast = 아침",
+      "home = 집",
+      "school = 학교",
+      "study = 공부해요",
+      "meet = 만나요",
+      "go = 가요",
+      "exercise = 운동해요"
+    ]
+  },
+  "quiz": [
+    {
+      "question": "How do you say 3 o'clock?",
+      "options": ["삼 시", "셋 시", "세 시"]
+    },
+    {
+      "question": "Which number system is used for minutes?",
+      "options": [
+        "Native Korean numbers",
+        "Sino-Korean numbers",
+        "English numbers"
+      ]
+    },
+    {
+      "question": "How do you say 8:30 AM?",
+      "options": ["오전 여덟 시 삼십 분", "오후 팔 시 반", "오전 팔 시 삼십 분"]
+    },
+    {
+      "question": "Which sentence is natural Korean?",
+      "options": ["오늘에 공부해요.", "오늘 공부해요.", "오늘에서 공부해요."]
+    },
+    {
+      "question": "How do you say “I study at school on Monday”?",
+      "options": [
+        "월요일에 학교에 공부해요.",
+        "월요일에서 학교에서 공부해요.",
+        "월요일에 학교에서 공부해요."
+      ]
+    }
+  ],
+  "cumulative_revision": [
+    {
+      "lesson": "11",
+      "topic": "Particles and basic sentences",
+      "example": "저는 학생이에요."
+    },
+    {
+      "lesson": "12",
+      "topic": "Present-tense verbs",
+      "example": "저는 밥을 먹어요."
+    },
+    { "lesson": "13", "topic": "Negation", "example": "저는 밥을 안 먹어요." },
+    { "lesson": "14", "topic": "Questions", "example": "뭐 먹어요?" },
+    {
+      "lesson": "15",
+      "topic": "Location particles",
+      "example": "학교에서 공부해요."
+    },
+    {
+      "lesson": "16",
+      "topic": "Time expressions",
+      "example": "오전 여덟 시에 공부해요."
+    }
+  ],
+  "five_essential_expressions": [
+    "지금 몇 시예요? — What time is it now?",
+    "오전 여덟 시예요. — It is 8 AM.",
+    "아침에 운동해요. — I exercise in the morning.",
+    "월요일에 학교에 가요. — I go to school on Monday.",
+    "학교에서 공부해요. — I study at school."
+  ],
+  "key_rules": [
+    "Hours = Native Korean numbers + 시.",
+    "Minutes = Sino-Korean numbers + 분.",
+    "에 = at a specific time or on a weekday.",
+    "오늘, 내일, 어제, 매일 normally do not take 에.",
+    "에서 = where an action happens."
+  ],
+  "next_lesson": "Lesson 17: Korean Past Tense (았어요 / 었어요 / 했어요, 어제)"
+}

@@ -1,0 +1,335 @@
+{
+  "id": 5,
+  "series": "Daily Korean",
+  "lesson_number": "05",
+  "level": "Beginner",
+  "title": "Level 1: Hangul foundations — 받침 (Batchim), the final consonant",
+  "estimated_duration": "20 minutes",
+  "todays_goal": "Learn 받침 (batchim), the third letter at the bottom of a Korean syllable block, and be able to recognize and pronounce simple blocks such as 간, 밥, 문, 책 and 강.",
+  "quick_revision": {
+    "learned_so_far": [
+      "Basic consonants: ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ, ㅅ, ㅇ.",
+      "Aspirated consonants: ㅋ, ㅌ, ㅍ, ㅊ.",
+      "Tense consonants: ㄲ, ㄸ, ㅃ, ㅆ, ㅉ.",
+      "Basic and compound vowels.",
+      "The two basic syllable structures: consonant + vowel, with vertical or horizontal vowel placement."
+    ],
+    "correction_note": "The additional vowel group contains 11 letters, including ㅐ, ㅒ, ㅔ, ㅖ and seven other compound vowels. Modern Korean is commonly taught with 21 vowel letters in total."
+  },
+  "what_is_batchim": {
+    "definition": "받침 (batchim) literally refers to a supporting or final consonant position in a Korean syllable.",
+    "contrast_example": [
+      { "syllable": "가", "breakdown": "ㄱ + ㅏ", "note": "No batchim" },
+      {
+        "syllable": "간",
+        "breakdown": "ㄱ + ㅏ + ㄴ",
+        "note": "Has batchim (ㄴ at the bottom)"
+      }
+    ],
+    "syllable_positions": [
+      "Initial consonant — 초성",
+      "Vowel — 중성",
+      "Final consonant — 종성"
+    ],
+    "more_examples": [
+      { "breakdown": "ㄱ + ㅏ", "result": "가" },
+      { "breakdown": "ㄱ + ㅏ + ㄴ", "result": "간" },
+      { "breakdown": "ㅁ + ㅜ", "result": "무" },
+      { "breakdown": "ㅁ + ㅜ + ㄹ", "result": "물" },
+      { "breakdown": "ㅂ + ㅏ", "result": "바" },
+      { "breakdown": "ㅂ + ㅏ + ㅂ", "result": "밥" }
+    ],
+    "note": "The bottom consonant stays inside the same syllable block. It does not become a separate syllable."
+  },
+  "seven_basic_final_consonant_sounds": {
+    "rule": "Although many different consonant letters can appear at the bottom, they are generally pronounced using only seven basic final sound categories when followed by a pause.",
+    "disclaimer": "This table describes basic final pronunciation before a pause. Connected speech can change these sounds. The final consonant ㅎ also behaves specially and is not included in this simplified table.",
+    "table": [
+      {
+        "basic_final_sound": "ㄱ",
+        "letters": ["ㄱ", "ㄲ", "ㅋ"],
+        "approximate_sound": "[k̚]"
+      },
+      {
+        "basic_final_sound": "ㄴ",
+        "letters": ["ㄴ"],
+        "approximate_sound": "[n]"
+      },
+      {
+        "basic_final_sound": "ㄷ",
+        "letters": ["ㄷ", "ㅅ", "ㅆ", "ㅈ", "ㅊ", "ㅌ"],
+        "approximate_sound": "[t̚]"
+      },
+      {
+        "basic_final_sound": "ㄹ",
+        "letters": ["ㄹ"],
+        "approximate_sound": "[l]"
+      },
+      {
+        "basic_final_sound": "ㅁ",
+        "letters": ["ㅁ"],
+        "approximate_sound": "[m]"
+      },
+      {
+        "basic_final_sound": "ㅂ",
+        "letters": ["ㅂ", "ㅍ"],
+        "approximate_sound": "[p̚]"
+      },
+      {
+        "basic_final_sound": "ㅇ",
+        "letters": ["ㅇ"],
+        "approximate_sound": "[ŋ]"
+      }
+    ],
+    "categories": [
+      {
+        "category": "A. ㄱ — final k-like sound",
+        "examples": [
+          {
+            "korean": "각",
+            "romanization": "gak",
+            "bangla_guide": "ক্-এর মতো"
+          },
+          {
+            "korean": "국",
+            "romanization": "guk",
+            "bangla_guide": "ক্-এর মতো"
+          },
+          {
+            "korean": "책",
+            "romanization": "chaek",
+            "bangla_guide": "ক্-এর মতো"
+          }
+        ],
+        "mouth_position": "Raise the back of your tongue toward the soft palate, briefly block the airflow, and stop. Do not release a strong burst of air."
+      },
+      {
+        "category": "B. ㄴ — final n",
+        "examples": [
+          { "korean": "간", "romanization": "gan", "bangla": "গান-এর শেষের ন" },
+          { "korean": "산", "romanization": "san", "bangla": "সান" },
+          { "korean": "문", "romanization": "mun", "bangla": "মুন" }
+        ],
+        "mouth_position": "Put your tongue tip behind your upper teeth and let air pass through your nose."
+      },
+      {
+        "category": "C. ㄷ group — final t-like sound",
+        "letters": ["ㄷ", "ㅅ", "ㅆ", "ㅈ", "ㅊ", "ㅌ"],
+        "examples": [
+          {
+            "korean": "옷",
+            "romanization": "ot",
+            "bangla_guide": "ওৎ-এর কাছাকাছি"
+          },
+          { "korean": "낮", "romanization": "nat", "bangla_guide": "নাত্" },
+          {
+            "korean": "꽃",
+            "romanization": "kkot",
+            "bangla_guide": "ক্কোৎ-এর কাছাকাছি"
+          }
+        ],
+        "important_note": "ㅅ usually sounds like s at the beginning of a syllable, but as a final consonant before a pause it is pronounced like the unreleased t sound."
+      },
+      {
+        "category": "D. ㄹ — final l-like sound",
+        "examples": [
+          { "korean": "달", "romanization": "dal", "bangla_guide": "দাল" },
+          { "korean": "물", "romanization": "mul", "bangla_guide": "মুল" },
+          { "korean": "길", "romanization": "gil", "bangla_guide": "গিল" }
+        ],
+        "difference": [
+          "ㄹ between vowels is usually a quick tongue tap.",
+          "ㄹ at the end of a syllable is generally a lateral l-like sound."
+        ]
+      },
+      {
+        "category": "E. ㅁ — final m",
+        "examples": [
+          { "korean": "밤", "romanization": "bam", "bangla": "বাম" },
+          { "korean": "몸", "romanization": "mom", "bangla": "মোম" },
+          { "korean": "감", "romanization": "gam", "bangla": "গাম" }
+        ],
+        "mouth_position": "Close both lips and let the sound resonate through your nose."
+      },
+      {
+        "category": "F. ㅂ group — final p-like sound",
+        "letters": ["ㅂ", "ㅍ"],
+        "examples": [
+          { "korean": "밥", "romanization": "bap", "bangla_guide": "বাপ্" },
+          { "korean": "입", "romanization": "ip", "bangla_guide": "ইপ্" },
+          { "korean": "앞", "romanization": "ap", "bangla_guide": "আপ্" }
+        ],
+        "mouth_position": "Close your lips, stop the airflow, and do not release an extra puff."
+      },
+      {
+        "category": "G. ㅇ — final ng",
+        "examples": [
+          { "korean": "강", "romanization": "gang", "bangla_guide": "গাং" },
+          { "korean": "방", "romanization": "bang", "bangla_guide": "বাং" },
+          { "korean": "공", "romanization": "gong", "bangla_guide": "গোং" }
+        ],
+        "mouth_position": "Raise the back of your tongue toward the soft palate and let air resonate through your nose.",
+        "reminder": ["Initial ㅇ = silent.", "Final ㅇ = ng."]
+      }
+    ]
+  },
+  "most_important_pronunciation_rule": {
+    "warning": "Do not add an extra vowel after a final consonant.",
+    "examples": [
+      "밥 should end with a closed-lip p sound, not 'বাপা'.",
+      "간 should end with n, not an extra 'না'.",
+      "책 should stop at the final k sound, not add another vowel."
+    ],
+    "explanation": "The small IPA mark in [k̚], [t̚] and [p̚] means that the consonant is unreleased. Stop the airflow and finish the syllable without adding a new vowel.",
+    "drill": "가 → 각"
+  },
+  "read_aloud_practice": {
+    "group_1": ["간", "각", "갈", "감", "갑", "강"],
+    "group_2_comparison": [
+      { "no_batchim": "가", "with_batchim": "간" },
+      { "no_batchim": "나", "with_batchim": "난" },
+      { "no_batchim": "바", "with_batchim": "밥" },
+      { "no_batchim": "무", "with_batchim": "물" },
+      { "no_batchim": "고", "with_batchim": "공" },
+      { "no_batchim": "사", "with_batchim": "산" }
+    ]
+  },
+  "vocabulary": [
+    {
+      "korean": "밥",
+      "romanization": "bap",
+      "bangla": "ভাত / খাবার",
+      "english": "Cooked rice / meal"
+    },
+    {
+      "korean": "물",
+      "romanization": "mul",
+      "bangla": "পানি",
+      "english": "Water"
+    },
+    {
+      "korean": "문",
+      "romanization": "mun",
+      "bangla": "দরজা",
+      "english": "Door"
+    },
+    {
+      "korean": "책",
+      "romanization": "chaek",
+      "bangla": "বই",
+      "english": "Book"
+    },
+    {
+      "korean": "산",
+      "romanization": "san",
+      "bangla": "পাহাড়",
+      "english": "Mountain"
+    },
+    {
+      "korean": "집",
+      "romanization": "jip",
+      "bangla": "বাড়ি / বাসা",
+      "english": "House / home"
+    },
+    {
+      "korean": "꽃",
+      "romanization": "kkot",
+      "bangla": "ফুল",
+      "english": "Flower"
+    },
+    {
+      "korean": "강",
+      "romanization": "gang",
+      "bangla": "নদী",
+      "english": "River"
+    }
+  ],
+  "syllable_construction_examples": [
+    {
+      "equation": "ㄱ + ㅏ + ㄴ = 간",
+      "parts": [
+        "ㄱ: initial consonant",
+        "ㅏ: vowel",
+        "ㄴ: final consonant (batchim)"
+      ]
+    },
+    {
+      "equation": "ㅁ + ㅜ + ㄹ = 물",
+      "parts": ["ㅁ: initial consonant", "ㅜ: vowel", "ㄹ: final consonant"]
+    },
+    {
+      "equation": "ㅂ + ㅏ + ㅂ = 밥",
+      "parts": [
+        "First ㅂ: initial consonant",
+        "ㅏ: vowel",
+        "Second ㅂ: final consonant"
+      ]
+    },
+    {
+      "equation": "ㄱ + ㅏ + ㅇ = 강",
+      "parts": ["Initial ㄱ: g/k-like sound", "Final ㅇ: ng"]
+    }
+  ],
+  "guided_practice": {
+    "exercise_a_identify_final_consonant": [
+      { "syllable": "간", "answer": "ㄴ" },
+      { "syllable": "물", "answer": "ㄹ" },
+      { "syllable": "밥", "answer": "ㅂ" },
+      { "syllable": "강", "answer": "ㅇ" },
+      { "syllable": "책", "answer": "ㄱ" }
+    ],
+    "exercise_b_identify_final_sound_category": [
+      { "syllable": "옷", "answer": "[t̚]" },
+      { "syllable": "밤", "answer": "[m]" },
+      { "syllable": "국", "answer": "[k̚]" },
+      { "syllable": "길", "answer": "[l]" },
+      { "syllable": "입", "answer": "[p̚]" }
+    ],
+    "exercise_c_spot_the_mistake": {
+      "prompt": "A learner reads 밥 and says 'bapa' with an extra vowel at the end. What should they change?",
+      "answer": "Finish the final ㅂ by closing both lips. Do not release it into an additional vowel."
+    }
+  },
+  "mini_quiz": [
+    {
+      "question": "Where is batchim positioned in a basic Korean syllable block?",
+      "options": [
+        "At the top",
+        "At the right",
+        "At the bottom",
+        "Outside the block"
+      ]
+    },
+    {
+      "question": "Which sound does final ㅇ represent?",
+      "options": ["Silent", "m", "n", "ng"]
+    },
+    {
+      "question": "What is the basic final sound of ㅅ in 옷 before a pause?",
+      "options": ["s", "sh", "unreleased t", "ng"]
+    },
+    {
+      "question": "Which final consonant is pronounced like an l sound?",
+      "options": ["ㄴ", "ㄹ", "ㅁ", "ㅂ"]
+    },
+    {
+      "question": "What is the correct way to finish 밥 before a pause?",
+      "options": [
+        "Add an extra a vowel",
+        "Release a strong puff of air",
+        "Close both lips and stop the sound",
+        "Make an ng sound"
+      ]
+    }
+  ],
+  "homework": [
+    "Write 간, 각, 갈, 감, 갑 and 강 by hand.",
+    "Write 밥, 물, 문, 책, 산 and 집.",
+    "Read each word directly from Hangul.",
+    "Practise ending [k̚], [t̚] and [p̚] without adding a vowel.",
+    "Explain the difference between initial ㅇ and final ㅇ.",
+    "Read the eight vocabulary words aloud twice."
+  ],
+  "key_takeaway": "Korean syllables can contain a final consonant, and the spelling of that consonant does not always tell you its exact final sound. Learn to recognize both the written letter and its sound category.",
+  "next_lesson": "Lesson 06: Consolidate batchim and learn what happens when a final consonant is followed by a vowel in the next syllable (연음 / linking)."
+}

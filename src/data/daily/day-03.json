@@ -1,0 +1,264 @@
+{
+  "id": 3,
+  "series": "Daily Korean",
+  "lesson_number": "03",
+  "level": "Beginner",
+  "title": "Level 1: Hangul foundations — plain, aspirated and tense consonants",
+  "estimated_duration": "15–20 minutes",
+  "todays_goal": "Learn the remaining important consonants and understand one of the biggest challenges in Korean pronunciation: the difference between plain, aspirated and tense sounds. We will also practise a few vowels and read simple words.",
+  "quick_revision": {
+    "consonants": [
+      { "korean": "ㄱ", "sound": "g/k-like", "feature": "Back of tongue" },
+      { "korean": "ㄴ", "sound": "n", "feature": "Nasal" },
+      { "korean": "ㄷ", "sound": "d/t-like", "feature": "Tongue tip" },
+      {
+        "korean": "ㄹ",
+        "sound": "r/l-like",
+        "feature": "Changes with position"
+      },
+      { "korean": "ㅁ", "sound": "m", "feature": "Both lips" },
+      { "korean": "ㅂ", "sound": "b/p-like", "feature": "Both lips" },
+      { "korean": "ㅅ", "sound": "s-like", "feature": "Narrow airflow" },
+      {
+        "korean": "ㅇ",
+        "sound": "silent / ng",
+        "feature": "Depends on position"
+      }
+    ],
+    "vowels": ["ㅏ", "ㅓ", "ㅗ", "ㅜ", "ㅡ", "ㅣ"],
+    "todays_new_consonants": ["ㅈ", "ㅊ", "ㅋ", "ㅌ", "ㅍ", "ㅎ"]
+  },
+  "six_new_consonants": {
+    "table": [
+      {
+        "letter": "ㅈ",
+        "korean_name": "지읒",
+        "romanization": "j",
+        "bangla_approximation": "জ-এর কাছাকাছি"
+      },
+      {
+        "letter": "ㅊ",
+        "korean_name": "치읓",
+        "romanization": "ch",
+        "bangla_approximation": "ছ/চ-এর কাছাকাছি"
+      },
+      {
+        "letter": "ㅋ",
+        "korean_name": "키읔",
+        "romanization": "k",
+        "bangla_approximation": "খ-এর কাছাকাছি"
+      },
+      {
+        "letter": "ㅌ",
+        "korean_name": "티읕",
+        "romanization": "t",
+        "bangla_approximation": "থ-এর কাছাকাছি"
+      },
+      {
+        "letter": "ㅍ",
+        "korean_name": "피읖",
+        "romanization": "p",
+        "bangla_approximation": "ফ-এর কাছাকাছি"
+      },
+      {
+        "letter": "ㅎ",
+        "korean_name": "히읗",
+        "romanization": "h",
+        "bangla_approximation": "হ"
+      }
+    ],
+    "note": "These Bangla guides are approximate. In particular, do not assume Korean ㅋ, ㅌ and ㅍ are identical to the Bengali aspirated consonants.",
+    "how_to_make_sounds": [
+      {
+        "letters": "ㅈ",
+        "sound": "j",
+        "instruction": "The tongue approaches the area just behind the upper teeth. Stop the airflow briefly and release it with friction. It is an affricate, not simply a Bengali জ copied exactly."
+      },
+      {
+        "letters": "ㅊ",
+        "sound": "ch",
+        "instruction": "Similar tongue placement to ㅈ, but release a noticeably stronger puff of air. Hold a small piece of tissue in front of your mouth to feel the difference."
+      },
+      {
+        "letters": "ㅋ, ㅌ, ㅍ",
+        "sound": "strong airflow",
+        "details": [
+          "ㅋ: back of the tongue releases air.",
+          "ㅌ: tongue tip releases air.",
+          "ㅍ: both lips release air."
+        ],
+        "note": "These are aspirated consonants. You should feel more air than with their plain counterparts."
+      },
+      {
+        "letters": "ㅎ",
+        "sound": "h",
+        "instruction": "Let air pass through your open vocal tract. Keep the throat relaxed. It is broadly similar to English 'h' in 'hat'."
+      }
+    ]
+  },
+  "three_way_consonant_contrast": {
+    "categories": [
+      { "type": "Plain", "letters": ["ㄱ", "ㄷ", "ㅂ", "ㅅ", "ㅈ"] },
+      { "type": "Aspirated", "letters": ["ㅋ", "ㅌ", "ㅍ", "ㅊ"] },
+      { "type": "Tense", "letters": ["ㄲ", "ㄸ", "ㅃ", "ㅆ", "ㅉ"] }
+    ],
+    "comparison_table": [
+      { "plain": "ㄱ", "aspirated": "ㅋ", "tense": "ㄲ" },
+      { "plain": "ㄷ", "aspirated": "ㅌ", "tense": "ㄸ" },
+      { "plain": "ㅂ", "aspirated": "ㅍ", "tense": "ㅃ" },
+      { "plain": "ㅅ", "aspirated": "—", "tense": "ㅆ" },
+      { "plain": "ㅈ", "aspirated": "ㅊ", "tense": "ㅉ" }
+    ],
+    "examples": [
+      {
+        "family": "ㄱ",
+        "syllables": "가 — 카 — 까",
+        "romanization": "ga/ka — ka — kka",
+        "bangla_guide": "ক/গ মাঝামাঝি — খ-এর কাছাকাছি — শক্ত, টানটান ক।"
+      },
+      {
+        "family": "ㄷ",
+        "syllables": "타 — 다 — 따",
+        "note": "Compare the airflow: ㅌ has a strong puff, ㄷ is relatively gentle, and ㄸ is tense with little aspiration."
+      },
+      {
+        "family": "ㅂ",
+        "syllables": "바 — 파 — 빠",
+        "note": "ㅍ has the strongest air release; ㅃ is tense, not simply a louder ㅂ."
+      },
+      {
+        "family": "ㅈ",
+        "syllables": "자 — 차 — 짜",
+        "note": "ㅊ has a stronger air release than ㅈ. ㅉ is tense."
+      }
+    ],
+    "what_does_tense_mean": {
+      "definition": "A tense consonant is produced with greater muscular tension and a firm, controlled articulation. It is not simply a loud sound or a consonant held for a long time.",
+      "practice": [
+        "Put your hand in front of your mouth.",
+        "Say a plain consonant.",
+        "Say its aspirated counterpart.",
+        "Say its tense counterpart."
+      ],
+      "important_note": "Korean plain consonants are not always voiced or unvoiced in exactly the same way as English or Bangla consonants. Their pronunciation can change with their position and surrounding sounds."
+    }
+  },
+  "more_vowel_practice": {
+    "table": [
+      {
+        "vowel": "ㅑ",
+        "romanization": "ya",
+        "bangla_guide": "ইয়া-এর কাছাকাছি"
+      },
+      {
+        "vowel": "ㅕ",
+        "romanization": "yeo",
+        "bangla_guide": "ইয়অ-এর কাছাকাছি"
+      },
+      { "vowel": "ㅛ", "romanization": "yo", "bangla_guide": "ইয়ো" },
+      { "vowel": "ㅠ", "romanization": "yu", "bangla_guide": "ইউ-এর কাছাকাছি" },
+      {
+        "vowel": "ㅐ",
+        "romanization": "ae",
+        "bangla_guide": "অ্যা/এ-এর মাঝামাঝি"
+      },
+      { "vowel": "ㅔ", "romanization": "e", "bangla_guide": "এ" }
+    ],
+    "y_glide_pairs": [
+      { "basic": "ㅏ (a)", "y_glide": "ㅑ (ya)" },
+      { "basic": "ㅓ (eo)", "y_glide": "ㅕ (yeo)" },
+      { "basic": "ㅗ (o)", "y_glide": "ㅛ (yo)" }
+    ],
+    "y_glide_note": "The y-glide is a quick movement into the vowel, not a separate full syllable.",
+    "ae_vs_e": "Historically, these vowels had a clearer distinction. In modern Seoul Korean, many speakers pronounce them almost identically or completely merge them. ㅐ is traditionally closer to [ɛ] and ㅔ to [e]. Learn their spelling separately, but do not worry if you cannot hear a consistent difference in everyday Seoul Korean."
+  },
+  "first_new_words": [
+    {
+      "korean": "코",
+      "romanization": "ko",
+      "bangla": "নাক",
+      "english": "Nose"
+    },
+    {
+      "korean": "파",
+      "romanization": "pa",
+      "bangla": "পেঁয়াজকলি / সবুজ পেঁয়াজ",
+      "english": "Green onion / scallion"
+    },
+    { "korean": "차", "romanization": "cha", "bangla": "চা", "english": "Tea" },
+    {
+      "korean": "하늘",
+      "romanization": "haneul",
+      "bangla": "আকাশ",
+      "english": "Sky"
+    },
+    {
+      "korean": "토끼",
+      "romanization": "tokki",
+      "bangla": "খরগোশ",
+      "english": "Rabbit"
+    },
+    {
+      "korean": "빵",
+      "romanization": "ppang",
+      "bangla": "রুটি / পাউরুটি",
+      "english": "Bread",
+      "note": "The final ㅇ is an ng sound (batchim)."
+    }
+  ],
+  "batchim_preview": "Korean words can contain a consonant at the bottom of a syllable block. That bottom consonant is called 받침 (batchim). We will learn its rules before expecting you to pronounce it independently.",
+  "guided_reading_exercise": {
+    "syllables": [
+      { "syllable": "가", "sound_guide": "ga/ka", "focus": "Plain ㄱ" },
+      { "syllable": "카", "sound_guide": "ka", "focus": "Aspirated ㅋ" },
+      { "syllable": "까", "sound_guide": "kka", "focus": "Tense ㄲ" },
+      { "syllable": "다", "sound_guide": "da/ta", "focus": "Plain ㄷ" },
+      { "syllable": "타", "sound_guide": "ta", "focus": "Aspirated ㅌ" },
+      { "syllable": "따", "sound_guide": "tta", "focus": "Tense ㄸ" },
+      { "syllable": "바", "sound_guide": "ba/pa", "focus": "Plain ㅂ" },
+      { "syllable": "파", "sound_guide": "pa", "focus": "Aspirated ㅍ" },
+      { "syllable": "빠", "sound_guide": "ppa", "focus": "Tense ㅃ" },
+      { "syllable": "자", "sound_guide": "ja", "focus": "Plain ㅈ" },
+      { "syllable": "차", "sound_guide": "cha", "focus": "Aspirated ㅊ" },
+      { "syllable": "짜", "sound_guide": "jja", "focus": "Tense ㅉ" }
+    ],
+    "practice_method": "Read each group three times. First slowly, then naturally. Do not exaggerate the tense sounds."
+  },
+  "mini_quiz": [
+    {
+      "question": "Which letter is the aspirated counterpart of ㄱ?",
+      "options": ["ㄲ", "ㅋ", "ㄷ", "ㅎ"]
+    },
+    {
+      "question": "Which consonant is tense?",
+      "options": ["ㅌ", "ㅍ", "ㄸ", "ㅊ"]
+    },
+    {
+      "question": "Which letter represents an h-like sound?",
+      "options": ["ㅎ", "ㅈ", "ㅇ", "ㅅ"]
+    },
+    {
+      "question": "Which vowel is traditionally romanized as 'yeo'?",
+      "options": ["ㅑ", "ㅕ", "ㅛ", "ㅠ"]
+    },
+    {
+      "question": "What is the key difference between aspirated and tense consonants?",
+      "options": [
+        "Tense consonants have more air",
+        "Aspirated consonants have a stronger air puff",
+        "They are always identical",
+        "Tense consonants are always longer"
+      ]
+    }
+  ],
+  "revision_checklist": [
+    "Recognize all 14 basic Hangul consonants.",
+    "Identify the aspirated sounds ㅋ, ㅌ, ㅍ and ㅊ.",
+    "Recognize the five tense consonants ㄲ, ㄸ, ㅃ, ㅆ and ㅉ.",
+    "Explain why tense does not simply mean louder or longer.",
+    "Recognize ㅑ, ㅕ, ㅛ and ㅠ.",
+    "Read 코, 파, 차, 하늘 and 토끼.",
+    "Understand that ㅐ and ㅔ are often very similar in modern Seoul pronunciation."
+  ],
+  "next_lesson": "Lesson 04: We will organize all the vowels, learn compound vowels such as ㅘ, ㅝ, ㅚ and ㅢ, and practise recognizing vowel combinations. After that, we will build syllable blocks systematically—initial consonant, vowel, and then the optional bottom consonant (받침)."
+}

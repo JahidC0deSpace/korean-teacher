@@ -1,0 +1,246 @@
+{
+  "id": 7,
+  "series": "Daily Korean",
+  "lesson_number": "07",
+  "level": "Beginner",
+  "title": "Level 1: Hangul foundations — nasalization and tense consonants",
+  "estimated_duration": "20 minutes",
+  "todays_goal": "Learn two important pronunciation rules: 비음화 (Nasalization), where a final consonant changes into a nasal sound, and 된소리되기 (Tensification), where a following consonant becomes tense.",
+  "quick_revision": {
+    "from_lesson_06": [
+      "밥 + 을 → 밥을, pronounced with the final ㅂ linking to 을.",
+      "책 + 이 → 책이, with ㄱ linking to 이.",
+      "문 + 을 → 문을, with ㄴ linking to 을.",
+      "Initial ㅇ is silent.",
+      "Final ㅇ stays as an ng sound; it does not move into the next syllable as an initial consonant."
+    ],
+    "note": "Today's rules are different from linking. The spelling generally remains unchanged, but the sound changes."
+  },
+  "rule_one_nasalization": {
+    "term": "비음화 (Bihwamhwa)",
+    "meaning": "Nasalization",
+    "definition": "A nasal sound is made by allowing air to flow through your nose. In certain combinations, a final stop consonant changes into a nasal consonant when followed by ㄴ or ㅁ.",
+    "nasal_consonants": [
+      {
+        "korean": "ㅁ",
+        "sound": "m",
+        "how_to_make": "Close both lips; send air through the nose"
+      },
+      {
+        "korean": "ㄴ",
+        "sound": "n",
+        "how_to_make": "Put your tongue behind your upper teeth; send air through the nose"
+      },
+      {
+        "korean": "ㅇ",
+        "sound": "ng",
+        "how_to_make": "Raise the back of your tongue; send air through the nose"
+      }
+    ],
+    "patterns": [
+      { "from": "ㄱ", "to": "ㅇ", "sound_change": "k → ng ([k̚] → [ŋ])" },
+      { "from": "ㄷ", "to": "ㄴ", "sound_change": "t → n ([t̚] → [n])" },
+      { "from": "ㅂ", "to": "ㅁ", "sound_change": "p → m ([p̚] → [m])" }
+    ],
+    "examples": [
+      {
+        "written": "국물",
+        "pronounced": "궁물",
+        "romanization": "gungmul",
+        "bangla_approximation": "গুং-মুল",
+        "meaning_bangla": "ঝোল / স্যুপের তরল অংশ",
+        "meaning_english": "Soup broth",
+        "explanation": "국 ends in ㄱ, 물 begins with ㅁ, so ㄱ becomes the nasal sound ㅇ."
+      },
+      {
+        "written": "먹는",
+        "pronounced": "멍는",
+        "romanization": "meongneun",
+        "bangla_approximation": "মং-নুন",
+        "meaning_bangla": "খাচ্ছে / যে খায় (বাক্যের প্রসঙ্গ অনুযায়ী)",
+        "meaning_english": "Eating / that eats",
+        "explanation": "ㄱ is the final consonant of 먹. It becomes ㅇ before the following ㄴ."
+      },
+      {
+        "written": "닫는",
+        "pronounced": "단는",
+        "romanization": "danneun",
+        "bangla_approximation": "দান-নুন",
+        "meaning_bangla": "বন্ধ করছে / বন্ধ করে এমন",
+        "meaning_english": "Closing / that closes",
+        "explanation": "The final ㄷ belongs to the t-like category. Before ㄴ, it becomes ㄴ."
+      },
+      {
+        "written": "밥물",
+        "pronounced": "밤물",
+        "romanization": "bammul",
+        "bangla_approximation": "বাম-মুল",
+        "meaning_english": "Rice water / water associated with cooking rice",
+        "explanation": "Final ㅂ becomes ㅁ before the following ㅁ."
+      }
+    ],
+    "summary_table": [
+      { "written": "국물", "pronounced": "궁물", "change": "ㄱ → ㅇ" },
+      { "written": "먹는", "pronounced": "멍는", "change": "ㄱ → ㅇ" },
+      { "written": "닫는", "pronounced": "단는", "change": "ㄷ → ㄴ" },
+      { "written": "밥물", "pronounced": "밤물", "change": "ㅂ → ㅁ" },
+      {
+        "written": "있는",
+        "pronounced": "인는",
+        "change": "ㅆ's final sound → ㄴ"
+      }
+    ],
+    "reference": "Korean National Institute's Standard Pronunciation Rule, Article 18."
+  },
+  "rule_two_tensification": {
+    "term": "된소리되기 (Doen-sori-doegi)",
+    "meaning": "Tensification",
+    "definition": "Sometimes, when a syllable ends in a stop consonant, the next syllable's plain consonant becomes tense. The spelling does not change.",
+    "consonant_types": [
+      { "type": "Plain", "examples": ["ㄱ", "ㄷ", "ㅂ", "ㅅ", "ㅈ"] },
+      { "type": "Aspirated", "examples": ["ㅋ", "ㅌ", "ㅍ", "ㅊ"] },
+      { "type": "Tense", "examples": ["ㄲ", "ㄸ", "ㅃ", "ㅆ", "ㅉ"] }
+    ],
+    "common_examples": [
+      {
+        "written": "먹다",
+        "pronounced": "먹따",
+        "bangla_approximation": "মক্-ত্তা",
+        "meaning_bangla": "খাওয়া",
+        "meaning_english": "To eat",
+        "explanation": "먹 ends in ㄱ, 다 starts with ㄷ, so ㄷ becomes tense ㄸ."
+      },
+      {
+        "written": "학교",
+        "pronounced": "학꾜",
+        "bangla_approximation": "হাক্-ক্যো",
+        "meaning_bangla": "স্কুল / বিদ্যালয়",
+        "meaning_english": "School",
+        "explanation": "학 ends in ㄱ, 교 starts with ㄱ, so the second ㄱ becomes ㄲ."
+      },
+      {
+        "written": "국밥",
+        "pronounced": "국빱",
+        "bangla_approximation": "গুক্-ব্বাপ (approximate)",
+        "meaning_bangla": "ভাত ও ঝোল দিয়ে তৈরি কোরীয় খাবার",
+        "meaning_english": "Korean rice-and-soup dish",
+        "explanation": "국 ends in ㄱ, 밥 starts with ㅂ, so ㅂ becomes tense ㅃ."
+      },
+      {
+        "written": "옆집",
+        "pronounced": "엽찝",
+        "bangla_approximation": "ইয়প্-জ্জিপ (approximate)",
+        "meaning_bangla": "পাশের বাড়ি",
+        "meaning_english": "Next-door house / neighbour's house",
+        "explanation": "옆 ends in the p-like final category, 집 begins with ㅈ, so ㅈ becomes tense ㅉ."
+      }
+    ],
+    "warning": "Tense consonants are not simply louder, longer or more strongly aspirated. They are articulated with greater tension and relatively little aspiration. Do not add a big puff of air.",
+    "reference": "Korean Standard Pronunciation Rules, Article 23."
+  },
+  "nasalization_vs_tensification": {
+    "nasalization": {
+      "example": "국물 → 궁물",
+      "change": "The first consonant changes into a nasal sound (ㄱ → ㅇ).",
+      "key_idea": "Changes the manner of articulation of the final consonant."
+    },
+    "tensification": {
+      "example": "먹다 → 먹따",
+      "change": "The following consonant becomes tense (ㄷ → ㄸ).",
+      "key_idea": "Changes the articulation of the following consonant."
+    }
+  },
+  "new_vocabulary": [
+    {
+      "korean": "학교",
+      "pronunciation_guide": "hak-kyo",
+      "bangla": "স্কুল / বিদ্যালয়",
+      "english": "School"
+    },
+    {
+      "korean": "국밥",
+      "pronunciation_guide": "guk-ppap",
+      "bangla": "ভাত ও ঝোলের কোরীয় খাবার",
+      "english": "Korean soup with rice"
+    },
+    {
+      "korean": "국물",
+      "pronunciation_guide": "gung-mul",
+      "bangla": "ঝোল / স্যুপের তরল অংশ",
+      "english": "Broth"
+    },
+    {
+      "korean": "옆집",
+      "pronunciation_guide": "yeop-jjip",
+      "bangla": "পাশের বাড়ি",
+      "english": "Next-door house"
+    },
+    {
+      "korean": "먹다",
+      "pronunciation_guide": "meok-tta (in isolation)",
+      "bangla": "খাওয়া",
+      "english": "To eat"
+    }
+  ],
+  "guided_practice": {
+    "identification_table": [
+      { "written": "국물", "expected_sound": "궁물", "rule": "Nasalization" },
+      { "written": "먹다", "expected_sound": "먹따", "rule": "Tensification" },
+      { "written": "학교", "expected_sound": "학꾜", "rule": "Tensification" },
+      { "written": "밥물", "expected_sound": "밤물", "rule": "Nasalization" },
+      { "written": "국밥", "expected_sound": "국빱", "rule": "Tensification" }
+    ],
+    "exercise_a_which_rule": [
+      { "word": "국물", "answer": "Nasalization" },
+      { "word": "학교", "answer": "Tensification" },
+      { "word": "밥물", "answer": "Nasalization" },
+      { "word": "먹다", "answer": "Tensification" },
+      { "word": "옆집", "answer": "Tensification" }
+    ],
+    "exercise_b_complete_transformation": [
+      { "prompt": "국물: final ㄱ changes into ______.", "answer": "ㅇ" },
+      { "prompt": "닫는: final ㄷ changes into ______.", "answer": "ㄴ" },
+      { "prompt": "밥물: final ㅂ changes into ______.", "answer": "ㅁ" },
+      { "prompt": "먹다: following ㄷ becomes ______.", "answer": "ㄸ" },
+      { "prompt": "학교: following ㄱ becomes ______.", "answer": "ㄲ" }
+    ]
+  },
+  "mini_quiz": [
+    {
+      "question": "What is the pronunciation change in 국물?",
+      "options": ["국물 remains unchanged", "궁물", "국뿔", "구물"]
+    },
+    {
+      "question": "Which word demonstrates tensification?",
+      "options": ["먹다 → 먹따", "밥물 → 밤물", "국물 → 궁물", "닫는 → 단는"]
+    },
+    {
+      "question": "What does final ㅂ become before ㅁ in the example 밥물?",
+      "options": ["ㄴ", "ㅇ", "ㅁ", "ㄹ"]
+    },
+    {
+      "question": "How is 학교 pronounced in standard Korean?",
+      "options": ["학요", "학꾜", "하교", "항교"]
+    },
+    {
+      "question": "What is the main difference between nasalization and tensification?",
+      "options": [
+        "They are exactly the same",
+        "Nasalization changes a final sound into a nasal; tensification makes the following consonant tense",
+        "Nasalization adds a syllable",
+        "Tensification makes vowels silent"
+      ]
+    }
+  ],
+  "recap_checklist": [
+    "I understand what nasalization means.",
+    "I know ㄱ → ㅇ before ㄴ or ㅁ.",
+    "I know ㄷ → ㄴ before ㄴ or ㅁ.",
+    "I know ㅂ → ㅁ before ㄴ or ㅁ.",
+    "I understand how plain consonants can become tense.",
+    "I can distinguish 국물 from 먹다 in pronunciation.",
+    "I can read the five vocabulary words."
+  ],
+  "homework": "Write the five written words and their spoken forms side by side: 국물, 먹는, 닫는, 밥물, 학교. Read each three times.",
+  "next_lesson": "Lesson 08: Consolidate the main batchim sound changes and learn ㄴ/ㄹ sound interaction (유음화 and related liquidization) with examples like 신라, 설날, 연락, and 난로."
+}

@@ -1,0 +1,482 @@
+{
+  "id": 11,
+  "series": "Daily Korean",
+  "lesson_number": "11",
+  "level": "Beginner · A1",
+  "title": "Level 1: Beginner — Your first complete Korean sentences",
+  "estimated_duration": "20–25 minutes",
+  "todays_goals": [
+    "Understand basic Korean sentence order.",
+    "Learn the particles 은/는, 이/가 and 을/를.",
+    "Learn how to say 'am', 'is' and 'are' using 이에요/예요.",
+    "Construct your first complete sentences.",
+    "Read and practise a short Korean conversation."
+  ],
+  "quick_revision": {
+    "table": [
+      { "written": "밥을", "spoken": "[바블]", "rule": "연음 — linking" },
+      {
+        "written": "국물",
+        "spoken": "[궁물]",
+        "rule": "비음화 — nasalization"
+      },
+      {
+        "written": "학교",
+        "spoken": "[학꾜]",
+        "rule": "된소리되기 — tensification"
+      },
+      {
+        "written": "신라",
+        "spoken": "[실라]",
+        "rule": "유음화 — liquidization"
+      },
+      {
+        "written": "같이",
+        "spoken": "[가치]",
+        "rule": "구개음화 — palatalization"
+      },
+      { "written": "좋다", "spoken": "[조타]", "rule": "ㅎ aspiration" },
+      { "written": "없다", "spoken": "[업따]", "rule": "Double batchim" }
+    ],
+    "reading_warmup": [
+      "밥",
+      "물",
+      "책",
+      "학교",
+      "같이",
+      "읽다",
+      "앉다",
+      "없어요"
+    ]
+  },
+  "sentence_order": {
+    "english_order": "Subject + Verb + Object (SVO) — e.g., I eat rice.",
+    "korean_order": "Subject + Object + Verb (SOV) — e.g., 저는 밥을 먹어요. (I [topic] + rice [object] + eat.)",
+    "golden_rule": "In a basic Korean sentence, the predicate normally comes at the end. The predicate can be an action verb, a descriptive verb or a noun combined with a copula."
+  },
+  "grammar_points": [
+    {
+      "number": 1,
+      "topic": "은/는 — the topic marker",
+      "description": "Marks what the sentence is about (approximately 'as for...'). Attach directly to nouns with no space.",
+      "rules": [
+        {
+          "particle": "은 (eun)",
+          "condition": "After a consonant",
+          "example": "학생 → 학생은",
+          "bangla": "ছাত্রটি / ছাত্র সম্পর্কে"
+        },
+        {
+          "particle": "는 (neun)",
+          "condition": "After a vowel",
+          "example": "친구 → 친구는",
+          "bangla": "বন্ধুটি / বন্ধু সম্পর্কে"
+        }
+      ],
+      "examples_table": [
+        {
+          "noun": "학생",
+          "ending_sound": "Consonant ㅇ",
+          "correct_form": "학생은"
+        },
+        {
+          "noun": "책",
+          "ending_sound": "Consonant ㄱ",
+          "correct_form": "책은"
+        },
+        {
+          "noun": "물",
+          "ending_sound": "Consonant ㄹ",
+          "correct_form": "물은"
+        },
+        {
+          "noun": "사람",
+          "ending_sound": "Consonant ㅁ",
+          "correct_form": "사람은"
+        },
+        {
+          "noun": "친구",
+          "ending_sound": "Vowel ㅜ",
+          "correct_form": "친구는"
+        },
+        {
+          "noun": "의사",
+          "ending_sound": "Vowel ㅏ",
+          "correct_form": "의사는"
+        },
+        {
+          "noun": "커피",
+          "ending_sound": "Vowel ㅣ",
+          "correct_form": "커피는"
+        },
+        { "noun": "학교", "ending_sound": "Vowel ㅛ", "correct_form": "학교는" }
+      ],
+      "example_sentences": [
+        {
+          "korean": "저는 학생이에요.",
+          "english_guide": "jeoneun haksaeng-ieyo",
+          "bangla": "আমি একজন ছাত্র/ছাত্রী।",
+          "english": "I am a student."
+        },
+        {
+          "korean": "친구는 의사예요.",
+          "bangla": "বন্ধুটি একজন ডাক্তার।",
+          "english": "The friend is a doctor."
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "topic": "이/가 — the subject marker",
+      "description": "Marks the grammatical subject: who or what performs an action, or who or what has a particular quality or existence.",
+      "rules": [
+        {
+          "particle": "이 (i)",
+          "condition": "Noun ends in consonant",
+          "example": "책이"
+        },
+        {
+          "particle": "가 (ga)",
+          "condition": "Noun ends in vowel",
+          "example": "의자가"
+        }
+      ],
+      "example_sentences": [
+        {
+          "korean": "친구가 와요.",
+          "bangla": "বন্ধু আসছে।",
+          "english": "A friend is coming."
+        },
+        {
+          "korean": "물이 있어요.",
+          "bangla": "পানি আছে।",
+          "english": "There is water."
+        },
+        {
+          "korean": "고양이가 자요.",
+          "bangla": "বিড়ালটি ঘুমাচ্ছে।",
+          "english": "The cat is sleeping."
+        }
+      ],
+      "topic_vs_subject": {
+        "은_는": "What are we talking about? (e.g., 저는 학생이에요. — As for me, I am a student.)",
+        "이_가": "Who or what is the subject? (e.g., 친구가 학생이에요. — The friend is a student.)"
+      }
+    },
+    {
+      "number": 3,
+      "topic": "을/를 — the object marker",
+      "description": "Identifies the object of an action.",
+      "rules": [
+        {
+          "particle": "을 (eul)",
+          "condition": "Noun ends in consonant",
+          "example": "밥을"
+        },
+        {
+          "particle": "를 (reul)",
+          "condition": "Noun ends in vowel",
+          "example": "사과를"
+        }
+      ],
+      "examples_table": [
+        { "noun": "책", "correct_form": "책을", "meaning": "Book as object" },
+        { "noun": "물", "correct_form": "물을", "meaning": "Water as object" },
+        {
+          "noun": "밥",
+          "correct_form": "밥을",
+          "meaning": "Rice/meal as object"
+        },
+        {
+          "noun": "커피",
+          "correct_form": "커피를",
+          "meaning": "Coffee as object"
+        },
+        {
+          "noun": "사과",
+          "correct_form": "사과를",
+          "meaning": "Apple as object"
+        },
+        {
+          "noun": "한국어",
+          "correct_form": "한국어를",
+          "meaning": "Korean language as object"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "topic": "이에요 / 예요 — polite noun sentences ('am', 'is', 'are')",
+      "rules": [
+        {
+          "form": "이에요",
+          "condition": "After a noun ending in a consonant",
+          "example": "학생 + 이에요 = 학생이에요"
+        },
+        {
+          "form": "예요",
+          "condition": "After a noun ending in a vowel",
+          "example": "의사 + 예요 = 의사예요"
+        }
+      ],
+      "examples_table": [
+        {
+          "korean": "학생이에요",
+          "english": "I am/he is a student",
+          "bangla": "ছাত্র/ছাত্রী"
+        },
+        { "korean": "책이에요", "english": "It is a book", "bangla": "বই" },
+        { "korean": "물이에요", "english": "It is water", "bangla": "পানি" },
+        {
+          "korean": "의사예요",
+          "english": "He/she is a doctor",
+          "bangla": "ডাক্তার"
+        },
+        {
+          "korean": "친구예요",
+          "english": "He/she is a friend",
+          "bangla": "বন্ধু"
+        },
+        { "korean": "커피예요", "english": "It is coffee", "bangla": "কফি" }
+      ],
+      "questions": [
+        {
+          "korean": "학생이에요?",
+          "bangla": "আপনি কি ছাত্র/ছাত্রী?",
+          "english": "Are you a student?"
+        },
+        {
+          "korean": "의사예요?",
+          "bangla": "তিনি কি ডাক্তার?",
+          "english": "Is he/she a doctor?"
+        },
+        {
+          "korean": "책이에요?",
+          "bangla": "এটা কি বই?",
+          "english": "Is it a book?"
+        }
+      ]
+    }
+  ],
+  "first_complete_sentences": [
+    {
+      "korean": "저는 학생이에요.",
+      "bangla_pronunciation": "জো-নুন হাক-সেং-ইয়ে-য়ো",
+      "bangla": "আমি একজন ছাত্র/ছাত্রী।",
+      "english": "I am a student.",
+      "breakdown": [
+        "저 = I (polite)",
+        "는 = topic particle",
+        "학생 = student",
+        "이에요 = am/is/are"
+      ]
+    },
+    {
+      "korean": "이것은 책이에요.",
+      "bangla_pronunciation": "ই-গসুন চে-গি-এ-য়ো",
+      "bangla": "এটি একটি বই।",
+      "english": "This is a book.",
+      "breakdown": [
+        "이것 = this thing",
+        "은 = topic particle",
+        "책 = book",
+        "이에요 = is"
+      ]
+    },
+    {
+      "korean": "친구는 의사예요.",
+      "bangla_pronunciation": "চিন-গু-নুন উই-সা-য়ে-য়ো",
+      "bangla": "আমার বন্ধু একজন ডাক্তার।",
+      "english": "My friend is a doctor.",
+      "breakdown": [
+        "친구 = friend",
+        "는 = topic particle",
+        "의사 = doctor",
+        "예요 = is"
+      ]
+    },
+    {
+      "korean": "저는 밥을 먹어요.",
+      "spoken_sound": "[저는 바블 머거요]",
+      "bangla": "আমি ভাত খাই।",
+      "english": "I eat rice / I am eating a meal.",
+      "breakdown": [
+        "저는 = As for me",
+        "밥을 = rice + object particle",
+        "먹어요 = eat"
+      ]
+    },
+    {
+      "korean": "저는 한국어를 공부해요.",
+      "bangla_pronunciation": "জো-নুন হান-গু-অ-রুল কং-বু-হে-য়ো",
+      "bangla": "আমি কোরিয়ান ভাষা পড়ি / অধ্যয়ন করি।",
+      "english": "I study Korean.",
+      "breakdown": [
+        "저는 = I (topic)",
+        "한국어를 = Korean language (object)",
+        "공부해요 = study"
+      ]
+    }
+  ],
+  "beginner_vocabulary": [
+    {
+      "korean": "책",
+      "romanization": "chaek",
+      "bangla": "বই",
+      "english": "Book"
+    },
+    {
+      "korean": "물",
+      "romanization": "mul",
+      "bangla": "পানি",
+      "english": "Water"
+    },
+    {
+      "korean": "밥",
+      "romanization": "bap",
+      "bangla": "ভাত / খাবার",
+      "english": "Rice / meal"
+    },
+    {
+      "korean": "사과",
+      "romanization": "sagwa",
+      "bangla": "আপেল",
+      "english": "Apple"
+    },
+    {
+      "korean": "커피",
+      "romanization": "keopi",
+      "bangla": "কফি",
+      "english": "Coffee"
+    },
+    {
+      "korean": "학생",
+      "romanization": "haksaeng",
+      "bangla": "ছাত্র / ছাত্রী",
+      "english": "Student"
+    },
+    {
+      "korean": "친구",
+      "romanization": "chingu",
+      "bangla": "বন্ধু",
+      "english": "Friend"
+    },
+    {
+      "korean": "의사",
+      "romanization": "uisa",
+      "bangla": "ডাক্তার",
+      "english": "Doctor / physician"
+    }
+  ],
+  "first_conversation": [
+    {
+      "speaker": "A",
+      "korean": "안녕하세요?",
+      "romanization": "Annyeonghaseyo?",
+      "bangla": "নমস্কার / কেমন আছেন?",
+      "english": "Hello."
+    },
+    {
+      "speaker": "B",
+      "korean": "안녕하세요!",
+      "romanization": "Annyeonghaseyo!",
+      "bangla": "নমস্কার!",
+      "english": "Hello!"
+    },
+    {
+      "speaker": "A",
+      "korean": "학생이에요?",
+      "bangla": "আপনি কি ছাত্র/ছাত্রী?",
+      "english": "Are you a student?"
+    },
+    {
+      "speaker": "B",
+      "korean": "아니요. 저는 학생이 아니에요.",
+      "bangla": "না। আমি ছাত্র/ছাত্রী নই।",
+      "english": "No. I am not a student."
+    }
+  ],
+  "guided_practice": {
+    "exercise_a_choose_particle": {
+      "options": ["은", "는", "이", "가", "을", "를"],
+      "prompts": [
+        "학생 ___",
+        "친구 ___",
+        "밥 ___",
+        "사과 ___",
+        "책 ___",
+        "커피 ___"
+      ]
+    },
+    "exercise_b_choose_copula": [
+      "학생 + ?",
+      "의사 + ?",
+      "책 + ?",
+      "친구 + ?",
+      "물 + ?",
+      "커피 + ?"
+    ],
+    "exercise_c_arrange_sentence": [
+      "먹어요 / 저는 / 밥을",
+      "책이에요 / 이것은",
+      "친구예요 / 그 사람은"
+    ]
+  },
+  "mini_quiz": [
+    {
+      "question": "Where does the main predicate normally go in a basic Korean sentence?",
+      "options": [
+        "At the beginning",
+        "After the subject but before the object",
+        "At the end",
+        "Anywhere"
+      ]
+    },
+    {
+      "question": "Which particle is correct after 친구 when marking the topic?",
+      "options": ["은", "는", "이", "을"]
+    },
+    {
+      "question": "Which particle marks the object in 책을 읽어요?",
+      "options": ["는", "가", "을", "이"]
+    },
+    {
+      "question": "Which is correct?",
+      "options": ["학생예요", "학생이에요", "학생를", "학생는"]
+    },
+    {
+      "question": "Which sentence means 'I eat rice'?",
+      "options": [
+        "저는 먹어요 밥을.",
+        "저는 밥을 먹어요.",
+        "밥은 저는 먹을.",
+        "저는 밥이에요 먹어요."
+      ]
+    },
+    {
+      "question": "What is the best beginner explanation of 은/는?",
+      "options": [
+        "It always means 'I'",
+        "It marks the topic of the sentence",
+        "It always marks the object",
+        "It turns a verb into a noun"
+      ]
+    }
+  ],
+  "homework": [
+    "저는 학생이에요.",
+    "이것은 책이에요.",
+    "친구는 의사예요.",
+    "저는 물을 마셔요.",
+    "저는 한국어를 공부해요."
+  ],
+  "roadmap_update": [
+    "Lessons 01–10: Hangul and pronunciation (Covered)",
+    "Lesson 11: First complete sentences (Today)",
+    "Lesson 12: Present-tense polite verbs (아요 / 어요 / 해요)",
+    "Lesson 13: Negation (안, 못, 아니에요)",
+    "Lesson 14: Questions (뭐예요?, 누구예요?, 어디예요?, 뭐 해요?)",
+    "Lessons 15–20: Everyday communication"
+  ],
+  "next_lesson": "Lesson 12: Present-tense Korean verbs (아요 / 어요 / 해요) — 먹다 → 먹어요, 가다 → 가요, 마시다 → 마셔요, 공부하다 → 공부해요."
+}

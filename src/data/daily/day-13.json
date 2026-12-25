@@ -1,0 +1,312 @@
+{
+  "id": 13,
+  "series": "Daily Korean",
+  "lesson_number": "13",
+  "level": "Beginner",
+  "title": "Negation: Saying “Not,” “Don’t,” and “Can’t”",
+  "subtitle": "আজকের পাঠ · Today’s lesson",
+  "revision_from_lesson_12": [
+    "가요 — I go.",
+    "먹어요 — I eat.",
+    "공부해요 — I study."
+  ],
+  "todays_goals": [
+    "I don't eat.",
+    "I don't go to school.",
+    "I can't go.",
+    "I am not a student."
+  ],
+  "negative_words": {
+    "an": {
+      "word": "안",
+      "meaning": "not / don't",
+      "usage": "Use when something does not happen, or when you choose not to do something.",
+      "structure": "안 + conjugated verb",
+      "examples": [
+        {
+          "korean": "안 가요",
+          "bangla_guide": "আন গায়ো",
+          "meaning": "I don't go."
+        },
+        {
+          "korean": "안 먹어요",
+          "bangla_guide": "আন মগঅয়ো",
+          "meaning": "I don't eat."
+        },
+        {
+          "korean": "안 마셔요",
+          "bangla_guide": "আন মাশয়ো",
+          "meaning": "I don't drink."
+        },
+        {
+          "korean": "안 공부해요",
+          "bangla_guide": "আন কংবুহেয়ো",
+          "meaning": "I don't study."
+        },
+        {
+          "korean": "안 봐요",
+          "bangla_guide": "আন ব্বায়ো",
+          "meaning": "I don't watch/see."
+        }
+      ]
+    },
+    "mot": {
+      "word": "못",
+      "meaning": "cannot / unable to",
+      "usage": "Use when you cannot do something because of inability, circumstances, or some restriction.",
+      "structure": "못 + conjugated verb",
+      "examples": [
+        {
+          "korean": "못 가요",
+          "bangla_guide": "মোৎ গায়ো",
+          "meaning": "I can't go."
+        },
+        {
+          "korean": "못 먹어요",
+          "bangla_guide": "মোৎ মগঅয়ো",
+          "meaning": "I can't eat."
+        },
+        {
+          "korean": "못 마셔요",
+          "bangla_guide": "মোৎ মাশয়ো",
+          "meaning": "I can't drink."
+        },
+        {
+          "korean": "못 해요",
+          "bangla_guide": "মোৎ হেয়ো",
+          "meaning": "I can't do it."
+        },
+        {
+          "korean": "못 읽어요",
+          "bangla_guide": "মোৎ ইলগঅয়ো",
+          "meaning": "I can't read."
+        }
+      ]
+    },
+    "comparison": {
+      "examples": [
+        "오늘 학교에 안 가요. — I am not going to school today. (I choose not to, or simply won't.)",
+        "오늘 학교에 못 가요. — I can't go to school today. (Something prevents me.)"
+      ],
+      "bangla_memory_tip": [
+        "안 = করি না / যাব না",
+        "못 = করতে পারি না / যেতে পারছি না"
+      ],
+      "same_verb_contrast": [
+        {
+          "korean": "안 먹어요",
+          "english": "I don't eat.",
+          "bangla": "আমি খাই না।",
+          "note": "Perhaps you don't want to eat."
+        },
+        {
+          "korean": "못 먹어요",
+          "english": "I can't eat.",
+          "bangla": "আমি খেতে পারি না।",
+          "note": "Perhaps you are unable to eat it."
+        }
+      ]
+    }
+  },
+  "negating_nouns": {
+    "dictionary_form": "아니다 (to not be)",
+    "polite_present": "아니에요 (am not / is not / are not)",
+    "examples": [
+      {
+        "korean": "저는 학생이 아니에요.",
+        "english": "I am not a student.",
+        "bangla": "আমি ছাত্র নই।"
+      },
+      {
+        "korean": "이것은 책이 아니에요.",
+        "english": "This is not a book.",
+        "bangla": "এটি বই নয়।"
+      },
+      {
+        "korean": "친구는 의사가 아니에요.",
+        "english": "My friend is not a doctor.",
+        "bangla": "আমার বন্ধু ডাক্তার নয়।"
+      },
+      {
+        "korean": "저는 선생님이 아니에요.",
+        "english": "I am not a teacher.",
+        "bangla": "আমি শিক্ষক নই।"
+      }
+    ],
+    "grammar_rule": "With 아니에요, the noun normally takes 이 (after a consonant) or 가 (after a vowel).",
+    "particle_examples": [
+      "학생 + 이 → 학생이 아니에요",
+      "의사 + 가 → 의사가 아니에요",
+      "책 + 이 → 책이 아니에요"
+    ],
+    "contrast": [
+      "저는 학생이에요. — I am a student.",
+      "저는 학생이 아니에요. — I am not a student."
+    ]
+  },
+  "pronunciation_note": {
+    "practice_list": [
+      "안 가요 — an-ga-yo",
+      "안 먹어요 — an-meo-geo-yo",
+      "못 가요 — mot-ga-yo",
+      "못 먹어요 — mot-meo-geo-yo",
+      "아니에요 — a-ni-e-yo"
+    ],
+    "tip": "Bangla pronunciation is only an approximation. Korean final consonants such as ㅅ in 못 are pronounced as an unreleased final [t] sound before a pause. When followed by a consonant, sound changes can occur."
+  },
+  "new_vocabulary": [
+    { "korean": "오늘", "bangla_guide": "ওনুল", "meaning": "Today" },
+    { "korean": "내일", "bangla_guide": "নেএল", "meaning": "Tomorrow" },
+    { "korean": "학교", "bangla_guide": "হাক্ক্যো", "meaning": "School" },
+    { "korean": "시간", "bangla_guide": "শিগান", "meaning": "Time" },
+    { "korean": "음식", "bangla_guide": "উমশিক", "meaning": "Food" },
+    { "korean": "물", "bangla_guide": "মুল", "meaning": "Water" },
+    { "korean": "바쁘다", "bangla_guide": "পাপ্পুদা", "meaning": "To be busy" },
+    {
+      "korean": "아프다",
+      "bangla_guide": "আপুদা",
+      "meaning": "To be sick / hurt"
+    },
+    {
+      "korean": "읽다",
+      "bangla_guide": "ইক্‌তা (dictionary form)",
+      "meaning": "To read"
+    },
+    {
+      "korean": "운동하다",
+      "bangla_guide": "উন্দোংহাদা",
+      "meaning": "To exercise"
+    }
+  ],
+  "vocabulary_sentences": [
+    "오늘 바빠요. — I am busy today.",
+    "오늘 안 바빠요. — I am not busy today.",
+    "오늘 운동을 못 해요. — I can't exercise today.",
+    "물을 안 마셔요. — I don't drink water."
+  ],
+  "complete_sentences": [
+    {
+      "korean": "저는 학교에 안 가요.",
+      "breakdown": [
+        "저는 = I (topic)",
+        "학교에 = to school",
+        "안 가요 = don't go"
+      ],
+      "meaning": "I don't go to school."
+    },
+    {
+      "korean": "저는 한국어를 못 읽어요.",
+      "breakdown": [
+        "저는 = I",
+        "한국어를 = Korean language (object)",
+        "못 읽어요 = cannot read"
+      ],
+      "meaning": "I cannot read Korean."
+    },
+    {
+      "korean": "이것은 음식이 아니에요.",
+      "breakdown": [
+        "이것은 = this (topic)",
+        "음식이 = food (subject of the negative noun construction)",
+        "아니에요 = is not"
+      ],
+      "meaning": "This is not food."
+    }
+  ],
+  "mini_dialogue": {
+    "lines": [
+      {
+        "speaker": "Person A",
+        "korean": "오늘 학교에 가요?",
+        "english": "Are you going to school today?"
+      },
+      {
+        "speaker": "Person B",
+        "korean": "아니요, 오늘 학교에 안 가요.",
+        "english": "No, I'm not going to school today."
+      },
+      {
+        "speaker": "Person A",
+        "korean": "왜 안 가요?",
+        "english": "Why aren't you going?"
+      },
+      {
+        "speaker": "Person B",
+        "korean": "오늘 아파서 못 가요.",
+        "english": "I can't go because I'm sick today."
+      }
+    ],
+    "new_expressions": ["왜 = why", "아파서 = because I am sick"]
+  },
+  "guided_practice": {
+    "prompts": [
+      "I don't eat.",
+      "I can't drink water.",
+      "I am not a student.",
+      "I don't go to school today.",
+      "This is not a book."
+    ],
+    "word_bank": [
+      "I = 저",
+      "student = 학생",
+      "book = 책",
+      "water = 물",
+      "today = 오늘",
+      "school = 학교",
+      "eat = 먹어요",
+      "drink = 마셔요",
+      "go = 가요"
+    ]
+  },
+  "quiz": [
+    {
+      "question": "Which sentence means “I don't go”?",
+      "options": ["못 가요", "안 가요", "가요"]
+    },
+    {
+      "question": "Which sentence means “I cannot eat”?",
+      "options": ["안 먹어요", "먹어요", "못 먹어요"]
+    },
+    {
+      "question": "How do you say “I am not a student”?",
+      "options": [
+        "저는 학생이에요.",
+        "저는 학생이 아니에요.",
+        "저는 학생을 아니에요."
+      ]
+    },
+    {
+      "question": "Choose the correct particle: 의사 ___ 아니에요.",
+      "options": ["이", "가", "을"]
+    },
+    {
+      "question": "What does 오늘 안 바빠요 mean?",
+      "options": [
+        "I am busy today.",
+        "I am not busy today.",
+        "I can't be busy today."
+      ]
+    }
+  ],
+  "todays_revision": {
+    "patterns": [
+      {
+        "pattern": "안 + verb",
+        "meaning": "Don't / not",
+        "example": "안 가요"
+      },
+      { "pattern": "못 + verb", "meaning": "Cannot", "example": "못 가요" },
+      {
+        "pattern": "Noun + 이/가 아니에요",
+        "meaning": "Is not",
+        "example": "학생이 아니에요"
+      }
+    ],
+    "speaking_challenge": [
+      "저는 밥을 안 먹어요. — I don't eat rice/food.",
+      "저는 한국어를 못 읽어요. — I cannot read Korean.",
+      "저는 학생이 아니에요. — I am not a student."
+    ]
+  },
+  "next_lesson": "Lesson 14"
+}

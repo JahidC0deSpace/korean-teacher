@@ -1,0 +1,475 @@
+{
+  "id": 20,
+  "series": "Daily Korean",
+  "lesson_number": "20",
+  "level": "Beginner",
+  "title": "Polite Requests and Instructions",
+  "subtitle": "আজকের পাঠ · Today's lesson",
+  "todays_goals": [
+    "Please sit down.",
+    "Please wait a moment.",
+    "Please give me water.",
+    "Please speak slowly.",
+    "Please help me.",
+    "Please read this."
+  ],
+  "main_patterns": [
+    "-(으)세요 — Polite instructions or requests.",
+    "주세요 — Please give me something.",
+    "-아/어 주세요 — Please do something for me."
+  ],
+  "grammar_points": {
+    "euseyo": {
+      "pattern": "-(으)세요",
+      "meaning": "Polite instructions or requests ('Please do something')",
+      "rule_1_no_final_consonant": {
+        "addition": "-세요",
+        "table": [
+          {
+            "dictionary_form": "가다",
+            "polite_form": "가세요",
+            "meaning": "Please go"
+          },
+          {
+            "dictionary_form": "오다",
+            "polite_form": "오세요",
+            "meaning": "Please come"
+          },
+          {
+            "dictionary_form": "보다",
+            "polite_form": "보세요",
+            "meaning": "Please look / watch"
+          },
+          {
+            "dictionary_form": "하다",
+            "polite_form": "하세요",
+            "meaning": "Please do"
+          },
+          {
+            "dictionary_form": "자다",
+            "polite_form": "자세요",
+            "meaning": "Please sleep"
+          }
+        ]
+      },
+      "rule_2_final_consonant_except_r": {
+        "addition": "-으세요",
+        "table": [
+          {
+            "dictionary_form": "먹다",
+            "polite_form": "먹으세요",
+            "meaning": "Please eat"
+          },
+          {
+            "dictionary_form": "읽다",
+            "polite_form": "읽으세요",
+            "meaning": "Please read"
+          },
+          {
+            "dictionary_form": "앉다",
+            "polite_form": "앉으세요",
+            "meaning": "Please sit"
+          },
+          {
+            "dictionary_form": "찾다",
+            "polite_form": "찾으세요",
+            "meaning": "Please find"
+          },
+          {
+            "dictionary_form": "받다",
+            "polite_form": "받으세요",
+            "meaning": "Please receive"
+          }
+        ]
+      },
+      "rule_3_stem_ends_in_r": {
+        "rule": "Remove ㄹ and add -세요.",
+        "table": [
+          {
+            "dictionary_form": "살다",
+            "polite_form": "사세요",
+            "meaning": "Please live"
+          },
+          {
+            "dictionary_form": "만들다",
+            "polite_form": "만드세요",
+            "meaning": "Please make"
+          },
+          {
+            "dictionary_form": "열다",
+            "polite_form": "여세요",
+            "meaning": "Please open"
+          },
+          {
+            "dictionary_form": "놀다",
+            "polite_form": "노세요",
+            "meaning": "Please play"
+          }
+        ]
+      },
+      "pronunciation_practice": [
+        {
+          "korean": "가세요",
+          "romanization": "ga-se-yo",
+          "bangla_approx": "গা-সে-য়ো"
+        },
+        {
+          "korean": "오세요",
+          "romanization": "o-se-yo",
+          "bangla_approx": "ও-সে-য়ো"
+        },
+        {
+          "korean": "먹으세요",
+          "romanization": "meo-geu-se-yo",
+          "bangla_approx": "মঅ-গু-সে-য়ো"
+        },
+        {
+          "korean": "앉으세요",
+          "romanization": "an-jeu-se-yo",
+          "bangla_approx": "আন-জু-সে-য়ো"
+        },
+        {
+          "korean": "만드세요",
+          "romanization": "man-deu-se-yo",
+          "bangla_approx": "মান-দু-সে-য়ো"
+        }
+      ],
+      "everyday_instructions": [
+        {
+          "korean": "앉으세요.",
+          "romanization": "an-jeu-se-yo",
+          "english": "Please sit down.",
+          "bangla": "বসুন।"
+        },
+        {
+          "korean": "여세요.",
+          "romanization": "yeo-se-yo",
+          "english": "Please open it.",
+          "bangla": "খুলুন।"
+        },
+        {
+          "korean": "읽으세요.",
+          "romanization": "il-geu-se-yo",
+          "english": "Please read.",
+          "bangla": "পড়ুন।"
+        },
+        {
+          "korean": "기다리세요.",
+          "romanization": "gi-da-ri-se-yo",
+          "english": "Please wait.",
+          "bangla": "অপেক্ষা করুন।"
+        },
+        {
+          "korean": "천천히 말하세요.",
+          "romanization": "cheon-cheon-hi mal-ha-se-yo",
+          "english": "Please speak slowly.",
+          "bangla": "ধীরে কথা বলুন।"
+        }
+      ]
+    },
+    "juseyo": {
+      "pattern": "Noun + 주세요",
+      "meaning": "Please give me something",
+      "examples": [
+        {
+          "korean": "물 주세요.",
+          "english": "Water, please.",
+          "bangla": "পানি দিন।"
+        },
+        {
+          "korean": "커피 주세요.",
+          "english": "Coffee, please.",
+          "bangla": "কফি দিন।"
+        },
+        {
+          "korean": "메뉴 주세요.",
+          "english": "The menu, please.",
+          "bangla": "মেনু দিন।"
+        },
+        {
+          "korean": "이것 주세요.",
+          "english": "This, please.",
+          "bangla": "এটা দিন।"
+        },
+        {
+          "korean": "하나 주세요.",
+          "english": "One, please.",
+          "bangla": "একটা দিন।"
+        },
+        {
+          "korean": "계산서 주세요.",
+          "english": "The bill, please.",
+          "bangla": "বিল দিন।"
+        }
+      ],
+      "restaurant_dialogue": [
+        {
+          "speaker": "Customer",
+          "korean": "물 주세요.",
+          "english": "Water, please."
+        },
+        {
+          "speaker": "Staff",
+          "korean": "네, 여기 있어요.",
+          "english": "Yes, here you are."
+        },
+        {
+          "speaker": "Customer",
+          "korean": "메뉴도 주세요.",
+          "english": "Please give me the menu too."
+        }
+      ]
+    },
+    "a_eo_juseyo": {
+      "pattern": "-아/어 주세요",
+      "meaning": "Please do something for me (requesting an action)",
+      "formation": [
+        "Remove 다.",
+        "Apply the present-tense 아요/어요 conjugation.",
+        "Attach 주세요 to the conjugated verb form (replacing 요)."
+      ],
+      "table": [
+        {
+          "dictionary_form": "하다",
+          "request_form": "해 주세요",
+          "meaning": "Please do it"
+        },
+        {
+          "dictionary_form": "보다",
+          "request_form": "봐 주세요",
+          "meaning": "Please look"
+        },
+        {
+          "dictionary_form": "읽다",
+          "request_form": "읽어 주세요",
+          "meaning": "Please read"
+        },
+        {
+          "dictionary_form": "기다리다",
+          "request_form": "기다려 주세요",
+          "meaning": "Please wait"
+        },
+        {
+          "dictionary_form": "설명하다",
+          "request_form": "설명해 주세요",
+          "meaning": "Please explain"
+        },
+        {
+          "dictionary_form": "도와주다",
+          "request_form": "도와주세요",
+          "meaning": "Please help"
+        },
+        {
+          "dictionary_form": "말하다",
+          "request_form": "말해 주세요",
+          "meaning": "Please tell/say"
+        }
+      ],
+      "examples": [
+        {
+          "korean": "천천히 말해 주세요.",
+          "english": "Please speak slowly.",
+          "bangla": "দয়া করে ধীরে কথা বলুন।"
+        },
+        {
+          "korean": "다시 설명해 주세요.",
+          "english": "Please explain again.",
+          "bangla": "দয়া করে আবার বুঝিয়ে বলুন।"
+        },
+        {
+          "korean": "도와주세요.",
+          "english": "Please help me.",
+          "bangla": "দয়া করে আমাকে সাহায্য করুন।"
+        },
+        {
+          "korean": "이 문장을 읽어 주세요.",
+          "english": "Please read this sentence.",
+          "bangla": "দয়া করে এই বাক্যটি পড়ুন।"
+        }
+      ],
+      "contrast": [
+        "책 주세요. — Please give me a book. (object)",
+        "책을 읽어 주세요. — Please read the book for me. (action)"
+      ]
+    }
+  },
+  "pattern_comparison": [
+    {
+      "pattern": "-(으)세요",
+      "main_use": "Polite instruction",
+      "example": "앉으세요."
+    },
+    {
+      "pattern": "주세요",
+      "main_use": "Request an object",
+      "example": "물 주세요."
+    },
+    {
+      "pattern": "-아/어 주세요",
+      "main_use": "Request an action",
+      "example": "도와주세요."
+    }
+  ],
+  "softening_expressions": {
+    "table": [
+      { "korean": "좀", "meaning": "A little / softening request" },
+      { "korean": "잠깐만요", "meaning": "Just a moment, please" },
+      { "korean": "부탁해요", "meaning": "Please / I'm asking a favour" },
+      { "korean": "괜찮으세요?", "meaning": "Is it okay? / Are you alright?" },
+      { "korean": "실례합니다", "meaning": "Excuse me" },
+      { "korean": "감사합니다", "meaning": "Thank you" }
+    ],
+    "examples": [
+      "물 좀 주세요. — Could I have some water, please?",
+      "잠깐만 기다려 주세요. — Please wait a moment.",
+      "여기 앉아도 괜찮으세요? — Is it okay if I sit here?"
+    ]
+  },
+  "mini_conversation": {
+    "title": "Asking for help",
+    "lines": [
+      {
+        "speaker": "A",
+        "korean": "실례합니다. 도와주세요.",
+        "english": "Excuse me. Please help me."
+      },
+      {
+        "speaker": "B",
+        "korean": "네, 무엇을 도와드릴까요?",
+        "english": "Yes, how can I help you?"
+      },
+      {
+        "speaker": "A",
+        "korean": "이 문장을 설명해 주세요.",
+        "english": "Please explain this sentence."
+      },
+      {
+        "speaker": "B",
+        "korean": "네, 천천히 설명해 드릴게요.",
+        "english": "Yes, I'll explain it slowly for you."
+      }
+    ],
+    "humble_expressions_preview": [
+      "도와드릴까요? — Shall I help you?",
+      "설명해 드릴게요. — I'll explain it for you."
+    ]
+  },
+  "new_vocabulary": [
+    { "korean": "앉다", "romanization": "anta", "meaning": "To sit" },
+    { "korean": "열다", "romanization": "yeolda", "meaning": "To open" },
+    { "korean": "닫다", "romanization": "datda", "meaning": "To close" },
+    { "korean": "기다리다", "romanization": "gidarida", "meaning": "To wait" },
+    { "korean": "말하다", "romanization": "malhada", "meaning": "To speak" },
+    {
+      "korean": "설명하다",
+      "romanization": "seolmyeonghada",
+      "meaning": "To explain"
+    },
+    { "korean": "도와주다", "romanization": "dowajuda", "meaning": "To help" },
+    { "korean": "천천히", "romanization": "cheoncheonhi", "meaning": "Slowly" },
+    { "korean": "다시", "romanization": "dasi", "meaning": "Again" },
+    { "korean": "문장", "romanization": "munjang", "meaning": "Sentence" },
+    { "korean": "물", "romanization": "mul", "meaning": "Water" },
+    { "korean": "메뉴", "romanization": "menyu", "meaning": "Menu" },
+    { "korean": "계산서", "romanization": "gyesanseo", "meaning": "Bill" },
+    { "korean": "부탁", "romanization": "butak", "meaning": "Favour / request" }
+  ],
+  "pronunciation_workshop": [
+    {
+      "written": "읽으세요",
+      "approx": "일그세요",
+      "romanization": "il-geu-se-yo",
+      "note": "ㄹ remains, ㄱ links to 으."
+    },
+    {
+      "written": "앉으세요",
+      "approx": "안즈세요",
+      "note": "ㄴ remains, ㅈ links forward."
+    },
+    {
+      "written": "주세요",
+      "romanization": "ju-se-yo",
+      "bangla_approx": "জু-সে-য়ো"
+    },
+    {
+      "written": "도와주세요",
+      "romanization": "do-wa-ju-se-yo",
+      "bangla_approx": "দো-ওয়া-জু-সে-য়ো"
+    }
+  ],
+  "guided_practice": [
+    "Please sit down.",
+    "Please come here.",
+    "Please give me water.",
+    "Please read this book.",
+    "Please speak slowly.",
+    "Please wait a moment.",
+    "Please help me.",
+    "Please explain again.",
+    "Please open the door.",
+    "Please give me one coffee."
+  ],
+  "quiz": [
+    {
+      "question": "How do you politely say 'Please eat'?",
+      "options": ["먹세요", "먹으세요", "먹해요"]
+    },
+    {
+      "question": "What is the correct form of 만들다?",
+      "options": ["만들으세요", "만들세요", "만드세요"]
+    },
+    {
+      "question": "How do you request water?",
+      "options": ["물 하세요", "물 주세요", "물 먹으세요"]
+    },
+    {
+      "question": "How do you say 'Please help me'?",
+      "options": ["도와주세요", "도와가세요", "도와있어요"]
+    },
+    {
+      "question": "Which means 'Please read the book for me'?",
+      "options": ["책 주세요.", "책을 읽어 주세요.", "책이 읽으세요."]
+    },
+    {
+      "question": "Which is a natural way to say 'Please wait a moment'?",
+      "options": [
+        "잠깐만 기다려 주세요.",
+        "잠깐만 먹으세요.",
+        "잠깐만 책 주세요."
+      ]
+    }
+  ],
+  "cumulative_revision": [
+    {
+      "lesson": "11",
+      "topic": "Particles and sentence order",
+      "example": "저는 학생이에요."
+    },
+    { "lesson": "12", "topic": "Present tense", "example": "밥을 먹어요." },
+    { "lesson": "13", "topic": "Negation", "example": "안 먹어요." },
+    { "lesson": "14", "topic": "Questions", "example": "뭐 해요?" },
+    { "lesson": "15", "topic": "Location", "example": "학교에서 공부해요." },
+    { "lesson": "16", "topic": "Time", "example": "아침에 운동해요." },
+    { "lesson": "17", "topic": "Past tense", "example": "공부했어요." },
+    { "lesson": "18", "topic": "Future tense", "example": "공부할 거예요." },
+    {
+      "lesson": "19",
+      "topic": "Sentence connectors",
+      "example": "공부하고 쉬어요."
+    },
+    { "lesson": "20", "topic": "Polite requests", "example": "도와주세요." }
+  ],
+  "five_expressions_to_remember": [
+    "앉으세요. — Please sit down.",
+    "물 주세요. — Water, please.",
+    "천천히 말해 주세요. — Please speak slowly.",
+    "다시 설명해 주세요. — Please explain again.",
+    "잠깐만 기다려 주세요. — Please wait a moment."
+  ],
+  "speaking_challenge": [
+    "메뉴 주세요.",
+    "물도 주세요.",
+    "천천히 설명해 주세요."
+  ],
+  "next_lesson": "Lesson 21: Ability and Inability with -(으)ㄹ 수 있어요 / 없어요"
+}

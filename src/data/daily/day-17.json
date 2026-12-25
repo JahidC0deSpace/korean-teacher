@@ -1,0 +1,474 @@
+{
+  "id": 17,
+  "series": "Daily Korean",
+  "lesson_number": "17",
+  "level": "Beginner",
+  "title": "Past Tense: Talking About Things That Happened",
+  "subtitle": "আজকের পাঠ · Today's lesson",
+  "todays_goals": [
+    "I went to school yesterday.",
+    "I ate breakfast.",
+    "I studied Korean last night.",
+    "I met my friend on Monday.",
+    "I didn't go to work."
+  ],
+  "present_vs_past_overview": {
+    "table": [
+      { "present": "가요", "past": "갔어요", "english": "Go → Went" },
+      { "present": "먹어요", "past": "먹었어요", "english": "Eat → Ate" },
+      {
+        "present": "공부해요",
+        "past": "공부했어요",
+        "english": "Study → Studied"
+      },
+      { "present": "마셔요", "past": "마셨어요", "english": "Drink → Drank" },
+      {
+        "present": "봐요",
+        "past": "봤어요",
+        "english": "See/watch → Saw/watched"
+      },
+      { "present": "읽어요", "past": "읽었어요", "english": "Read → Read" }
+    ],
+    "subject_agreement_note": "Korean verbs don't change according to the subject (저는/친구는/우리는 먹었어요)."
+  },
+  "past_tense_rules": {
+    "rule_1_asseoyo": {
+      "condition": "When the final vowel in the verb stem is ㅏ or ㅗ",
+      "structure": "Verb stem + 았어요",
+      "examples": [
+        {
+          "dictionary_form": "가다",
+          "stem": "가",
+          "past_tense": "갔어요",
+          "romanization": "gasseoyo",
+          "bangla_guide": "গাস্সয়ো (approx.)",
+          "meaning": "Went / গিয়েছিলাম, গিয়েছিল"
+        },
+        {
+          "dictionary_form": "자다",
+          "stem": "자",
+          "past_tense": "잤어요",
+          "romanization": "jasseoyo",
+          "bangla_guide": "জাস্সয়ো (approx.)",
+          "meaning": "Slept / ঘুমিয়েছিলাম, ঘুমিয়েছিল"
+        },
+        { "dictionary_form": "살다", "stem": "살", "past_tense": "살았어요" },
+        {
+          "dictionary_form": "만나다",
+          "stem": "만나",
+          "past_tense": "만났어요"
+        },
+        { "dictionary_form": "좋다", "stem": "좋", "past_tense": "좋았어요" }
+      ],
+      "contraction_note": "가 + 았어요 → 갔어요, 자 + 았어요 → 잤어요, 만나 + 았어요 → 만났어요"
+    },
+    "rule_2_eosseoyo": {
+      "condition": "When the final vowel in the stem is not ㅏ or ㅗ",
+      "structure": "Verb stem + 었어요",
+      "examples": [
+        {
+          "dictionary_form": "먹다",
+          "stem": "먹",
+          "past_tense": "먹었어요",
+          "romanization": "meogeosseoyo",
+          "bangla_guide": "মগঅস্সয়ো (approx.)",
+          "meaning": "Ate / খেয়েছিলাম, খেয়েছিল"
+        },
+        {
+          "dictionary_form": "읽다",
+          "stem": "읽",
+          "past_tense": "읽었어요",
+          "romanization": "ilgeosseoyo",
+          "bangla_guide": "ইলগঅস্সয়ো (approx.)",
+          "meaning": "Read / পড়েছিলাম",
+          "pronunciation_note": "[일거써요]"
+        },
+        {
+          "dictionary_form": "마시다",
+          "stem": "마시",
+          "past_tense": "마셨어요",
+          "romanization": "masyeosseoyo",
+          "bangla_guide": "মাশয়স্সয়ো (approx.)",
+          "meaning": "Drank / পান করেছিলাম"
+        },
+        {
+          "dictionary_form": "배우다",
+          "stem": "배우",
+          "past_tense": "배웠어요"
+        },
+        { "dictionary_form": "쓰다", "stem": "쓰", "past_tense": "썼어요" },
+        { "dictionary_form": "쉬다", "stem": "쉬", "past_tense": "쉬었어요" }
+      ]
+    },
+    "rule_3_haesseoyo": {
+      "condition": "Verbs ending in 하다 generally change to 했어요 in polite past tense",
+      "examples": [
+        {
+          "dictionary_form": "공부하다",
+          "present": "공부해요",
+          "past": "공부했어요",
+          "meaning": "I studied / আমি পড়াশোনা করেছিলাম।"
+        },
+        {
+          "dictionary_form": "운동하다",
+          "present": "운동해요",
+          "past": "운동했어요",
+          "meaning": "I exercised / আমি ব্যায়াম করেছিলাম।"
+        },
+        {
+          "dictionary_form": "일하다",
+          "present": "일해요",
+          "past": "일했어요",
+          "meaning": "I worked / আমি কাজ করেছিলাম।"
+        },
+        {
+          "dictionary_form": "전화하다",
+          "present": "전화해요",
+          "past": "전화했어요"
+        },
+        {
+          "dictionary_form": "시작하다",
+          "present": "시작해요",
+          "past": "시작했어요"
+        },
+        {
+          "dictionary_form": "요리하다",
+          "present": "요리해요",
+          "past": "요리했어요"
+        }
+      ]
+    },
+    "common_contracted_forms": [
+      { "dictionary_form": "가다", "past_tense": "갔어요", "meaning": "Went" },
+      {
+        "dictionary_form": "오다",
+        "past_tense": "왔어요",
+        "meaning": "Came",
+        "note": "오 + 았어요 → 왔어요"
+      },
+      {
+        "dictionary_form": "보다",
+        "past_tense": "봤어요",
+        "meaning": "Saw / watched",
+        "note": "보 + 았어요 → 봤어요"
+      },
+      { "dictionary_form": "주다", "past_tense": "줬어요", "meaning": "Gave" },
+      {
+        "dictionary_form": "마시다",
+        "past_tense": "마셨어요",
+        "meaning": "Drank"
+      },
+      {
+        "dictionary_form": "배우다",
+        "past_tense": "배웠어요",
+        "meaning": "Learned",
+        "note": "배우 + 었어요 → 배웠어요"
+      },
+      {
+        "dictionary_form": "쓰다",
+        "past_tense": "썼어요",
+        "meaning": "Wrote / used"
+      },
+      { "dictionary_form": "하다", "past_tense": "했어요", "meaning": "Did" }
+    ]
+  },
+  "past_time_expressions": {
+    "table": [
+      {
+        "korean": "어제",
+        "romanization": "eoje",
+        "bangla": "গতকাল",
+        "english": "Yesterday"
+      },
+      {
+        "korean": "어젯밤",
+        "romanization": "eojetbam",
+        "bangla": "গত রাতে",
+        "english": "Last night"
+      },
+      {
+        "korean": "지난주",
+        "romanization": "jinanju",
+        "bangla": "গত সপ্তাহ",
+        "english": "Last week"
+      },
+      {
+        "korean": "지난달",
+        "romanization": "jinandal",
+        "bangla": "গত মাস",
+        "english": "Last month"
+      },
+      {
+        "korean": "작년",
+        "romanization": "jangnyeon",
+        "bangla": "গত বছর",
+        "english": "Last year"
+      },
+      {
+        "korean": "아까",
+        "romanization": "akka",
+        "bangla": "একটু আগে",
+        "english": "A little while ago"
+      },
+      {
+        "korean": "방금",
+        "romanization": "banggeum",
+        "bangla": "এইমাত্র",
+        "english": "Just now"
+      },
+      {
+        "korean": "전에",
+        "romanization": "jeone",
+        "bangla": "আগে",
+        "english": "Before"
+      }
+    ],
+    "examples": [
+      "어제 공부했어요. — I studied yesterday.",
+      "어젯밤에 잤어요. — I slept last night.",
+      "지난주에 친구를 만났어요. — I met a friend last week.",
+      "작년에 한국어를 배웠어요. — I learned Korean last year."
+    ],
+    "e_particle_note": "Usually no 에 after 어제 (어제 공부했어요 ✅ / 어제에 공부했어요 ❌). 어젯밤에 and 지난주에 are natural."
+  },
+  "past_tense_with_location_particles": {
+    "table": [
+      { "korean": "학교에 갔어요.", "english": "I went to school." },
+      { "korean": "학교에서 공부했어요.", "english": "I studied at school." },
+      { "korean": "집에 있었어요.", "english": "I was at home." },
+      { "korean": "식당에서 먹었어요.", "english": "I ate at a restaurant." },
+      {
+        "korean": "도서관에서 책을 읽었어요.",
+        "english": "I read a book at the library."
+      }
+    ],
+    "itda_and_eopda_past": [
+      "있다 → 있었어요 (was / was located): 어제 집에 있었어요. / 친구가 학교에 있었어요. / 책이 가방에 있었어요.",
+      "없다 → 없었어요 (was not / didn't have): 시간이 없었어요. / 집에 사람이 없었어요."
+    ]
+  },
+  "past_tense_negation": {
+    "an_past": [
+      "안 갔어요. — I didn't go.",
+      "안 먹었어요. — I didn't eat.",
+      "공부 안 했어요. — I didn't study.",
+      "운동 안 했어요. — I didn't exercise."
+    ],
+    "mot_past": [
+      "못 갔어요. — I couldn't go.",
+      "못 먹었어요. — I couldn't eat.",
+      "공부 못 했어요. — I couldn't study.",
+      "친구를 못 만났어요. — I couldn't meet my friend."
+    ],
+    "contrast": [
+      "어제 학교에 안 갔어요. — I didn't go to school yesterday. (গতকাল স্কুলে যাইনি।)",
+      "어제 학교에 못 갔어요. — I couldn't go to school yesterday. (গতকাল স্কুলে যেতে পারিনি।)"
+    ]
+  },
+  "past_tense_copula": [
+    {
+      "present": "학생이에요",
+      "past": "학생이었어요",
+      "english": "I am/was a student"
+    },
+    {
+      "present": "의사예요",
+      "past": "의사였어요",
+      "english": "I am/was a doctor"
+    },
+    {
+      "present": "친구예요",
+      "past": "친구였어요",
+      "english": "I am/was a friend"
+    }
+  ],
+  "conversation": {
+    "title": "What did you do yesterday?",
+    "lines": [
+      {
+        "speaker": "Person A",
+        "korean": "어제 뭐 했어요?",
+        "english": "What did you do yesterday?"
+      },
+      {
+        "speaker": "Person B",
+        "korean": "집에서 한국어를 공부했어요.",
+        "english": "I studied Korean at home."
+      },
+      {
+        "speaker": "Person A",
+        "korean": "몇 시에 공부했어요?",
+        "english": "What time did you study?"
+      },
+      {
+        "speaker": "Person B",
+        "korean": "오후 여덟 시에 공부했어요.",
+        "english": "I studied at 8 PM."
+      },
+      {
+        "speaker": "Person A",
+        "korean": "친구도 만났어요?",
+        "english": "Did you also meet a friend?"
+      },
+      {
+        "speaker": "Person B",
+        "korean": "아니요, 친구를 못 만났어요.",
+        "english": "No, I couldn't meet my friend."
+      }
+    ]
+  },
+  "new_vocabulary": [
+    {
+      "korean": "어제",
+      "bangla_guide": "অজে",
+      "english": "Yesterday",
+      "bangla": "গতকাল"
+    },
+    {
+      "korean": "먹다",
+      "bangla_guide": "মকদা",
+      "english": "To eat",
+      "bangla": "খাওয়া"
+    },
+    {
+      "korean": "마시다",
+      "bangla_guide": "মাশিদা",
+      "english": "To drink",
+      "bangla": "পান করা"
+    },
+    {
+      "korean": "보다",
+      "bangla_guide": "পোদা",
+      "english": "To see/watch",
+      "bangla": "দেখা"
+    },
+    {
+      "korean": "만나다",
+      "bangla_guide": "মান্নাদা",
+      "english": "To meet",
+      "bangla": "দেখা করা"
+    },
+    {
+      "korean": "배우다",
+      "bangla_guide": "পেওদা",
+      "english": "To learn",
+      "bangla": "শেখা"
+    },
+    {
+      "korean": "쓰다",
+      "bangla_guide": "স্সুদা",
+      "english": "To write/use",
+      "bangla": "লেখা/ব্যবহার করা"
+    },
+    {
+      "korean": "일어나다",
+      "bangla_guide": "ইরঅনাদা",
+      "english": "To wake up",
+      "bangla": "ঘুম থেকে ওঠা"
+    },
+    {
+      "korean": "쉬다",
+      "bangla_guide": "শুইদা",
+      "english": "To rest",
+      "bangla": "বিশ্রাম নেওয়া"
+    },
+    {
+      "korean": "있었어요",
+      "bangla_guide": "ইসসঅস্সয়ো",
+      "english": "Was / were",
+      "bangla": "ছিল"
+    },
+    {
+      "korean": "했어요",
+      "bangla_guide": "হেস্সয়ো",
+      "english": "Did",
+      "bangla": "করেছিল"
+    }
+  ],
+  "guided_practice": {
+    "prompts": [
+      "I went to school yesterday.",
+      "I ate breakfast at home.",
+      "I studied Korean last night.",
+      "I met my friend on Monday.",
+      "I watched a movie.",
+      "I didn't go to the café.",
+      "I couldn't study yesterday.",
+      "I was at home yesterday.",
+      "I was a student.",
+      "I read a book at the library."
+    ],
+    "word_bank": [
+      "movie = 영화",
+      "breakfast = 아침",
+      "book = 책",
+      "yesterday = 어제",
+      "last night = 어젯밤",
+      "library = 도서관",
+      "school = 학교",
+      "café = 카페"
+    ]
+  },
+  "quiz": [
+    {
+      "question": "What is the past tense of 가다?",
+      "options": ["가었어요", "갔어요", "가했어요"]
+    },
+    {
+      "question": "What is the past tense of 먹다?",
+      "options": ["먹았어요", "먹했어요", "먹었어요"]
+    },
+    {
+      "question": "How do you say “I studied”?",
+      "options": ["공부했어요", "공부갔어요", "공부었어요"]
+    },
+    {
+      "question": "Which means “I couldn't go yesterday”?",
+      "options": ["어제 안 갔어요.", "어제 못 갔어요.", "어제 갔어요."]
+    },
+    {
+      "question": "How do you say “I was at home”?",
+      "options": ["집에서 있었어요.", "집에 있었어요.", "집을 있었어요."]
+    },
+    {
+      "question": "What is the past tense of 보다?",
+      "options": ["보았어요 only", "봤어요", "보했어요"]
+    }
+  ],
+  "cumulative_revision": [
+    {
+      "lesson": "11",
+      "topic": "Particles and sentence structure",
+      "example": "저는 학생이에요."
+    },
+    { "lesson": "12", "topic": "Present tense", "example": "밥을 먹어요." },
+    { "lesson": "13", "topic": "Negation", "example": "밥을 안 먹어요." },
+    { "lesson": "14", "topic": "Questions", "example": "뭐 먹어요?" },
+    {
+      "lesson": "15",
+      "topic": "Location particles",
+      "example": "학교에서 공부해요."
+    },
+    {
+      "lesson": "16",
+      "topic": "Time expressions",
+      "example": "오전 여덟 시에 공부해요."
+    },
+    { "lesson": "17", "topic": "Past tense", "example": "어제 공부했어요." }
+  ],
+  "seven_essential_expressions": [
+    "어제 학교에 갔어요. — I went to school yesterday.",
+    "밥을 먹었어요. — I ate a meal.",
+    "한국어를 공부했어요. — I studied Korean.",
+    "친구를 만났어요. — I met a friend.",
+    "영화를 봤어요. — I watched a movie.",
+    "집에 있었어요. — I was at home.",
+    "못 갔어요. — I couldn't go."
+  ],
+  "three_rules_to_remember": [
+    "ㅏ / ㅗ stem vowel → 았어요.",
+    "Other regular stem vowels → 었어요.",
+    "하다 → 했어요."
+  ],
+  "next_lesson": "Lesson 18: Future Tense and Plans (-(으)ㄹ 거예요)"
+}

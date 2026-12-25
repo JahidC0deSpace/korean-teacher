@@ -1,0 +1,379 @@
+{
+  "id": 25,
+  "series": "Daily Korean",
+  "lesson_number": "25",
+  "level": "Beginner · A1–A2 Bridge",
+  "title": "Contrasting Ideas with -지만",
+  "subtitle": "আজকের পাঠ: কিন্তু, তবে, যদিও — Saying \"but\" in Korean",
+  "todays_goals": [
+    "Korean is difficult, but interesting.",
+    "I'm tired, but I want to study.",
+    "I like coffee, but I don't drink it often.",
+    "Although it's raining, I want to go outside.",
+    "I'm busy, but I'll help you."
+  ],
+  "main_pattern": "-지만",
+  "basic_grammar": {
+    "meaning": "But, however, although, even though (connects two contrasting ideas).",
+    "structure": "First clause + 지만 + Second clause",
+    "lead_example": {
+      "korean": "한국어는 어렵지만 재미있어요.",
+      "romanization": "hangugeoneun eoryeopjiman jaemiisseoyo",
+      "bangla": "কোরিয়ান কঠিন, কিন্তু মজার।",
+      "english": "Korean is difficult, but interesting.",
+      "breakdown": [
+        { "korean": "한국어는", "meaning": "As for Korean" },
+        { "korean": "어렵지만", "meaning": "Difficult, but" },
+        { "korean": "재미있어요", "meaning": "It is interesting" }
+      ]
+    },
+    "formation": {
+      "rule": "Remove 다 from the dictionary form and add 지만. Irregular verbs generally retain their dictionary stem before -지만 (e.g., 춥다 → 춥지만, unlike 춥다 → 추워서).",
+      "table": [
+        { "dictionary_form": "가다", "stem": "가", "with_jiman": "가지만" },
+        { "dictionary_form": "먹다", "stem": "먹", "with_jiman": "먹지만" },
+        { "dictionary_form": "보다", "stem": "보", "with_jiman": "보지만" },
+        { "dictionary_form": "하다", "stem": "하", "with_jiman": "하지만" },
+        {
+          "dictionary_form": "공부하다",
+          "stem": "공부하",
+          "with_jiman": "공부하지만"
+        },
+        {
+          "dictionary_form": "어렵다",
+          "stem": "어렵",
+          "with_jiman": "어렵지만"
+        },
+        { "dictionary_form": "좋다", "stem": "좋", "with_jiman": "좋지만" },
+        { "dictionary_form": "춥다", "stem": "춥", "with_jiman": "춥지만" },
+        {
+          "dictionary_form": "바쁘다",
+          "stem": "바쁘",
+          "with_jiman": "바쁘지만"
+        },
+        {
+          "dictionary_form": "예쁘다",
+          "stem": "예쁘",
+          "with_jiman": "예쁘지만"
+        }
+      ]
+    },
+    "practical_examples": [
+      {
+        "korean": "한국어는 어렵지만 재미있어요.",
+        "romanization": "hangugeoneun eoryeopjiman jaemiisseoyo",
+        "bangla": "কোরিয়ান কঠিন, কিন্তু মজার।",
+        "english": "Korean is difficult, but interesting."
+      },
+      {
+        "korean": "피곤하지만 공부하고 싶어요.",
+        "romanization": "pigonhajiman gongbuhago sipeoyo",
+        "bangla": "ক্লান্ত, কিন্তু পড়াশোনা করতে চাই।",
+        "english": "I'm tired, but I want to study."
+      },
+      {
+        "korean": "비싸지만 좋아요.",
+        "romanization": "bissajiman joayo",
+        "bangla": "দামি, কিন্তু ভালো।",
+        "english": "It's expensive, but good."
+      },
+      {
+        "korean": "비가 오지만 밖에 나가고 싶어요.",
+        "romanization": "biga ojiman bakke nagago sipeoyo",
+        "bangla": "বৃষ্টি হচ্ছে, কিন্তু বাইরে যেতে চাই।",
+        "english": "It's raining, but I want to go outside."
+      },
+      {
+        "korean": "바쁘지만 도와줄게요.",
+        "romanization": "bappeujiman dowajulgeyo",
+        "bangla": "ব্যস্ত, কিন্তু সাহায্য করব।",
+        "english": "I'm busy, but I'll help you."
+      }
+    ]
+  },
+  "with_nouns": {
+    "rules": [
+      "Noun + 이지만 (when the noun ends in a consonant)",
+      "Noun + 지만 (when the noun ends in a vowel)"
+    ],
+    "table": [
+      {
+        "noun": "학생",
+        "correct_form": "학생이지만",
+        "meaning": "Although I'm a student"
+      },
+      {
+        "noun": "의사",
+        "correct_form": "의사지만",
+        "meaning": "Although I'm a doctor"
+      },
+      {
+        "noun": "친구",
+        "correct_form": "친구지만",
+        "meaning": "Although we're friends"
+      },
+      {
+        "noun": "초보자",
+        "correct_form": "초보자지만",
+        "meaning": "Although I'm a beginner"
+      },
+      {
+        "noun": "한국 사람",
+        "correct_form": "한국 사람이지만",
+        "meaning": "Although I'm Korean"
+      }
+    ],
+    "examples": [
+      "저는 학생이지만 아르바이트를 해요. — I'm a student, but I work part-time.",
+      "초보자지만 한국어를 잘 읽어요. — I'm a beginner, but I can read Korean well.",
+      "친구지만 성격이 달라요. — We're friends, but our personalities are different."
+    ]
+  },
+  "comparing_connectors": {
+    "table": [
+      {
+        "grammar": "-고",
+        "function": "And / sequence",
+        "example": "밥을 먹고 공부해요."
+      },
+      {
+        "grammar": "-아/어서",
+        "function": "Reason / cause",
+        "example": "배가 고파서 먹어요."
+      },
+      {
+        "grammar": "-지만",
+        "function": "Contrast / but",
+        "example": "배가 고프지만 안 먹어요."
+      }
+    ],
+    "check": [
+      "\"I'm tired, so I'm sleeping.\" → -아/어서",
+      "\"I'm tired, but I'm studying.\" → -지만",
+      "\"I eat and then study.\" → -고"
+    ]
+  },
+  "combining_with_previous_lessons": [
+    {
+      "type": "Comparison + contrast",
+      "korean": "한국어는 영어보다 어렵지만 더 재미있어요.",
+      "english": "Korean is more difficult than English, but more interesting."
+    },
+    {
+      "type": "Desire + contrast",
+      "korean": "피곤하지만 한국어를 배우고 싶어요.",
+      "english": "I'm tired, but I want to learn Korean."
+    },
+    {
+      "type": "Negation + contrast",
+      "korean": "커피를 좋아하지만 매일 마시지는 않아요.",
+      "english": "I like coffee, but I don't drink it every day."
+    },
+    {
+      "type": "Ability + contrast",
+      "korean": "한국어를 조금 읽을 수 있지만 아직 잘 말하지 못해요.",
+      "english": "I can read Korean a little, but I still can't speak it well."
+    },
+    {
+      "type": "Past tense + contrast",
+      "korean": "어제는 바빴지만 오늘은 시간이 있어요.",
+      "english": "I was busy yesterday, but I have time today."
+    }
+  ],
+  "geuraedo": {
+    "word": "그래도 = Nevertheless / Even so / Still",
+    "note": "-지만 joins clauses into one sentence; 그래도 commonly starts a separate clause or sentence.",
+    "examples": [
+      "비가 와요. 그래도 나가고 싶어요. — It's raining. Nevertheless, I want to go out.",
+      "어려워요. 그래도 공부해요. — It's difficult. Still, I study.",
+      "비싸요. 그래도 사고 싶어요. — It's expensive. Nevertheless, I want to buy it.",
+      "피곤해요. 그래도 운동해요. — I'm tired. Even so, I exercise."
+    ]
+  },
+  "questions_with_jiman": [
+    "바쁘지만 시간 있어요? — You're busy, but do you have time?",
+    "한국어는 어렵지만 재미있어요? — Is Korean difficult but interesting?",
+    "좋아하지만 왜 안 먹어요? — You like it, but why don't you eat it?"
+  ],
+  "vocabulary": [
+    { "korean": "어렵다", "english": "Difficult", "bangla": "কঠিন" },
+    { "korean": "쉽다", "english": "Easy", "bangla": "সহজ" },
+    { "korean": "비싸다", "english": "Expensive", "bangla": "দামি" },
+    { "korean": "싸다", "english": "Cheap", "bangla": "সস্তা" },
+    { "korean": "피곤하다", "english": "Tired", "bangla": "ক্লান্ত" },
+    { "korean": "재미있다", "english": "Interesting", "bangla": "মজার" },
+    { "korean": "지루하다", "english": "Boring", "bangla": "বিরক্তিকর" },
+    { "korean": "조용하다", "english": "Quiet", "bangla": "শান্ত" },
+    { "korean": "시끄럽다", "english": "Noisy", "bangla": "কোলাহলপূর্ণ" },
+    { "korean": "위험하다", "english": "Dangerous", "bangla": "বিপজ্জনক" },
+    { "korean": "안전하다", "english": "Safe", "bangla": "নিরাপদ" },
+    { "korean": "친절하다", "english": "Kind", "bangla": "দয়ালু" },
+    { "korean": "다르다", "english": "Different", "bangla": "আলাদা" },
+    { "korean": "같다", "english": "Same", "bangla": "একই" },
+    {
+      "korean": "노력하다",
+      "english": "To make an effort",
+      "bangla": "চেষ্টা করা"
+    },
+    {
+      "korean": "포기하다",
+      "english": "To give up",
+      "bangla": "হাল ছেড়ে দেওয়া"
+    }
+  ],
+  "five_sentences_to_memorize": [
+    "어렵지만 할 수 있어요. — It's difficult, but I can do it.",
+    "비싸지만 사고 싶어요. — It's expensive, but I want to buy it.",
+    "피곤하지만 포기하지 않아요. — I'm tired, but I won't give up.",
+    "조용하지만 재미있어요. — It's quiet, but interesting.",
+    "한국어는 어렵지만 계속 공부할 거예요. — Korean is difficult, but I will keep studying."
+  ],
+  "pronunciation_workshop": [
+    {
+      "korean": "하지만",
+      "romanization": "hajiman",
+      "bangla": "হাজিমান",
+      "meaning": "But / However"
+    },
+    {
+      "korean": "어렵지만",
+      "approx": "[어렵찌만]",
+      "romanization": "eoryeopjjiman",
+      "bangla": "অরিয়পজ্জিমান",
+      "note": "ㅂ batchim before 지 triggers tense ㅉ."
+    },
+    {
+      "korean": "좋지만",
+      "approx": "[조치만]",
+      "romanization": "jochiman",
+      "bangla": "জোছিমান (approx.)",
+      "note": "ㅎ + ㅈ combines to aspirated ㅊ."
+    },
+    {
+      "korean": "춥지만",
+      "romanization": "chupjiman",
+      "bangla": "ছুপজিমান (approx.)",
+      "note": "ㅂ remains in the stem before -지만."
+    }
+  ],
+  "mini_dialogue": {
+    "title": "Studying despite difficulties",
+    "lines": [
+      {
+        "speaker": "A",
+        "korean": "한국어 공부가 어때요?",
+        "english": "How is studying Korean?"
+      },
+      {
+        "speaker": "B",
+        "korean": "어려워요. 하지만 재미있어요.",
+        "english": "It's difficult. But it's interesting."
+      },
+      {
+        "speaker": "A",
+        "korean": "매일 공부해요?",
+        "english": "Do you study every day?"
+      },
+      {
+        "speaker": "B",
+        "korean": "네, 바쁘지만 매일 공부해요.",
+        "english": "Yes, I'm busy, but I study every day."
+      },
+      {
+        "speaker": "A",
+        "korean": "한국어를 잘하고 싶어요?",
+        "english": "Do you want to become good at Korean?"
+      },
+      {
+        "speaker": "B",
+        "korean": "네! 어려워도 포기하지 않을 거예요.",
+        "english": "Yes! Even if it's difficult, I won't give up."
+      }
+    ],
+    "new_expression": "-아/어도 = Even if / Even though"
+  },
+  "guided_practice": [
+    "Korean is difficult, but interesting.",
+    "I'm tired, but I want to study.",
+    "It's expensive, but I want to buy it.",
+    "I like coffee, but I don't drink it every day.",
+    "I'm busy, but I have time today.",
+    "It's raining, but I want to go outside.",
+    "I'm a student, but I work.",
+    "I can read Korean, but I can't speak it well.",
+    "The food is spicy, but delicious.",
+    "I was tired yesterday, but I studied Korean."
+  ],
+  "quiz": [
+    {
+      "question": "What does -지만 express?",
+      "options": ["Reason", "Contrast", "Future"]
+    },
+    {
+      "question": "What is the correct form of 어렵다?",
+      "options": ["어려지만", "어려워지만", "어렵지만"]
+    },
+    {
+      "question": "Which means 'I'm tired, but I want to study'?",
+      "options": [
+        "피곤해서 공부하고 싶어요.",
+        "피곤하지만 공부하고 싶어요.",
+        "피곤하고 공부했어요."
+      ]
+    },
+    {
+      "question": "How do you connect a noun ending in a consonant?",
+      "options": ["학생지만", "학생이지만", "학생아서"]
+    },
+    {
+      "question": "Which sentence expresses a reason?",
+      "options": [
+        "비가 오지만 나가요.",
+        "비가 오고 나가요.",
+        "비가 와서 안 나가요."
+      ]
+    },
+    {
+      "question": "What does 그래도 mean?",
+      "options": ["Nevertheless / Still", "Because", "Before"]
+    },
+    {
+      "question": "How does 춥다 change with -지만?",
+      "options": ["추워지만", "춥지만", "추어서지만"]
+    }
+  ],
+  "cumulative_revision": [
+    { "lesson": "21", "grammar": "Ability", "example": "읽을 수 있어요." },
+    {
+      "lesson": "22",
+      "grammar": "Comparison",
+      "example": "영어보다 재미있어요."
+    },
+    { "lesson": "23", "grammar": "Desire", "example": "배우고 싶어요." },
+    { "lesson": "24", "grammar": "Reason", "example": "재미있어서 공부해요." },
+    { "lesson": "25", "grammar": "Contrast", "example": "어렵지만 재미있어요." }
+  ],
+  "final_challenge": {
+    "korean": "저는 한국어를 공부해요. 한국어는 영어보다 어렵지만 재미있어요. 처음에는 조금 어려워서 공부하기 싫었어요. 하지만 지금은 한국어를 더 잘하고 싶어요. 그래서 매일 연습해요.",
+    "bangla": "আমি কোরিয়ান ভাষা পড়ি। কোরিয়ান ইংরেজির চেয়ে কঠিন, কিন্তু মজার। প্রথমে একটু কঠিন ছিল বলে পড়তে ইচ্ছা করত না। কিন্তু এখন আমি কোরিয়ান আরও ভালোভাবে শিখতে চাই। তাই প্রতিদিন অনুশীলন করি।",
+    "english": "I study Korean. Korean is more difficult than English, but interesting. At first, it was a little difficult, so I didn't want to study. However, now I want to become better at Korean. Therefore, I practise every day.",
+    "identified_patterns": [
+      "공부해요 — Present tense.",
+      "영어보다 — Comparison.",
+      "어렵지만 — Contrast.",
+      "어려워서 — Reason.",
+      "잘하고 싶어요 — Desire."
+    ]
+  },
+  "speaking_challenge": [
+    "Describe something that is difficult but interesting.",
+    "Describe something you like but don't do every day.",
+    "Describe something you want to do even though you're busy."
+  ],
+  "takeaway": [
+    "-고 = and",
+    "-아/어서 = because / so",
+    "-지만 = but / although"
+  ],
+  "next_lesson": "Lesson 26: Expressing Conditions with -(으)면"
+}

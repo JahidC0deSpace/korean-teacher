@@ -1,0 +1,342 @@
+{
+  "id": 9,
+  "series": "Daily Korean",
+  "lesson_number": "09",
+  "level": "Beginner",
+  "title": "Level 1: Hangul foundations — Palatalization and ㅎ sound changes",
+  "estimated_duration": "20–25 minutes",
+  "todays_goal": "Learn two more important Korean pronunciation patterns: 구개음화 (palatalization), why ㄷ and ㅌ sometimes sound like ㅈ and ㅊ; and ㅎ-related sound changes, why ㅎ sometimes combines with another consonant, disappears, or changes pronunciation.",
+  "quick_revision": {
+    "table": [
+      { "rule": "Batchim", "written": "밥", "pronounced": "[밥]" },
+      { "rule": "Sound linking", "written": "밥을", "pronounced": "[바블]" },
+      { "rule": "Nasalization", "written": "국물", "pronounced": "[궁물]" },
+      { "rule": "Tensification", "written": "학교", "pronounced": "[학꾜]" },
+      { "rule": "Liquidization", "written": "신라", "pronounced": "[실라]" }
+    ],
+    "notes": [
+      "The spelling usually stays the same.",
+      "The spoken sound can change.",
+      "Pronunciation depends on the letters, their positions and sometimes how the word is constructed."
+    ]
+  },
+  "rule_one_palatalization": {
+    "term": "구개음화 (Palatalization)",
+    "description": "When certain final ㄷ and ㅌ sounds are followed by the grammatical or suffixal elements 이 or 히, they can change into ㅈ and ㅊ respectively.",
+    "patterns": [
+      { "from": "ㄷ", "to": "ㅈ", "guide": "d/t-like → j-like" },
+      { "from": "ㅌ", "to": "ㅊ", "guide": "aspirated t → aspirated ch" }
+    ],
+    "scope_note": "This is a sound change at certain word-part boundaries, not a rule that applies to every ㄷ or ㅌ followed by an i-like vowel.",
+    "examples": [
+      {
+        "written": "같이",
+        "pronounced": "[가치]",
+        "english_guide": "ga-chi",
+        "bangla_approximation": "গা-ছি",
+        "meaning_bangla": "একসাথে / সঙ্গে",
+        "meaning_english": "Together",
+        "explanation": "같 ends with ㅌ, 이 is attached as a suffix, so the sound changes from ㅌ to ㅊ."
+      },
+      {
+        "written": "굳이",
+        "pronounced": "[구지]",
+        "english_guide": "gu-ji",
+        "bangla_approximation": "গু-জি",
+        "meaning_bangla": "জোর করে / বিশেষভাবে / না করলেও চলে এমন কিছু জোর দিয়ে করা",
+        "meaning_english": "Deliberately; unnecessarily; going out of one's way",
+        "explanation": "Final ㄷ changes into a ㅈ-like sound before the suffix -이."
+      },
+      {
+        "written": "밭이",
+        "pronounced": "[바치]",
+        "english_guide": "ba-chi",
+        "bangla_approximation": "বা-ছি",
+        "meaning_bangla": "জমিটি / ক্ষেতটি",
+        "meaning_english": "The field (as the subject)",
+        "explanation": "밭 ends in ㅌ, 이 is the subject particle, so the final ㅌ is pronounced as ㅊ."
+      }
+    ],
+    "more_examples": [
+      {
+        "written": "끝이",
+        "pronounced": "[끄치]",
+        "bangla_approximation": "ক্কু-ছি",
+        "meaning": "The end"
+      },
+      {
+        "written": "해돋이",
+        "pronounced": "[해도지]",
+        "bangla_approximation": "হে-দো-জি",
+        "meaning": "Sunrise"
+      },
+      {
+        "written": "닫히다",
+        "pronounced": "[다치다]",
+        "bangla_approximation": "দা-ছি-দা",
+        "meaning": "To be closed"
+      },
+      {
+        "written": "묻히다",
+        "pronounced": "[무치다]",
+        "bangla_approximation": "মু-ছি-দা",
+        "meaning": "To be buried / covered"
+      }
+    ],
+    "exceptions_and_contrasts": [
+      {
+        "written": "굳이",
+        "pronounced": "[구지]",
+        "why": "The suffix -이 triggers palatalization"
+      },
+      {
+        "written": "같이",
+        "pronounced": "[가치]",
+        "why": "The suffix -이 triggers palatalization"
+      },
+      {
+        "written": "마디",
+        "pronounced": "[마디]",
+        "why": "ㄷ and ㅣ are within the same word root"
+      },
+      {
+        "written": "곧이어",
+        "pronounced": "[고디어]",
+        "why": "The following 이어 is an independent word"
+      }
+    ],
+    "tongue_position": {
+      "ㄷ": "Put your tongue tip against the ridge just behind your upper front teeth. Briefly block the airflow, then release gently.",
+      "ㅈ": "Use a similar tongue region, but release with a short friction sound.",
+      "ㅌ and ㅊ": "Stronger burst of air. For ㅊ, the release includes friction as well as aspiration.",
+      "practice_contrast": ["다 → 자", "타 → 차"]
+    }
+  },
+  "rule_two_h_sound_changes": {
+    "intro_examples": ["하늘 — sky", "하루 — one day", "한국 — Korea"],
+    "pattern_a_h_plus_consonant": {
+      "description": "When final ㅎ meets certain plain consonants, the two sounds combine into an aspirated consonant.",
+      "combinations": [
+        { "combination": "ㅎ + ㄱ", "result": "ㅋ" },
+        { "combination": "ㅎ + ㄷ", "result": "ㅌ" },
+        { "combination": "ㅎ + ㅈ", "result": "ㅊ" }
+      ],
+      "examples": [
+        {
+          "written": "좋다",
+          "pronounced": "[조타]",
+          "english_guide": "jo-ta",
+          "bangla_approximation": "জো-থা (আনুমানিক)",
+          "meaning_bangla": "ভালো হওয়া / ভালো",
+          "meaning_english": "To be good",
+          "explanation": "Final ㅎ combines with ㄷ to produce ㅌ."
+        },
+        {
+          "written": "놓고",
+          "pronounced": "[노코]",
+          "english_guide": "no-ko",
+          "bangla_approximation": "নো-খো",
+          "meaning_bangla": "রেখে / রেখে দিয়ে (প্রসঙ্গ অনুযায়ী)",
+          "meaning_english": "Putting down and... / leaving and...",
+          "explanation": "Final ㅎ combines with ㄱ to produce ㅋ."
+        },
+        {
+          "written": "좋지",
+          "pronounced": "[조치]",
+          "english_guide": "jo-chi",
+          "bangla_approximation": "জো-ছি",
+          "meaning_bangla": "ভালো তো / ভালো, তাই না? (প্রসঙ্গ অনুযায়ী)",
+          "meaning_english": "Good, right? / It is good, isn't it?",
+          "explanation": "Final ㅎ combines with ㅈ to produce ㅊ."
+        }
+      ]
+    },
+    "pattern_b_consonant_plus_h": {
+      "description": "When final ㄱ, ㄷ, ㅂ or ㅈ meets ㅎ, the resulting sound can become aspirated.",
+      "combinations": [
+        { "combination": "ㄱ + ㅎ", "result": "ㅋ" },
+        { "combination": "ㄷ + ㅎ", "result": "ㅌ" },
+        { "combination": "ㅂ + ㅎ", "result": "ㅍ" },
+        { "combination": "ㅈ + ㅎ", "result": "ㅊ" }
+      ],
+      "examples": [
+        {
+          "written": "축하",
+          "pronounced": "[추카]",
+          "bangla_approximation": "ছু-খা",
+          "meaning": "Congratulations"
+        },
+        {
+          "written": "입학",
+          "pronounced": "[이팍]",
+          "bangla_approximation": "ই-পাখ",
+          "meaning": "School admission"
+        },
+        {
+          "written": "좁히다",
+          "pronounced": "[조피다]",
+          "bangla_approximation": "জো-পি-দা",
+          "meaning": "To narrow"
+        },
+        {
+          "written": "읽히다",
+          "pronounced": "[일키다]",
+          "bangla_approximation": "ইল-খি-দা",
+          "meaning": "To be read"
+        }
+      ],
+      "tissue_test": "Hold a small piece of tissue in front of your mouth and say 가/카, 다/타, 바/파, 자/차. Aspirated consonants produce a noticeable puff of air."
+    },
+    "pattern_c_h_deletion_before_vowel": {
+      "description": "When a verb or adjective stem ending in final ㅎ is followed by a vowel-initial ending, the final ㅎ is often not pronounced.",
+      "examples": [
+        {
+          "written": "좋아",
+          "pronounced": "[조아]",
+          "bangla_guide": "জো-আ",
+          "meaning": "good / like it"
+        },
+        {
+          "written": "놓아",
+          "pronounced": "[노아]",
+          "bangla_guide": "নো-আ",
+          "meaning": "put down / let go"
+        },
+        {
+          "written": "낳은",
+          "pronounced": "[나은]",
+          "bangla_guide": "না-উন",
+          "meaning": "gave birth to"
+        },
+        {
+          "written": "많아",
+          "pronounced": "[마나]",
+          "bangla_guide": "মা-না",
+          "meaning": "many / much"
+        }
+      ],
+      "contrast": [
+        {
+          "written": "하늘",
+          "pronounced": "[하늘]",
+          "note": "Initial ㅎ is pronounced."
+        },
+        {
+          "written": "좋아",
+          "pronounced": "[조아]",
+          "note": "Final ㅎ disappears before the vowel ending."
+        }
+      ]
+    },
+    "preview_patterns": [
+      "놓는 → [논는]: final ㅎ is realized as n before ㄴ.",
+      "좋소 → [조쏘]: ㅅ becomes tense ㅆ after final ㅎ."
+    ]
+  },
+  "vocabulary_and_expressions": [
+    {
+      "korean": "같이 가요.",
+      "english_guide": "ga-chi ga-yo",
+      "bangla": "চলুন একসাথে যাই।",
+      "english": "Let's go together."
+    },
+    {
+      "korean": "좋아요.",
+      "english_guide": "jo-a-yo",
+      "bangla": "ভালো / ভালো লাগছে।",
+      "english": "It's good / I like it."
+    },
+    {
+      "korean": "축하해요!",
+      "english_guide": "chu-ka-hae-yo",
+      "bangla": "অভিনন্দন!",
+      "english": "Congratulations!"
+    }
+  ],
+  "guided_pronunciation_practice": {
+    "group_a_palatalization": [
+      "같이 → [가치]",
+      "굳이 → [구지]",
+      "밭이 → [바치]",
+      "끝이 → [끄치]",
+      "해돋이 → [해도지]"
+    ],
+    "group_b_h_aspiration": [
+      "좋다 → [조타]",
+      "놓고 → [노코]",
+      "좋지 → [조치]",
+      "축하 → [추카]",
+      "입학 → [이팍]"
+    ],
+    "group_c_h_deletion": ["좋아 → [조아]", "놓아 → [노아]", "많아 → [마나]"]
+  },
+  "practice_exercises": {
+    "exercise_a_choose_sound": {
+      "prompts": ["같이", "굳이", "좋다", "축하", "좋아"],
+      "options": [
+        "가티",
+        "가치",
+        "구디",
+        "구지",
+        "조타",
+        "조하",
+        "추카",
+        "축하",
+        "조아"
+      ]
+    },
+    "exercise_b_identify_rule": {
+      "prompts": [
+        "밭이 → [바치]",
+        "놓고 → [노코]",
+        "입학 → [이팍]",
+        "좋아 → [조아]",
+        "마디 → [마디]"
+      ],
+      "options": [
+        "Palatalization",
+        "ㅎ aspiration",
+        "ㅎ deletion",
+        "No special sound change"
+      ]
+    }
+  },
+  "mini_quiz": [
+    {
+      "question": "How is 같이 pronounced in standard Korean?",
+      "options": ["가티", "가치", "가디", "가씨"]
+    },
+    {
+      "question": "What happens to final ㅎ in 좋다?",
+      "options": [
+        "It disappears completely",
+        "It combines with ㄷ to make ㅌ",
+        "It becomes ㄴ",
+        "It becomes ㄲ"
+      ]
+    },
+    {
+      "question": "How is 축하 pronounced?",
+      "options": ["축하", "추카", "추가", "추타"]
+    },
+    {
+      "question": "How is 좋아 pronounced?",
+      "options": ["조하", "조아", "조카", "조타"]
+    },
+    {
+      "question": "Which word does NOT undergo the palatalization rule?",
+      "options": ["굳이", "같이", "마디", "밭이"]
+    }
+  ],
+  "revision_checklist": [
+    "I understand ㄷ → ㅈ in the appropriate palatalization environments.",
+    "I understand ㅌ → ㅊ in the appropriate palatalization environments.",
+    "I know why 마디 is not pronounced with a changed ㄷ.",
+    "I know how ㅎ combines with ㄱ, ㄷ and ㅈ.",
+    "I can recognize aspiration in 축하 and 입학.",
+    "I understand why 좋아 is pronounced without the final h sound.",
+    "I remember that initial ㅎ is still pronounced."
+  ],
+  "key_takeaway": "Korean spelling and pronunciation are connected, but they are not always identical. Learn the written form, understand the sound rule, and practise the spoken form.",
+  "next_lesson": "Lesson 10: 겹받침 (double final consonants) — 읽다, 앉다, 없다, 삶, ㄺ, ㄻ, ㄵ, ㄶ, and ㅄ."
+}

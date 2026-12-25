@@ -1,0 +1,438 @@
+{
+  "id": 24,
+  "series": "Daily Korean",
+  "lesson_number": "24",
+  "level": "Beginner · A1–A2 Bridge",
+  "title": "Giving Reasons with -아/어서",
+  "todays_goals": [
+    "I'm hungry, so I want to eat.",
+    "I'm tired, so I'm resting.",
+    "I stayed home because it was raining.",
+    "I study Korean because I like Korea.",
+    "Why are you learning Korean?"
+  ],
+  "main_pattern": "-아/어서",
+  "basic_grammar": {
+    "meaning": "Connects two clauses and expresses a reason or cause (because, so, since).",
+    "structure": "Reason + 아/어서 + Result",
+    "lead_example": {
+      "korean": "배가 고파서 밥을 먹어요.",
+      "romanization": "baega gopaseo babeul meogeoyo",
+      "bangla": "পেট ক্ষুধার্ত বলে ভাত খাই।",
+      "english": "I'm eating because I'm hungry.",
+      "breakdown": [
+        { "korean": "배가", "meaning": "Stomach (subject)" },
+        { "korean": "고프다", "meaning": "To be hungry" },
+        { "korean": "고파서", "meaning": "Because hungry" },
+        { "korean": "밥을", "meaning": "Rice/meal (object)" },
+        { "korean": "먹어요", "meaning": "Eat" }
+      ]
+    },
+    "rules": {
+      "rule_a_a_or_o": {
+        "ending": "-아서",
+        "condition": "Stems with ㅏ or ㅗ",
+        "table": [
+          {
+            "dictionary_form": "가다",
+            "connected_form": "가서",
+            "meaning": "Because go / go and"
+          },
+          {
+            "dictionary_form": "좋다",
+            "connected_form": "좋아서",
+            "meaning": "Because good"
+          },
+          {
+            "dictionary_form": "많다",
+            "connected_form": "많아서",
+            "meaning": "Because many"
+          },
+          {
+            "dictionary_form": "살다",
+            "connected_form": "살아서",
+            "meaning": "Because live"
+          }
+        ],
+        "examples": [
+          "날씨가 좋아서 산책해요. — The weather is nice, so I take a walk.",
+          "사람이 많아서 복잡해요. — There are many people, so it's crowded."
+        ]
+      },
+      "rule_b_other_vowels": {
+        "ending": "-어서",
+        "condition": "Other vowel stems",
+        "table": [
+          {
+            "dictionary_form": "먹다",
+            "connected_form": "먹어서",
+            "meaning": "Because eat"
+          },
+          {
+            "dictionary_form": "읽다",
+            "connected_form": "읽어서",
+            "meaning": "Because read"
+          },
+          {
+            "dictionary_form": "배우다",
+            "connected_form": "배워서",
+            "meaning": "Because learn"
+          },
+          {
+            "dictionary_form": "마시다",
+            "connected_form": "마셔서",
+            "meaning": "Because drink"
+          },
+          {
+            "dictionary_form": "늦다",
+            "connected_form": "늦어서",
+            "meaning": "Because late"
+          }
+        ],
+        "examples": [
+          "피곤해서 쉬어요. — I'm tired, so I'm resting.",
+          "책을 읽어서 재미있어요. — It's interesting because I read the book."
+        ]
+      },
+      "rule_c_hada": {
+        "ending": "해서",
+        "condition": "하다 verbs",
+        "table": [
+          { "dictionary_form": "공부하다", "connected_form": "공부해서" },
+          { "dictionary_form": "운동하다", "connected_form": "운동해서" },
+          { "dictionary_form": "요리하다", "connected_form": "요리해서" },
+          { "dictionary_form": "일하다", "connected_form": "일해서" },
+          { "dictionary_form": "좋아하다", "connected_form": "좋아해서" }
+        ],
+        "examples": [
+          "한국어를 공부해서 기분이 좋아요. — I feel good because I'm studying Korean."
+        ]
+      }
+    },
+    "irregular_forms": [
+      {
+        "dictionary_form": "춥다",
+        "connected_form": "추워서",
+        "meaning": "Because cold"
+      },
+      {
+        "dictionary_form": "덥다",
+        "connected_form": "더워서",
+        "meaning": "Because hot"
+      },
+      {
+        "dictionary_form": "어렵다",
+        "connected_form": "어려워서",
+        "meaning": "Because difficult"
+      },
+      {
+        "dictionary_form": "쉽다",
+        "connected_form": "쉬워서",
+        "meaning": "Because easy"
+      },
+      {
+        "dictionary_form": "바쁘다",
+        "connected_form": "바빠서",
+        "meaning": "Because busy"
+      },
+      {
+        "dictionary_form": "아프다",
+        "connected_form": "아파서",
+        "meaning": "Because sick / painful"
+      },
+      {
+        "dictionary_form": "예쁘다",
+        "connected_form": "예뻐서",
+        "meaning": "Because pretty"
+      },
+      {
+        "dictionary_form": "크다",
+        "connected_form": "커서",
+        "meaning": "Because big"
+      }
+    ]
+  },
+  "complete_sentences": [
+    {
+      "korean": "배가 고파서 먹고 싶어요.",
+      "romanization": "baega gopaseo meokgo sipeoyo",
+      "bangla": "ক্ষুধার্ত বলে খেতে চাই।",
+      "english": "I'm hungry, so I want to eat."
+    },
+    {
+      "korean": "피곤해서 자고 싶어요.",
+      "romanization": "pigonhaeseo jago sipeoyo",
+      "bangla": "ক্লান্ত বলে ঘুমাতে চাই।",
+      "english": "I'm tired, so I want to sleep."
+    },
+    {
+      "korean": "한국어가 재미있어서 공부해요.",
+      "romanization": "hangugeoga jaemiisseoseo gongbuhaeyo",
+      "bangla": "কোরিয়ান মজার বলে পড়াশোনা করি।",
+      "english": "I study Korean because it's interesting."
+    },
+    {
+      "korean": "비가 와서 집에 있어요.",
+      "romanization": "biga waseo jibe isseoyo",
+      "bangla": "বৃষ্টি হচ্ছে বলে বাড়িতে আছি।",
+      "english": "I'm at home because it's raining."
+    }
+  ],
+  "go_vs_a_eoseo": {
+    "table": [
+      {
+        "grammar": "-고",
+        "function": "And / sequence",
+        "example": "밥을 먹고 공부해요."
+      },
+      {
+        "grammar": "-아/어서",
+        "function": "Reason / cause",
+        "example": "배가 고파서 밥을 먹어요."
+      }
+    ],
+    "examples": [
+      "피곤해서 쉬어요. — I'm resting because I'm tired.",
+      "피곤하고 졸려요. — I'm tired and sleepy."
+    ]
+  },
+  "asking_why": {
+    "word": "왜 = Why?",
+    "examples": [
+      {
+        "korean": "왜 공부해요?",
+        "english": "Why do you study?",
+        "bangla": "কেন পড়াশোনা করেন?"
+      },
+      {
+        "korean": "왜 한국어를 배워요?",
+        "english": "Why are you learning Korean?",
+        "bangla": "কেন কোরিয়ান শিখছেন?"
+      },
+      {
+        "korean": "왜 늦었어요?",
+        "english": "Why were you late?",
+        "bangla": "কেন দেরি করেছিলেন?"
+      },
+      {
+        "korean": "왜 집에 있어요?",
+        "english": "Why are you at home?",
+        "bangla": "কেন বাড়িতে আছেন?"
+      }
+    ],
+    "qa_example": [
+      "A: 왜 한국어를 공부해요? (Why do you study Korean?)",
+      "B: 한국어가 재미있어서 공부해요. (I study Korean because it's interesting.)"
+    ]
+  },
+  "a_eoseo_vs_eunikka": {
+    "comparison": [
+      {
+        "grammar": "-아/어서",
+        "use": "Neutral cause or reason",
+        "example": "비가 와서 집에 있어요."
+      },
+      {
+        "grammar": "-(으)니까",
+        "use": "Reason or justification; often used with suggestions and commands",
+        "example": "비가 오니까 우산을 가져가세요."
+      }
+    ],
+    "past_tense_restriction": "Put past tense in the result clause, not in the -아/어서 clause (어제 아파서 학교에 못 갔어요 ✅ / 아팠어서 ❌)."
+  },
+  "pronunciation_workshop": [
+    {
+      "korean": "좋아서",
+      "approx": "[조아서]",
+      "english_guide": "jo-a-seo",
+      "bangla": "জো-আ-সঅ",
+      "note": "ㅎ sound disappears."
+    },
+    {
+      "korean": "먹어서",
+      "approx": "[머거서]",
+      "english_guide": "meo-geo-seo",
+      "bangla": "মগঅ-সঅ",
+      "note": "ㄱ links to following vowel."
+    },
+    {
+      "korean": "추워서",
+      "english_guide": "chu-wo-seo",
+      "bangla": "ছুও-অ-সঅ (approx.)",
+      "note": "ㅂ irregular change: 춥다 → 추워서."
+    },
+    {
+      "korean": "와서",
+      "english_guide": "wa-seo",
+      "bangla": "ওয়া-সঅ",
+      "note": "From 오다 → 와서."
+    }
+  ],
+  "vocabulary": [
+    { "korean": "배고프다", "english": "Hungry", "bangla": "ক্ষুধার্ত" },
+    { "korean": "목마르다", "english": "Thirsty", "bangla": "তৃষ্ণার্ত" },
+    { "korean": "피곤하다", "english": "Tired", "bangla": "ক্লান্ত" },
+    { "korean": "졸리다", "english": "Sleepy", "bangla": "ঘুম ঘুম" },
+    { "korean": "바쁘다", "english": "Busy", "bangla": "ব্যস্ত" },
+    {
+      "korean": "아프다",
+      "english": "Sick / Painful",
+      "bangla": "অসুস্থ / ব্যথা"
+    },
+    { "korean": "행복하다", "english": "Happy", "bangla": "সুখী" },
+    { "korean": "슬프다", "english": "Sad", "bangla": "দুঃখিত" },
+    { "korean": "재미있다", "english": "Interesting", "bangla": "মজার" },
+    { "korean": "비가 오다", "english": "To rain", "bangla": "বৃষ্টি হওয়া" },
+    {
+      "korean": "시간이 없다",
+      "english": "To have no time",
+      "bangla": "সময় না থাকা"
+    },
+    { "korean": "맛있다", "english": "Delicious", "bangla": "সুস্বাদু" }
+  ],
+  "ten_practical_sentences": [
+    "목이 말라서 물을 마셔요. — I'm thirsty, so I drink water.",
+    "너무 피곤해서 쉬어요. — I'm very tired, so I rest.",
+    "시간이 없어서 못 가요. — I can't go because I don't have time.",
+    "날씨가 추워서 집에 있어요. — It's cold, so I'm staying home.",
+    "배가 아파서 병원에 가요. — My stomach hurts, so I'm going to the hospital.",
+    "음식이 맛있어서 많이 먹었어요. — The food was delicious, so I ate a lot.",
+    "일이 많아서 바빠요. — I'm busy because I have a lot of work.",
+    "한국어가 어려워서 열심히 공부해요. — Korean is difficult, so I study hard.",
+    "친구를 만나서 행복해요. — I'm happy because I met my friend.",
+    "졸려서 자고 싶어요. — I'm sleepy, so I want to sleep."
+  ],
+  "mini_dialogue": {
+    "title": "Why are you studying Korean?",
+    "lines": [
+      {
+        "speaker": "A",
+        "korean": "왜 한국어를 공부해요?",
+        "english": "Why do you study Korean?"
+      },
+      {
+        "speaker": "B",
+        "korean": "한국 드라마가 재미있어서 공부해요.",
+        "english": "I study because Korean dramas are interesting."
+      },
+      {
+        "speaker": "A",
+        "korean": "한국에 가고 싶어요?",
+        "english": "Do you want to go to Korea?"
+      },
+      {
+        "speaker": "B",
+        "korean": "네, 한국에 가고 싶어요. 그리고 한국 음식을 먹고 싶어요.",
+        "english": "Yes, I want to go to Korea. And I want to eat Korean food."
+      },
+      {
+        "speaker": "A",
+        "korean": "한국 음식 중에서 뭐가 제일 좋아요?",
+        "english": "Which Korean food do you like most?"
+      },
+      {
+        "speaker": "B",
+        "korean": "김치찌개가 제일 좋아요. 맛있어서요.",
+        "english": "I like kimchi stew best. Because it's delicious."
+      }
+    ],
+    "new_expressions": [
+      "그리고 = And",
+      "드라마 = Drama",
+      "중에서 = Among",
+      "김치찌개 = Kimchi stew"
+    ]
+  },
+  "guided_practice": [
+    "I'm tired, so I want to sleep.",
+    "It's raining, so I'm staying at home.",
+    "I'm hungry, so I want to eat rice.",
+    "Korean is interesting, so I study it.",
+    "I couldn't go because I was sick.",
+    "I'm busy because I have a lot of work.",
+    "Why are you learning Korean?",
+    "I want to go to Korea because I like Korean food."
+  ],
+  "quiz": [
+    {
+      "question": "What is the main function of -아/어서?",
+      "options": [
+        "Future tense",
+        "Giving a reason or cause",
+        "Asking a question"
+      ]
+    },
+    {
+      "question": "How does 좋다 change?",
+      "options": ["좋아서", "좋어서", "좋고서"]
+    },
+    {
+      "question": "What is the correct form of 춥다?",
+      "options": ["춥어서", "추워서", "추아서"]
+    },
+    {
+      "question": "Which sentence means 'I'm tired, so I rest'?",
+      "options": ["피곤하고 쉬어요.", "피곤해서 쉬어요.", "피곤하지만 쉬어요."]
+    },
+    {
+      "question": "Which means 'Why are you studying Korean?'",
+      "options": [
+        "왜 한국어를 공부해요?",
+        "뭐 한국어를 공부해요?",
+        "어디 한국어를 공부해요?"
+      ]
+    },
+    {
+      "question": "Which is the natural sentence for 'I couldn't go because I was sick'?",
+      "options": [
+        "아팠어서 못 갔어요.",
+        "아파서 못 갔어요.",
+        "아프고 못 갔어요."
+      ]
+    },
+    {
+      "question": "What is the difference between -고 and -아/어서?",
+      "options": [
+        "They always mean exactly the same thing.",
+        "-고 connects actions or descriptions; -아/어서 can express a reason.",
+        "-고 only expresses past tense."
+      ]
+    }
+  ],
+  "cumulative_revision": [
+    {
+      "lesson": "21",
+      "grammar": "Ability and permission",
+      "example": "한국어를 읽을 수 있어요."
+    },
+    {
+      "lesson": "22",
+      "grammar": "Comparisons",
+      "example": "한국어가 영어보다 재미있어요."
+    },
+    {
+      "lesson": "23",
+      "grammar": "Wants",
+      "example": "한국어를 배우고 싶어요."
+    },
+    { "lesson": "24", "grammar": "Reasons", "example": "재미있어서 공부해요." }
+  ],
+  "combined_sentence": {
+    "korean": "한국어가 영어보다 재미있어서 매일 공부하고 싶어요.",
+    "english": "Korean is more interesting than English, so I want to study every day.",
+    "bangla": "কোরিয়ান ইংরেজির চেয়ে বেশি মজার, তাই আমি প্রতিদিন পড়তে চাই।",
+    "breakdown": [
+      "한국어가 = Korean (subject)",
+      "영어보다 = than English",
+      "재미있어서 = because it is interesting",
+      "매일 = every day",
+      "공부하고 싶어요 = want to study"
+    ]
+  },
+  "speaking_and_writing_challenge": [
+    "Explain why you are learning Korean.",
+    "Explain why you want to visit Korea.",
+    "Explain why you cannot study Korean every day."
+  ],
+  "next_lesson": "Lesson 25: Contrasting Ideas with -지만"
+}

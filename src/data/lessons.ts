@@ -680,6 +680,88 @@ export const lessons: Lesson[] = [
     ],
   },
   {
+    id: "time-days",
+    title: "Telling Time & Days of the Week",
+    level: 8,
+    intro: [
+      "Hours use native numbers + 시; minutes use Sino numbers + 분. 3:15 = 세 시 십오 분. 반 = half past (세 시 반).",
+      "오전 = AM, 오후 = PM. Ask: 지금 몇 시예요? (What time is it now?)",
+      "Add 에 for a time or day: 세 시에, 월요일에, 아침에. Do not add 에 to 오늘, 내일, 어제 or 매일.",
+      "Also: 주말 weekend, 평일 weekday, 매주 every week.",
+    ],
+    ex: mkEx([
+      ["지금 몇 시예요?", "jigeum myeot siyeyo – What time is it now?"],
+      ["오전 여덟 시 삼십 분", "ojeon yeodeol si samsip bun – 8:30 AM"],
+      ["월요일", "woryoil – Monday"],
+      ["화요일", "hwayoil – Tuesday"],
+      ["수요일", "suyoil – Wednesday"],
+      ["목요일", "mogyoil – Thursday"],
+      ["금요일", "geumyoil – Friday"],
+      ["토요일", "toyoil – Saturday"],
+      ["일요일", "iryoil – Sunday"],
+      ["아침에 운동해요.", "achime undonghaeyo – I exercise in the morning."],
+    ]),
+    quiz: [
+      { q: "How do you say 3 o'clock?", o: ["삼 시", "셋 시", "세 시"], a: 2 },
+      {
+        q: "Which numbers are used for minutes?",
+        o: ["Native Korean", "Sino-Korean"],
+        a: 1,
+      },
+      {
+        q: "Which is natural Korean?",
+        o: ["오늘에 공부해요", "오늘 공부해요"],
+        a: 1,
+      },
+      { q: "금요일 is…", o: ["Friday", "Thursday", "Saturday"], a: 0 },
+    ],
+  },
+  {
+    id: "comparisons",
+    title: "Comparisons: 보다, 더, 제일",
+    level: 8,
+    intro: [
+      "보다 = than. It attaches to the thing you compare against: 서울이 부산보다 커요 (Seoul is bigger than Busan).",
+      "더 = more. 제일 / 가장 = the most.",
+      "To say you like A more than B: B보다 A를 더 좋아해요.",
+      "Ask: 뭐가 더 좋아요? (Which is better?)",
+    ],
+    ex: mkEx([
+      [
+        "오늘이 어제보다 더 추워요.",
+        "oneuri eojeboda deo chuwoyo – Today is colder than yesterday.",
+      ],
+      [
+        "커피보다 차를 더 좋아해요.",
+        "keopiboda chareul deo joahaeyo – I like tea more than coffee.",
+      ],
+      ["이게 제일 좋아요.", "ige jeil joayo – This is the best."],
+      [
+        "이 가방이 가장 비싸요.",
+        "i gabangi gajang bissayo – This bag is the most expensive.",
+      ],
+      ["뭐가 더 좋아요?", "mwoga deo joayo – Which is better?"],
+    ]),
+    quiz: [
+      {
+        q: "보다 in a comparison means…",
+        o: ["more", "than", "the most"],
+        a: 1,
+      },
+      { q: "'More expensive' is…", o: ["제일 비싸요", "더 비싸요"], a: 1 },
+      {
+        q: "한국어가 영어보다 쉬워요 means…",
+        o: ["English is easier", "Korean is easier"],
+        a: 1,
+      },
+      {
+        q: "'The most delicious' is…",
+        o: ["더 맛있어요", "제일 맛있어요"],
+        a: 1,
+      },
+    ],
+  },
+  {
     id: "modifiers-clauses",
     title: "Modifiers & Clause Endings",
     level: 9,
@@ -1317,6 +1399,51 @@ export const lessons: Lesson[] = [
         q: "대박 is…",
         o: ["A formal greeting", 'Slang for "wow / awesome"', "A kind of food"],
         a: 1,
+      },
+    ],
+  },
+  {
+    id: "topik1-patterns",
+    title: "TOPIK I: Format & Key Patterns",
+    level: 15,
+    intro: [
+      "TOPIK I (paper test) has Listening (30 questions, 40 minutes) and Reading (40 questions, 60 minutes). All are multiple choice, 200 points in total.",
+      "Level 1 needs 80 points or more. Level 2 needs 140 points or more. Check the official TOPIK site for current rules before registering.",
+      "Know these patterns: -고 (and), -아/어서 (because), -지만 (but), -(으)면 (if), -(으)ㄹ 거예요 (will), -고 싶다 (want to), -(으)ㄹ 수 있다 (can), -아/어야 하다 (must).",
+      "Tips: read the choices before the audio plays, watch for negatives (안, 못, 없다), and do not spend too long on one question.",
+    ],
+    ex: mkEx([
+      [
+        "비가 와서 집에 있었어요.",
+        "biga waseo jibe isseosseoyo – I stayed home because it rained.",
+      ],
+      [
+        "비싸지만 맛있어요.",
+        "bissajiman masisseoyo – It is expensive but delicious.",
+      ],
+      [
+        "시간이 있으면 같이 가요.",
+        "sigani isseumyeon gachi gayo – If you have time, let's go together.",
+      ],
+      ["오늘은 일해야 해요.", "oneureun ilhaeya haeyo – I have to work today."],
+      [
+        "여기에서 사진을 찍으면 안 돼요.",
+        "yeogieseo sajineul jjigeumyeon an dwaeyo – You must not take photos here.",
+      ],
+    ]),
+    quiz: [
+      {
+        q: "TOPIK I tests…",
+        o: ["Listening and reading", "Speaking and writing", "Writing only"],
+        a: 0,
+      },
+      { q: "The minimum score for Level 2 is…", o: ["80", "140", "200"], a: 1 },
+      { q: "배가 아파( ) 병원에 갔어요.", o: ["서", "지만", "면"], a: 0 },
+      { q: "한국어는 어렵( ) 재미있어요.", o: ["어서", "지만", "으면"], a: 1 },
+      {
+        q: "저는 수영을 못 해요 means…",
+        o: ["I cannot swim", "I do not want to swim", "I swam"],
+        a: 0,
       },
     ],
   },
