@@ -1,0 +1,5 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{@apply bg-emerald-50/40 text-slate-800 dark:bg-slate-900 dark:text-slate-100}
+.card{@apply rounded-2xl bg-white dark:bg-slate-800 shadow-sm border border-slate-100 dark:border-slate-700 p-5}
+.btn{@apply rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white font-semibold px-4 py-2 transition disabled:opacity-40}
+.btn2{@apply rounded-xl border border-slate-300 dark:border-slate-600 px-4 py-2 font-semibold hover:bg-slate-100 dark:hover:bg-slate-700}
