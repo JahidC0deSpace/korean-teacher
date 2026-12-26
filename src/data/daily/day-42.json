@@ -1,0 +1,444 @@
+{
+  "id": 42,
+  "series": "Daily Korean",
+  "lesson_number": "42",
+  "level": "A2 · Beginner to lower-intermediate",
+  "title": "While and during: -는 동안",
+  "focus": "Grammar + practical conversation, Time expressions + daily conversation",
+  "todays_goals": [
+    "I listen to music while studying.",
+    "I slept during the movie.",
+    "I waited while my friend was working.",
+    "My younger sibling watches TV while I work.",
+    "I learned Korean during my vacation.",
+    "I stayed in Korea for three months.",
+    "Please wait while I prepare dinner."
+  ],
+  "main_grammar": {
+    "pattern": "-는 동안",
+    "english": "while / during / during the time that",
+    "bangla": "চলাকালীন / যতক্ষণ ধরে / কোনো কাজ চলাকালীন / কোনো সময়ের মধ্যে",
+    "structure": "Verb stem + 는 동안",
+    "rule": "Remove 다 and add 는 동안 regardless of whether the verb stem ends in a vowel or consonant.",
+    "table": [
+      { "dictionary_form": "먹다", "correct_form": "먹는 동안" },
+      { "dictionary_form": "공부하다", "correct_form": "공부하는 동안" },
+      { "dictionary_form": "기다리다", "correct_form": "기다리는 동안" },
+      { "dictionary_form": "일하다", "correct_form": "일하는 동안" },
+      { "dictionary_form": "자다", "correct_form": "자는 동안" },
+      { "dictionary_form": "읽다", "correct_form": "읽는 동안" }
+    ],
+    "examples": [
+      {
+        "korean": "공부하는 동안 음악을 들어요.",
+        "bangla": "পড়াশোনা করার সময় গান শুনি।",
+        "english": "I listen to music while studying."
+      },
+      {
+        "korean": "친구를 기다리는 동안 책을 읽었어요.",
+        "bangla": "বন্ধুর জন্য অপেক্ষা করার সময় বই পড়েছিলাম।",
+        "english": "I read a book while waiting for my friend."
+      },
+      {
+        "korean": "일하는 동안 전화를 받지 않아요.",
+        "bangla": "কাজ করার সময় ফোন ধরি না।",
+        "english": "I don't answer calls while working."
+      },
+      {
+        "korean": "영화를 보는 동안 잠을 잤어요.",
+        "bangla": "সিনেমা দেখার সময় ঘুমিয়ে পড়েছিলাম।",
+        "english": "I slept while watching a movie."
+      },
+      {
+        "korean": "제가 일하는 동안 동생은 집에 있어요.",
+        "bangla": "আমি কাজ করার সময় আমার ছোট ভাই/বোন বাসায় থাকে।",
+        "english": "My younger sibling stays home while I work."
+      },
+      {
+        "korean": "엄마가 요리하는 동안 저는 청소해요.",
+        "bangla": "মা রান্না করার সময় আমি পরিষ্কার করি।",
+        "english": "I clean while my mother cooks."
+      }
+    ]
+  },
+  "noun_dongan": {
+    "structure": "Noun + 동안",
+    "table": [
+      {
+        "korean": "하루 동안",
+        "bangla": "একদিন ধরে",
+        "english": "For one day"
+      },
+      {
+        "korean": "일주일 동안",
+        "bangla": "এক সপ্তাহ ধরে",
+        "english": "For one week"
+      },
+      {
+        "korean": "한 달 동안",
+        "bangla": "এক মাস ধরে",
+        "english": "For one month"
+      },
+      {
+        "korean": "세 시간 동안",
+        "bangla": "তিন ঘণ্টা ধরে",
+        "english": "For three hours"
+      },
+      {
+        "korean": "일 년 동안",
+        "bangla": "এক বছর ধরে",
+        "english": "For one year"
+      },
+      {
+        "korean": "방학 동안",
+        "bangla": "ছুটির সময়",
+        "english": "During vacation"
+      },
+      {
+        "korean": "수업 동안",
+        "bangla": "ক্লাস চলাকালীন",
+        "english": "During class"
+      },
+      {
+        "korean": "수업 시간 동안",
+        "bangla": "ক্লাস চলাকালীন",
+        "english": "During class"
+      }
+    ],
+    "examples": [
+      {
+        "korean": "한 시간 동안 공부했어요.",
+        "bangla": "এক ঘণ্টা ধরে পড়াশোনা করেছি।",
+        "english": "I studied for one hour."
+      },
+      {
+        "korean": "방학 동안 한국어를 공부했어요.",
+        "bangla": "ছুটির সময় কোরিয়ান পড়েছি।",
+        "english": "I studied Korean during vacation."
+      },
+      {
+        "korean": "한국에서 세 달 동안 살았어요.",
+        "bangla": "কোরিয়ায় তিন মাস বসবাস করেছি।",
+        "english": "I lived in Korea for three months."
+      },
+      {
+        "korean": "한 시간 동안 운동했어요.",
+        "bangla": "এক ঘণ্টা ধরে ব্যায়াম করেছি।",
+        "english": "I exercised for one hour."
+      },
+      {
+        "korean": "일주일 동안 한국에 있었어요.",
+        "bangla": "এক সপ্তাহ ধরে কোরিয়ায় ছিলাম।",
+        "english": "I was in Korea for one week."
+      }
+    ]
+  },
+  "comparisons": {
+    "eul_ttae_vs_neun_dongan": {
+      "table": [
+        {
+          "grammar": "-(으)ㄹ 때",
+          "main_focus": "When an event or situation happens",
+          "example": "공부할 때"
+        },
+        {
+          "grammar": "-는 동안",
+          "main_focus": "The period during which an action continues",
+          "example": "공부하는 동안"
+        }
+      ],
+      "examples": [
+        {
+          "korean": "공부할 때 커피를 마셔요.",
+          "english": "I drink coffee when I study.",
+          "bangla": "পড়ার সময় কফি খাই।"
+        },
+        {
+          "korean": "공부하는 동안 음악을 들어요.",
+          "english": "I listen to music while studying.",
+          "bangla": "পড়াশোনা চলাকালীন গান শুনি।"
+        },
+        {
+          "korean": "친구를 만날 때 커피를 마셔요.",
+          "meaning": "I drink coffee when I meet my friend."
+        },
+        {
+          "korean": "친구를 만나는 동안 이야기했어요.",
+          "meaning": "We talked while spending time with my friend."
+        }
+      ],
+      "adjective_restriction": "Use -(으)ㄹ 때 with ordinary descriptive adjectives (힘들 때 쉬어요. ✅ / 힘드는 동안 쉬어요. ❌).",
+      "event_vs_period_vs_before": [
+        "집에 도착할 때 전화하세요. — Call me when you arrive home. (event/moment)",
+        "제가 집에 있는 동안 전화하세요. — Call me while I am at home. (continuing period)",
+        "집에 도착하기 전에 전화하세요. — Call me before arriving home. (before an event)"
+      ]
+    },
+    "myeonseo_vs_neun_dongan": {
+      "examples": [
+        {
+          "korean": "음악을 들으면서 공부해요.",
+          "english": "I study while listening to music."
+        },
+        {
+          "korean": "공부하는 동안 음악을 들어요.",
+          "english": "I listen to music during my study time."
+        }
+      ],
+      "notes": [
+        "-(으)면서 connects two simultaneous actions, generally with the same subject.",
+        "-는 동안 emphasizes the period during which something happens; the subjects can be different (e.g., 제가 공부하는 동안 동생은 게임을 해요.)."
+      ]
+    }
+  },
+  "vocabulary": [
+    { "korean": "기다리다", "english": "To wait", "bangla": "অপেক্ষা করা" },
+    { "korean": "일하다", "english": "To work", "bangla": "কাজ করা" },
+    {
+      "korean": "보내다",
+      "english": "To spend / send",
+      "bangla": "সময় কাটানো / পাঠানো"
+    },
+    { "korean": "여행하다", "english": "To travel", "bangla": "ভ্রমণ করা" },
+    { "korean": "방학", "english": "Vacation", "bangla": "ছুটি" },
+    { "korean": "휴가", "english": "Holiday / leave", "bangla": "ছুটি" },
+    { "korean": "계속", "english": "Continuously", "bangla": "অবিরত" },
+    { "korean": "잠깐", "english": "Briefly", "bangla": "অল্প সময়" },
+    { "korean": "동안", "english": "During / for", "bangla": "সময় ধরে" },
+    { "korean": "머무르다", "english": "To stay", "bangla": "অবস্থান করা" },
+    { "korean": "요리하다", "english": "To cook", "bangla": "রান্না করা" },
+    { "korean": "청소하다", "english": "To clean", "bangla": "পরিষ্কার করা" },
+    { "korean": "수업", "english": "Class", "bangla": "ক্লাস" },
+    { "korean": "동생", "english": "Younger sibling", "bangla": "ছোট ভাই/বোন" },
+    {
+      "korean": "준비하다",
+      "english": "To prepare",
+      "bangla": "প্রস্তুতি নেওয়া"
+    }
+  ],
+  "natural_conversations": [
+    {
+      "title": "Conversation 1",
+      "lines": [
+        {
+          "speaker": "민수",
+          "korean": "주말 동안 뭐 했어요?",
+          "english": "What did you do during the weekend?"
+        },
+        {
+          "speaker": "지수",
+          "korean": "집에서 쉬었어요.",
+          "english": "I rested at home."
+        },
+        {
+          "speaker": "민수",
+          "korean": "쉬는 동안 뭐 했어요?",
+          "english": "What did you do while resting?"
+        },
+        {
+          "speaker": "지수",
+          "korean": "영화를 보고 음악도 들었어요.",
+          "english": "I watched movies and listened to music."
+        },
+        {
+          "speaker": "민수",
+          "korean": "얼마나 쉬었어요?",
+          "english": "How long did you rest?"
+        },
+        {
+          "speaker": "지수",
+          "korean": "하루 종일 쉬었어요.",
+          "english": "I rested all day."
+        }
+      ],
+      "new_expression": "하루 종일 = all day / সারাদিন"
+    },
+    {
+      "title": "Conversation 2",
+      "lines": [
+        {
+          "speaker": "민수",
+          "korean": "어제 뭐 했어요?",
+          "english": "What did you do yesterday?"
+        },
+        {
+          "speaker": "지수",
+          "korean": "친구를 기다리는 동안 책을 읽었어요.",
+          "english": "I read a book while waiting for my friend."
+        },
+        {
+          "speaker": "민수",
+          "korean": "얼마나 기다렸어요?",
+          "english": "How long did you wait?"
+        },
+        {
+          "speaker": "지수",
+          "korean": "한 시간 동안 기다렸어요.",
+          "english": "I waited for one hour."
+        },
+        {
+          "speaker": "민수",
+          "korean": "기다릴 때 지루하지 않았어요?",
+          "english": "Weren't you bored while waiting?"
+        },
+        {
+          "speaker": "지수",
+          "korean": "아니요. 책을 읽어서 괜찮았어요.",
+          "english": "No. I was fine because I read a book."
+        }
+      ],
+      "notes": [
+        "기다리는 동안 = during the waiting period.",
+        "한 시간 동안 = for one hour.",
+        "기다릴 때 = when waiting."
+      ]
+    }
+  ],
+  "pronunciation_practice": [
+    {
+      "korean": "공부하는 동안 음악을 들어요.",
+      "romanization": "gongbuhaneun dongan eumageul deureoyo"
+    },
+    {
+      "korean": "친구를 기다리는 동안 책을 읽어요.",
+      "romanization": "Chingureul gidarineun dongan chaegeul ilgeoyo.",
+      "bangla_approx": "চিংগুরুল কিদারিনুন দোঙআন চেগুল ইলগওয়ো।"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "incorrect": "공부하 동안",
+      "correct": "공부하는 동안",
+      "why": "Add 는 to the verb stem."
+    },
+    {
+      "incorrect": "먹는 후에",
+      "correct": "먹은 후에",
+      "why": "After eating uses Lesson 40's pattern."
+    },
+    {
+      "incorrect": "한 시간에 동안",
+      "correct": "한 시간 동안",
+      "why": "Don't add 에 here."
+    },
+    {
+      "incorrect": "공부하면서 동안",
+      "correct": "공부하는 동안",
+      "why": "Don't combine the two patterns this way."
+    }
+  ],
+  "guided_practice": [
+    { "prompt": "공부하다 → 공부______", "answer": "공부하는 동안" },
+    { "prompt": "기다리다 → 기다리______", "answer": "기다리는 동안" },
+    { "prompt": "한 시간 + ______", "answer": "한 시간 동안" },
+    { "prompt": "일주일 + ______", "answer": "일주일 동안" },
+    { "prompt": "자다 → 자______", "answer": "자는 동안" }
+  ],
+  "quiz": [
+    {
+      "question": "What is the correct form of 일하다 + 동안?",
+      "options": ["일하는 동안", "일할 동안", "일한는 동안"],
+      "answer": "일하는 동안"
+    },
+    {
+      "question": "What does 세 시간 동안 mean?",
+      "options": ["Three hours ago", "For three hours", "After three hours"],
+      "answer": "For three hours"
+    },
+    {
+      "question": "Which sentence means 'I listen to music while studying'?",
+      "options": [
+        "공부하기 전에 음악을 들어요.",
+        "공부한 후에 음악을 들어요.",
+        "공부하는 동안 음악을 들어요."
+      ],
+      "answer": "공부하는 동안 음악을 들어요."
+    },
+    {
+      "question": "Can -는 동안 be used when two clauses have different subjects?",
+      "options": ["Yes", "No"],
+      "answer": "Yes"
+    },
+    {
+      "question": "Which pattern emphasizes two simultaneous actions by the same subject?",
+      "options": ["-기 전에", "-(으)면서", "-(으)ㄴ 후에"],
+      "answer": "-(으)면서"
+    },
+    {
+      "question": "What is the correct form of 공부하다 + 동안?",
+      "options": ["공부는 동안", "공부하는 동안", "공부한 동안"],
+      "answer": "공부하는 동안"
+    },
+    {
+      "question": "Which sentence means 'I exercised for one hour'?",
+      "options": [
+        "한 시간 동안 운동했어요.",
+        "한 시간 운동하는 때예요.",
+        "한 시간 운동하기 전에요."
+      ],
+      "answer": "한 시간 동안 운동했어요."
+    },
+    {
+      "question": "Which expression is normally correct with the adjective 힘들다?",
+      "options": ["힘드는 동안", "힘들는 동안", "힘들 때"],
+      "answer": "힘들 때"
+    },
+    {
+      "question": "What does 친구를 기다리는 동안 mean?",
+      "options": [
+        "Before meeting a friend",
+        "While waiting for a friend",
+        "After meeting a friend"
+      ],
+      "answer": "While waiting for a friend"
+    },
+    {
+      "question": "Which is more natural for 'Call me when you arrive'?",
+      "options": [
+        "도착하는 동안 전화하세요.",
+        "도착할 때 전화하세요.",
+        "도착한 동안 전화하세요."
+      ],
+      "answer": "도착할 때 전화하세요."
+    }
+  ],
+  "writing_challenge": [
+    "I studied for two hours.",
+    "I listen to music while working.",
+    "My younger sibling plays games while I study.",
+    "I stayed in Korea for three months.",
+    "I read books during vacation.",
+    "My younger brother watches TV while I work.",
+    "I waited for my friend for two hours.",
+    "I rest when I am tired."
+  ],
+  "cumulative_grammar_tracker": [
+    {
+      "lesson": "37",
+      "grammar": "-(으)ㄹ래요",
+      "meaning": "Intention / willingness"
+    },
+    { "lesson": "38", "grammar": "-아/어야 해요", "meaning": "Must / have to" },
+    {
+      "lesson": "39",
+      "grammar": "-(으)면서",
+      "meaning": "While doing simultaneously"
+    },
+    { "lesson": "40", "grammar": "-기 전에", "meaning": "Before" },
+    { "lesson": "40", "grammar": "-(으)ㄴ 후에", "meaning": "After" },
+    { "lesson": "41", "grammar": "-(으)ㄹ 때", "meaning": "When" },
+    {
+      "lesson": "42",
+      "grammar": "-는 동안",
+      "meaning": "During / throughout a continuing period"
+    }
+  ],
+  "next_lesson_note": [
+    "Lesson 43: -아/어 보다 — trying something or having an experience (e.g., 한국 음식을 먹어 봤어요.)",
+    "Lesson 43: -(으)면 (If / When) — conditional sentences (e.g., 시간이 있으면 공부해요.)"
+  ],
+  "references": [
+    "EPS-TOPIK — -는 동안 and comparison with -(으)ㄹ 때: https://epstopik.hrdkorea.or.kr/epstopik/eps_klt/ebook_pdf/1.%20%EC%9E%90%EA%B0%80%ED%95%99%EC%8A%B5%EC%9A%A9_%ED%91%9C%EC%A4%80%ED%95%9C%EA%B5%AD%EC%96%B42_%EC%98%81%EC%96%B4%EA%B6%8C_%EB%82%B4%EC%A7%80.pdf",
+    "National Institute of Korean Language — Korean grammar teaching material: https://www.korean.go.kr/common/download.do?book_seq=284&c_file_name=422cb2da-bab2-4e51-b9c1-85ebf185e61b_0.pdf&downGubun=bookDataView&file_path=bookData&o_file_name=%ED%95%9C%EA%B5%AD%EC%96%B4%EC%A7%84%ED%9D%A5-02-7.pdf"
+  ]
+}

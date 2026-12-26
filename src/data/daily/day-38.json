@@ -1,0 +1,302 @@
+{
+  "id": 38,
+  "series": "Daily Korean",
+  "lesson_number": "38",
+  "level": "A2 · Beginner to lower-intermediate",
+  "title": "Obligation and necessity with -아/어야 해요",
+  "focus": "Grammar + everyday conversation",
+  "todays_goals": [
+    "I have to study.",
+    "You must go.",
+    "I need to practise Korean.",
+    "I don't have to work today."
+  ],
+  "main_grammar": {
+    "pattern": "-아/어야 해요",
+    "structure": "Verb stem + 아/어야 해요",
+    "english": "must, have to, need to",
+    "bangla": "করতে হবে, করা প্রয়োজন, অবশ্যই করতে হবে",
+    "conjugation_rules": {
+      "rule_a_a_or_o": {
+        "rule": "Stem's last vowel is ㅏ or ㅗ → 아야 해요",
+        "table": [
+          {
+            "dictionary_form": "가다 (go)",
+            "stem": "가",
+            "correct_form": "가야 해요"
+          },
+          {
+            "dictionary_form": "오다 (come)",
+            "stem": "오",
+            "correct_form": "와야 해요"
+          },
+          {
+            "dictionary_form": "보다 (see)",
+            "stem": "보",
+            "correct_form": "봐야 해요"
+          },
+          {
+            "dictionary_form": "살다 (live)",
+            "stem": "살",
+            "correct_form": "살아야 해요"
+          }
+        ]
+      },
+      "rule_b_other_vowels": {
+        "rule": "Other vowels → 어야 해요",
+        "table": [
+          {
+            "dictionary_form": "먹다 (eat)",
+            "stem": "먹",
+            "correct_form": "먹어야 해요"
+          },
+          {
+            "dictionary_form": "읽다 (read)",
+            "stem": "읽",
+            "correct_form": "읽어야 해요"
+          },
+          {
+            "dictionary_form": "마시다 (drink)",
+            "stem": "마시",
+            "correct_form": "마셔야 해요"
+          },
+          {
+            "dictionary_form": "배우다 (learn)",
+            "stem": "배우",
+            "correct_form": "배워야 해요"
+          }
+        ]
+      },
+      "rule_c_hada": {
+        "rule": "하다 → 해야 해요 (not 하야 해요)",
+        "examples": [
+          "공부하다 → 공부해야 해요",
+          "운동하다 → 운동해야 해요",
+          "일하다 → 일해야 해요",
+          "청소하다 → 청소해야 해요"
+        ]
+      }
+    }
+  },
+  "everyday_examples": [
+    {
+      "korean": "한국어를 공부해야 해요.",
+      "romanization": "Hangugeoreul gongbuhaeya haeyo.",
+      "bangla": "আমাকে কোরিয়ান পড়তে হবে।",
+      "english": "I have to study Korean."
+    },
+    {
+      "korean": "밥을 먹어야 해요.",
+      "romanization": "Babeul meogeoya haeyo.",
+      "bangla": "আমাকে ভাত খেতে হবে।",
+      "english": "I have to eat."
+    },
+    {
+      "korean": "학교에 가야 해요.",
+      "romanization": "Hakgyoe gaya haeyo.",
+      "bangla": "আমাকে স্কুলে যেতে হবে।",
+      "english": "I have to go to school."
+    },
+    {
+      "korean": "일찍 일어나야 해요.",
+      "romanization": "Iljjik ireonaya haeyo.",
+      "bangla": "আমাকে সকালে তাড়াতাড়ি উঠতে হবে।",
+      "english": "I have to wake up early."
+    },
+    {
+      "korean": "내일 일해야 해요.",
+      "romanization": "Naeil ilhaeya haeyo.",
+      "bangla": "আমাকে আগামীকাল কাজ করতে হবে।",
+      "english": "I have to work tomorrow."
+    }
+  ],
+  "no_obligation": {
+    "patterns": ["안 + verb + 아/어도 돼요", "verb + 지 않아도 돼요"],
+    "table": [
+      {
+        "korean": "오늘 공부하지 않아도 돼요.",
+        "english": "You don't have to study today.",
+        "bangla": "আজ পড়তে হবে না।"
+      },
+      {
+        "korean": "지금 안 가도 돼요.",
+        "english": "You don't have to go now.",
+        "bangla": "এখন যেতে হবে না।"
+      },
+      {
+        "korean": "밥을 먹지 않아도 돼요.",
+        "english": "You don't have to eat.",
+        "bangla": "খেতে হবে না।"
+      }
+    ],
+    "distinction": [
+      "가야 해요 = I have to go.",
+      "안 가도 돼요 = I don't have to go.",
+      "가면 안 돼요 = I must not go / Going is prohibited."
+    ]
+  },
+  "prohibition": {
+    "structure": "Verb stem + (으)면 안 돼요",
+    "meaning": "must not / should not / not allowed",
+    "examples": [
+      "여기에서 담배를 피우면 안 돼요. — You must not smoke here.",
+      "늦으면 안 돼요. — You must not be late.",
+      "여기에서 사진을 찍으면 안 돼요. — You must not take photos here."
+    ],
+    "comparison_table": [
+      { "expression": "공부해야 해요.", "meaning": "I have to study." },
+      {
+        "expression": "공부하지 않아도 돼요.",
+        "meaning": "I don't have to study."
+      },
+      { "expression": "공부하면 안 돼요.", "meaning": "I must not study." }
+    ]
+  },
+  "pronunciation_practice": {
+    "korean": "공부해야 해요",
+    "romanization": "gongbuhaeya haeyo",
+    "notes": [
+      "The written form has 해야 해요; don't drop the second 해요.",
+      "읽어야 해요: final consonants in 읽 follow Korean sound-linking rules.",
+      "가야 해요: the two parts connect smoothly.",
+      "해야 해요: pronounce both syllables of the ending clearly."
+    ]
+  },
+  "vocabulary": [
+    { "korean": "숙제", "english": "Homework", "bangla": "বাড়ির কাজ" },
+    { "korean": "시험", "english": "Exam", "bangla": "পরীক্ষা" },
+    {
+      "korean": "준비하다",
+      "english": "To prepare",
+      "bangla": "প্রস্তুতি নেওয়া"
+    },
+    { "korean": "연습하다", "english": "To practise", "bangla": "অনুশীলন করা" },
+    { "korean": "일어나다", "english": "To wake up", "bangla": "ঘুম থেকে ওঠা" },
+    { "korean": "자다", "english": "To sleep", "bangla": "ঘুমানো" },
+    { "korean": "청소하다", "english": "To clean", "bangla": "পরিষ্কার করা" },
+    {
+      "korean": "약속",
+      "english": "Appointment / promise",
+      "bangla": "প্রতিশ্রুতি / দেখা করার সময়"
+    },
+    { "korean": "늦다", "english": "To be late", "bangla": "দেরি হওয়া" },
+    { "korean": "기다리다", "english": "To wait", "bangla": "অপেক্ষা করা" }
+  ],
+  "natural_conversation": {
+    "lines": [
+      {
+        "speaker": "수진",
+        "korean": "오늘 뭐 해야 해요?",
+        "english": "What do you have to do today?"
+      },
+      {
+        "speaker": "민호",
+        "korean": "숙제를 해야 해요.",
+        "english": "I have to do my homework."
+      },
+      {
+        "speaker": "수진",
+        "korean": "그럼 언제 만날 수 있어요?",
+        "english": "Then when can we meet?"
+      },
+      {
+        "speaker": "민호",
+        "korean": "저녁에는 만날 수 있어요.",
+        "english": "I can meet in the evening."
+      },
+      {
+        "speaker": "수진",
+        "korean": "좋아요. 늦으면 안 돼요!",
+        "english": "Great. You mustn't be late!"
+      },
+      {
+        "speaker": "민호",
+        "korean": "네, 알겠어요!",
+        "english": "Yes, understood!"
+      }
+    ],
+    "grammar_notes": [
+      "해야 해요 — obligation.",
+      "만날 수 있어요 — possibility.",
+      "늦으면 안 돼요 — prohibition."
+    ]
+  },
+  "guided_practice": [
+    {
+      "prompt": "I have to study Korean.",
+      "answer": "한국어를 공부해야 해요."
+    },
+    { "prompt": "I have to drink water.", "answer": "물을 마셔야 해요." },
+    {
+      "prompt": "I don't have to go today.",
+      "answer": "오늘은 가지 않아도 돼요."
+    },
+    { "prompt": "You must not be late.", "answer": "늦으면 안 돼요." },
+    {
+      "prompt": "I have to prepare for the exam.",
+      "answer": "시험을 준비해야 해요."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is the correct form of 공부하다?",
+      "options": ["공부하야 해요", "공부해야 해요", "공부어야 해요"]
+    },
+    {
+      "question": "What does 가야 해요 mean?",
+      "options": ["I can go.", "I don't have to go.", "I have to go."]
+    },
+    {
+      "question": "Which means 'I don't have to eat'?",
+      "options": ["먹으면 안 돼요.", "먹지 않아도 돼요.", "먹어야 해요."]
+    },
+    {
+      "question": "Which means 'You must not be late'?",
+      "options": ["늦어도 돼요.", "늦어야 해요.", "늦으면 안 돼요."]
+    },
+    {
+      "question": "Choose the correct form of 마시다.",
+      "options": ["마셔야 해요", "마시야 해요", "마시어야 해요"]
+    }
+  ],
+  "cumulative_revision": [
+    { "grammar": "Present", "korean": "공부해요", "meaning": "I study." },
+    {
+      "grammar": "Negative",
+      "korean": "공부 안 해요",
+      "meaning": "I don't study."
+    },
+    {
+      "grammar": "Inability",
+      "korean": "공부 못 해요",
+      "meaning": "I cannot study."
+    },
+    {
+      "grammar": "Future",
+      "korean": "공부할 거예요",
+      "meaning": "I will study."
+    },
+    {
+      "grammar": "Ability",
+      "korean": "공부할 수 있어요",
+      "meaning": "I can study."
+    },
+    {
+      "grammar": "Intention",
+      "korean": "공부할래요",
+      "meaning": "I want to study."
+    },
+    {
+      "grammar": "Obligation",
+      "korean": "공부해야 해요",
+      "meaning": "I have to study."
+    },
+    {
+      "grammar": "No necessity",
+      "korean": "공부하지 않아도 돼요",
+      "meaning": "I don't have to study."
+    }
+  ],
+  "key_point": "Distinguish 해야 해요, 하지 않아도 돼요, and 하면 안 돼요.",
+  "next_lesson": "Lesson 39 — -(으)면서 (while doing something)"
+}

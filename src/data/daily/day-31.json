@@ -1,0 +1,289 @@
+{
+  "id": 31,
+  "series": "Daily Korean",
+  "lesson_number": "31",
+  "level": "A2 · Beginner to lower-intermediate",
+  "title": "Making Suggestions and Offering Help",
+  "focus": "Conversation skills",
+  "todays_grammar": [
+    "-(으)ㄹ까요? — Shall we…? / Shall I…?",
+    "-(으)ㅂ시다 — Let's…",
+    "The difference between a suggestion, an offer, and a future plan."
+  ],
+  "grammar_1_eulkka": {
+    "pattern": "-(으)ㄹ까요?",
+    "suggesting_together": {
+      "lead_example": {
+        "korean": "같이 갈까요?",
+        "bangla_pronunciation": "গাচি গাল্ক্কায়ো?",
+        "english": "Shall we go together?",
+        "bangla": "আমরা কি একসাথে যাব?"
+      },
+      "examples": [
+        {
+          "korean": "같이 먹을까요?",
+          "english": "Shall we eat together?",
+          "bangla": "আমরা কি একসাথে খাব?"
+        },
+        {
+          "korean": "영화를 볼까요?",
+          "english": "Shall we watch a movie?",
+          "bangla": "আমরা কি সিনেমা দেখব?"
+        },
+        {
+          "korean": "지금 시작할까요?",
+          "english": "Shall we start now?",
+          "bangla": "আমরা কি এখন শুরু করব?"
+        },
+        {
+          "korean": "여기에서 기다릴까요?",
+          "english": "Shall we wait here?",
+          "bangla": "আমরা কি এখানে অপেক্ষা করব?"
+        }
+      ]
+    },
+    "offering_help": {
+      "lead_example": {
+        "korean": "제가 도와드릴까요?",
+        "english": "Shall I help you?",
+        "bangla": "আমি কি আপনাকে সাহায্য করব?"
+      },
+      "examples": [
+        "제가 문을 열까요? — Shall I open the door?",
+        "제가 먼저 할까요? — Shall I go first?",
+        "제가 설명해 드릴까요? — Shall I explain it to you?"
+      ],
+      "note": "제가 means \"I\" as the subject. The context tells the listener whether you're proposing a shared action or offering to do something yourself."
+    },
+    "formation": {
+      "table": [
+        { "verb": "가다 (go)", "stem": "가", "result": "갈까요?" },
+        { "verb": "먹다 (eat)", "stem": "먹", "result": "먹을까요?" },
+        { "verb": "보다 (watch/see)", "stem": "보", "result": "볼까요?" },
+        { "verb": "마시다 (drink)", "stem": "마시", "result": "마실까요?" },
+        { "verb": "하다 (do)", "stem": "하", "result": "할까요?" },
+        { "verb": "읽다 (read)", "stem": "읽", "result": "읽을까요?" },
+        { "verb": "기다리다 (wait)", "stem": "기다리", "result": "기다릴까요?" }
+      ],
+      "rules": [
+        "Vowel-ending stem → -ㄹ까요?",
+        "Consonant-ending stem → -을까요?",
+        "A stem ending in ㄹ generally keeps its ㄹ and adds 까요?."
+      ]
+    },
+    "pronunciation_note": "In 갈까요?, the ㄲ is a tense consonant. Don't pronounce it like an ordinary soft ㄱ."
+  },
+  "grammar_2_eupsida": {
+    "pattern": "-(으)ㅂ시다",
+    "meaning": "Let's… (more direct than -(으)ㄹ까요?)",
+    "lead_example": {
+      "korean": "같이 공부합시다.",
+      "english": "Let's study together.",
+      "bangla": "চলুন একসাথে পড়াশোনা করি।"
+    },
+    "formation_table": [
+      { "verb": "가다", "rule": "Vowel-ending → ㅂ시다", "result": "갑시다" },
+      { "verb": "보다", "rule": "Vowel-ending → ㅂ시다", "result": "봅시다" },
+      {
+        "verb": "먹다",
+        "rule": "Consonant-ending → 읍시다",
+        "result": "먹읍시다"
+      },
+      {
+        "verb": "읽다",
+        "rule": "Consonant-ending → 읍시다",
+        "result": "읽읍시다"
+      },
+      {
+        "verb": "만들다",
+        "rule": "Remove final ㄹ, add ㅂ시다",
+        "result": "만듭시다"
+      },
+      { "verb": "공부하다", "rule": "하다 → 합시다", "result": "공부합시다" }
+    ],
+    "more_examples": [
+      { "korean": "갑시다.", "english": "Let's go.", "bangla": "চলুন যাই।" },
+      { "korean": "먹읍시다.", "english": "Let's eat.", "bangla": "চলুন খাই।" },
+      {
+        "korean": "영화를 봅시다.",
+        "english": "Let's watch a movie.",
+        "bangla": "চলুন সিনেমা দেখি।"
+      },
+      {
+        "korean": "함께 시작합시다.",
+        "english": "Let's start together.",
+        "bangla": "চলুন একসাথে শুরু করি।"
+      },
+      {
+        "korean": "조금 쉽시다.",
+        "english": "Let's rest a little.",
+        "bangla": "চলুন একটু বিশ্রাম নিই।"
+      }
+    ],
+    "register_warning": "-(으)ㅂ시다 is polite and relatively formal, but it can sound too direct when speaking to a teacher, boss, or someone senior. In those situations, -(으)ㄹ까요? is often a softer choice."
+  },
+  "comparison_three_expressions": [
+    {
+      "korean": "같이 갈까요?",
+      "meaning": "Shall we go together?",
+      "purpose": "Suggestion"
+    },
+    {
+      "korean": "같이 갑시다.",
+      "meaning": "Let's go together.",
+      "purpose": "Direct proposal"
+    },
+    {
+      "korean": "같이 갈 거예요.",
+      "meaning": "We will go together.",
+      "purpose": "Future plan"
+    }
+  ],
+  "vocabulary": [
+    {
+      "korean": "같이",
+      "bangla_pronunciation": "গাচি",
+      "english": "together",
+      "bangla": "একসাথে"
+    },
+    {
+      "korean": "함께",
+      "bangla_pronunciation": "হাম্ক্কে",
+      "english": "together (a little more formal)",
+      "bangla": "একসাথে"
+    },
+    {
+      "korean": "먼저",
+      "bangla_pronunciation": "মঞ্জো",
+      "english": "first",
+      "bangla": "প্রথমে / আগে"
+    },
+    {
+      "korean": "나중에",
+      "bangla_pronunciation": "নাজুংএ",
+      "english": "later",
+      "bangla": "পরে"
+    },
+    {
+      "korean": "시작하다",
+      "bangla_pronunciation": "শিজাকহাদা",
+      "english": "to start",
+      "bangla": "শুরু করা"
+    },
+    {
+      "korean": "쉬다",
+      "bangla_pronunciation": "শুইদা",
+      "english": "to rest",
+      "bangla": "বিশ্রাম নেওয়া"
+    },
+    {
+      "korean": "도와주다",
+      "bangla_pronunciation": "তোয়াজুদা",
+      "english": "to help",
+      "bangla": "সাহায্য করা"
+    }
+  ],
+  "conversation_practice": {
+    "lines": [
+      {
+        "speaker": "민수",
+        "korean": "오늘 뭐 할까요?",
+        "english": "What shall we do today?"
+      },
+      {
+        "speaker": "지훈",
+        "korean": "영화를 볼까요?",
+        "english": "Shall we watch a movie?"
+      },
+      {
+        "speaker": "민수",
+        "korean": "좋아요! 같이 갑시다.",
+        "english": "Sounds good! Let's go together."
+      },
+      {
+        "speaker": "지훈",
+        "korean": "제가 표를 살까요?",
+        "english": "Shall I buy the tickets?"
+      },
+      {
+        "speaker": "민수",
+        "korean": "네, 감사합니다!",
+        "english": "Yes, thank you!"
+      }
+    ],
+    "pronunciation_notes": [
+      "갈까요? — ㄹ followed by tense ㄲ.",
+      "먹을까요? — the final consonant links to the following vowel: [머글까요].",
+      "갑시다 — the ㅅ in 시 is pronounced tense after ㅂ: [갑씨다].",
+      "먹읍시다 — the written final consonant links into the following vowel, with tense pronunciation in the ending: [머급씨다]."
+    ]
+  },
+  "cumulative_revision": [
+    {
+      "topic": "Particle 은/는",
+      "example": "저는 학생이에요.",
+      "meaning": "I am a student."
+    },
+    {
+      "topic": "Particle 을/를",
+      "example": "밥을 먹어요.",
+      "meaning": "I eat rice/food."
+    },
+    {
+      "topic": "Destination 에",
+      "example": "학교에 가요.",
+      "meaning": "I go to school."
+    },
+    { "topic": "Present tense", "example": "공부해요.", "meaning": "I study." },
+    { "topic": "Negation 안", "example": "안 가요.", "meaning": "I don't go." },
+    {
+      "topic": "Inability 못",
+      "example": "못 가요.",
+      "meaning": "I can't go."
+    },
+    { "topic": "Permission", "example": "가도 돼요?", "meaning": "May I go?" },
+    {
+      "topic": "Today's suggestion",
+      "example": "갈까요?",
+      "meaning": "Shall we go?"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "How do you say “Shall we eat together?”",
+      "options": ["같이 먹을까요?", "같이 먹어요.", "같이 먹읍시다?"]
+    },
+    {
+      "question": "Which expression means “Let's go”?",
+      "options": ["갈 거예요.", "갑시다.", "갈까요?"]
+    },
+    {
+      "question": "How do you offer to help someone?",
+      "options": ["제가 도와드릴까요?", "제가 도와드렸어요.", "제가 못 도와요."]
+    },
+    {
+      "question": "Which one describes a future plan rather than a suggestion?",
+      "options": ["같이 갈까요?", "같이 갑시다.", "같이 갈 거예요."]
+    },
+    {
+      "question": "What is the correct form of 공부하다 with -(으)ㅂ시다?",
+      "options": ["공부읍시다", "공부합시다", "공부갈까요"]
+    }
+  ],
+  "speaking_and_writing_assignment": [
+    "Shall we study together?",
+    "Shall I help you?",
+    "Let's eat first.",
+    "Shall we watch a movie later?",
+    "Let's start now."
+  ],
+  "bonus_challenge": "Make a short three-line conversation in Korean where one person suggests an activity, the other agrees, and the first offers to help.",
+  "learning_targets": [
+    "Make a polite suggestion using -(으)ㄹ까요?.",
+    "Offer to help someone.",
+    "Make a direct proposal using -(으)ㅂ시다.",
+    "Distinguish suggestions from future plans.",
+    "Recognize these forms in everyday conversations."
+  ],
+  "next_lesson": "Lesson 32: -고 싶어요 and -고 싶어 해요: expressing what you want to do and describing what another person wants to do."
+}

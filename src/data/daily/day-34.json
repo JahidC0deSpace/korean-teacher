@@ -1,0 +1,323 @@
+{
+  "id": 34,
+  "series": "Daily Korean",
+  "lesson_number": "34",
+  "level": "A2 · Beginner to lower-intermediate",
+  "title": "Giving Reasons with -(으)니까",
+  "focus": "Practical grammar",
+  "main_grammar": {
+    "pattern": "-(으)니까",
+    "meaning": "Because / Since",
+    "structure": "Reason + -(으)니까 + Result",
+    "lead_examples": [
+      {
+        "korean": "피곤하니까 집에서 쉴 거예요.",
+        "english": "Since I'm tired, I'll rest at home.",
+        "bangla": "ক্লান্ত বলে বাসায় বিশ্রাম নেব।"
+      },
+      {
+        "korean": "시간이 없으니까 빨리 가요.",
+        "english": "Since we don't have time, let's go quickly.",
+        "bangla": "সময় নেই, তাই তাড়াতাড়ি যাই।"
+      }
+    ],
+    "formation_rules": [
+      { "stem_ending": "Vowel", "rule": "-니까", "example": "가다 → 가니까" },
+      {
+        "stem_ending": "Consonant",
+        "rule": "-으니까",
+        "example": "먹다 → 먹으니까"
+      },
+      {
+        "stem_ending": "Final ㄹ",
+        "rule": "Remove ㄹ, add -니까",
+        "example": "살다 → 사니까"
+      },
+      {
+        "stem_ending": "하다",
+        "rule": "-니까",
+        "example": "공부하다 → 공부하니까"
+      }
+    ],
+    "more_examples": [
+      {
+        "dictionary_form": "오다",
+        "connected_form": "오니까",
+        "meaning": "Because someone comes"
+      },
+      {
+        "dictionary_form": "바쁘다",
+        "connected_form": "바쁘니까",
+        "meaning": "Because someone is busy"
+      },
+      {
+        "dictionary_form": "좋다",
+        "connected_form": "좋으니까",
+        "meaning": "Because it is good"
+      },
+      {
+        "dictionary_form": "읽다",
+        "connected_form": "읽으니까",
+        "meaning": "Because someone reads"
+      },
+      {
+        "dictionary_form": "만들다",
+        "connected_form": "만드니까",
+        "meaning": "Because someone makes"
+      },
+      {
+        "dictionary_form": "춥다",
+        "connected_form": "추우니까",
+        "meaning": "Because it is cold (ㅂ-irregular)"
+      },
+      {
+        "dictionary_form": "어렵다",
+        "connected_form": "어려우니까",
+        "meaning": "Because it is difficult (ㅂ-irregular)"
+      }
+    ]
+  },
+  "a_eoseo_vs_eunikka": {
+    "key_examples": [
+      {
+        "type": "Reason + ordinary result",
+        "korean": "비가 와서 집에 있어요.",
+        "english": "It's raining, so I'm staying home.",
+        "bangla": "বৃষ্টি হচ্ছে, তাই বাসায় আছি।"
+      },
+      {
+        "type": "Reason + suggestion",
+        "korean": "비가 오니까 집에 있어요.",
+        "english": "Since it's raining, let's stay home.",
+        "bangla": "বৃষ্টি হচ্ছে, তাই বাসায় থাকি।"
+      }
+    ],
+    "comparison_table": [
+      {
+        "situation": "Explaining why you are tired",
+        "natural_grammar": "피곤해서 쉬어요."
+      },
+      {
+        "situation": "Suggesting that someone rest",
+        "natural_grammar": "피곤하니까 쉬세요."
+      },
+      {
+        "situation": "Explaining why you didn't go",
+        "natural_grammar": "아파서 못 갔어요."
+      },
+      {
+        "situation": "Telling someone to go because it's late",
+        "natural_grammar": "늦었으니까 가세요."
+      },
+      {
+        "situation": "Explaining why you study",
+        "natural_grammar": "재미있어서 공부해요."
+      },
+      {
+        "situation": "Suggesting studying because it's useful",
+        "natural_grammar": "유용하니까 공부하세요."
+      }
+    ],
+    "nuance": "-아/어서 is generally not used directly before an imperative or proposal in the ordinary reason meaning. -(으)니까 is the safer choice for commands, requests, and suggestions."
+  },
+  "commands_and_requests": {
+    "table": [
+      {
+        "korean": "추우니까 문을 닫으세요.",
+        "english": "Since it's cold, please close the door.",
+        "bangla": "ঠান্ডা, তাই দরজাটা বন্ধ করুন।"
+      },
+      {
+        "korean": "늦었으니까 빨리 가세요.",
+        "english": "Since it's late, please go quickly.",
+        "bangla": "দেরি হয়েছে, তাই তাড়াতাড়ি যান।"
+      },
+      {
+        "korean": "위험하니까 조심하세요.",
+        "english": "Since it's dangerous, please be careful.",
+        "bangla": "বিপজ্জনক, তাই সাবধান থাকুন।"
+      },
+      {
+        "korean": "바쁘니까 나중에 전화하세요.",
+        "english": "Since I'm busy, call later.",
+        "bangla": "ব্যস্ত, তাই পরে ফোন করুন।"
+      },
+      {
+        "korean": "시간이 없으니까 시작합시다.",
+        "english": "Since we don't have time, let's begin.",
+        "bangla": "সময় নেই, তাই চলুন শুরু করি।"
+      }
+    ],
+    "useful_expression": {
+      "korean": "조심하세요.",
+      "english": "Be careful.",
+      "bangla": "সাবধান থাকুন।",
+      "pronunciation": "জোশিমহাসেয়ো।",
+      "examples": ["위험하니까 조심하세요.", "추우니까 따뜻하게 입으세요."]
+    }
+  },
+  "asking_and_answering_why": {
+    "note": "-(으)니까요 is a natural way to give a reason as an answer without repeating the entire sentence.",
+    "pairs": [
+      {
+        "question": "왜 늦었어요? (Why were you late?)",
+        "answer": "길이 막혔으니까요. (Because there was traffic.)"
+      },
+      {
+        "question": "왜 한국어를 공부해요? (Why do you study Korean?)",
+        "answer": "한국 문화가 재미있으니까요. (Because Korean culture is interesting.)"
+      }
+    ]
+  },
+  "vocabulary": [
+    { "korean": "위험하다", "english": "Dangerous", "bangla": "বিপজ্জনক" },
+    {
+      "korean": "조심하다",
+      "english": "To be careful",
+      "bangla": "সাবধান হওয়া"
+    },
+    { "korean": "늦다", "english": "To be late", "bangla": "দেরি হওয়া" },
+    {
+      "korean": "막히다",
+      "english": "To be blocked / congested",
+      "bangla": "আটকে যাওয়া / যানজট হওয়া"
+    },
+    { "korean": "따뜻하다", "english": "Warm", "bangla": "উষ্ণ" },
+    { "korean": "유용하다", "english": "Useful", "bangla": "উপকারী" },
+    {
+      "korean": "필요하다",
+      "english": "To be necessary",
+      "bangla": "প্রয়োজনীয় হওয়া"
+    }
+  ],
+  "pronunciation_practice": [
+    {
+      "korean": "먹으니까",
+      "english_guide": "meo-geu-ni-kka",
+      "bangla_approx": "মগুনিক্কা",
+      "note": "Final ㄱ links to the following vowel."
+    },
+    {
+      "korean": "춥니까",
+      "english_guide": "chum-ni-kka",
+      "bangla_approx": "ছুম্নিক্কা",
+      "note": "Question form of 춥다 (reason form is 추우니까)."
+    },
+    {
+      "korean": "바쁘니까",
+      "english_guide": "ba-ppeu-ni-kka",
+      "bangla_approx": "পাপ্পুনিক্কা",
+      "note": "Pronounce tense ㅃ firmly."
+    }
+  ],
+  "practical_conversation": {
+    "lines": [
+      {
+        "speaker": "민수",
+        "korean": "오늘 왜 일찍 집에 가요?",
+        "english": "Why are you going home early today?"
+      },
+      {
+        "speaker": "지훈",
+        "korean": "내일 시험이 있으니까 일찍 자려고 해요.",
+        "english": "Since I have an exam tomorrow, I intend to sleep early."
+      },
+      {
+        "speaker": "민수",
+        "korean": "그렇군요. 그러면 오늘은 공부를 더 하세요.",
+        "english": "I see. Then study a little more today."
+      },
+      {
+        "speaker": "지훈",
+        "korean": "네, 시간이 없으니까 열심히 공부할게요.",
+        "english": "Yes, since I don't have much time, I'll study hard."
+      }
+    ],
+    "new_expressions": [
+      "시험 — exam",
+      "일찍 — early",
+      "자려고 해요 — intend to sleep",
+      "그렇군요 — I see / I understand",
+      "열심히 — diligently / hard"
+    ]
+  },
+  "guided_practice": [
+    "시간이 없____ 빨리 가세요.",
+    "추____ 따뜻하게 입으세요.",
+    "공부하____ 한국어가 늘어요.",
+    "늦____ 택시를 타세요.",
+    "위험하____ 조심하세요."
+  ],
+  "quiz": [
+    {
+      "question": "Which is correct for “Since it's cold, wear warm clothes”?",
+      "options": [
+        "추워서 따뜻하게 입으세요.",
+        "추우니까 따뜻하게 입으세요.",
+        "춥니까 따뜻하게 입어요."
+      ]
+    },
+    {
+      "question": "How does 먹다 become the reason form?",
+      "options": ["먹니까", "먹으니까", "먹아서"]
+    },
+    {
+      "question": "Which means “Because I'm busy, I'll call later”?",
+      "options": [
+        "바빠서 나중에 전화할게요.",
+        "바쁘니까 나중에 전화할게요.",
+        "바쁘고 나중에 전화할게요."
+      ]
+    },
+    {
+      "question": "What is the correct reason form of 춥다?",
+      "options": ["춥으니까", "추우니까", "추워니까"]
+    },
+    {
+      "question": "Which is a natural answer to 왜 한국어를 공부해요?",
+      "options": [
+        "한국어가 재미있으니까요.",
+        "한국어가 재미있으세요.",
+        "한국어를 재미있으니까요."
+      ]
+    }
+  ],
+  "writing_assignment": [
+    "Since I'm tired, I'll rest at home.",
+    "Since it's cold, please close the window.",
+    "Since I have an exam tomorrow, let's study.",
+    "Since the food is delicious, I want to eat more.",
+    "Since there is traffic, please leave early."
+  ],
+  "cumulative_revision": [
+    { "lesson": "11", "grammar": "Particles", "example": "저는 학생이에요." },
+    {
+      "lesson": "12",
+      "grammar": "Present tense",
+      "example": "한국어를 공부해요."
+    },
+    {
+      "lesson": "13",
+      "grammar": "Negation",
+      "example": "한국어를 안 공부해요."
+    },
+    {
+      "lesson": "32",
+      "grammar": "Desire",
+      "example": "한국어를 공부하고 싶어요."
+    },
+    { "lesson": "33", "grammar": "Reason", "example": "재미있어서 공부해요." },
+    {
+      "lesson": "34",
+      "grammar": "Reason + suggestion",
+      "example": "재미있으니까 공부하세요."
+    }
+  ],
+  "learning_targets": [
+    "Form -(으)니까 correctly.",
+    "Explain why something happens.",
+    "Give commands and make suggestions with a reason.",
+    "Distinguish -아/어서 from -(으)니까."
+  ],
+  "next_lesson": "Lesson 35: -(으)ㄹ 거예요 — talking about future plans, predictions, and what you intend to do."
+}

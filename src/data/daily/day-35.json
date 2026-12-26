@@ -1,0 +1,311 @@
+{
+  "id": 35,
+  "series": "Daily Korean",
+  "lesson_number": "35",
+  "level": "A2 · Beginner to lower-intermediate",
+  "title": "Talking About the Future with -(으)ㄹ 거예요",
+  "focus": "Everyday conversation",
+  "todays_goals": [
+    "I will study tomorrow.",
+    "I will go to Korea next year.",
+    "It will probably rain.",
+    "What will you do this weekend?",
+    "I think Korean will be difficult."
+  ],
+  "main_grammar": {
+    "pattern": "-(으)ㄹ 거예요",
+    "uses": ["A future plan.", "A prediction.", "An intention or expectation."],
+    "formation_rules": [
+      {
+        "verb_stem": "가다 → 가",
+        "rule": "Vowel ending: -ㄹ 거예요",
+        "future_form": "갈 거예요"
+      },
+      {
+        "verb_stem": "먹다 → 먹",
+        "rule": "Consonant ending: -을 거예요",
+        "future_form": "먹을 거예요"
+      },
+      {
+        "verb_stem": "보다 → 보",
+        "rule": "Vowel ending",
+        "future_form": "볼 거예요"
+      },
+      {
+        "verb_stem": "읽다 → 읽",
+        "rule": "Consonant ending",
+        "future_form": "읽을 거예요"
+      },
+      {
+        "verb_stem": "공부하다 → 공부하",
+        "rule": "Vowel ending",
+        "future_form": "공부할 거예요"
+      },
+      {
+        "verb_stem": "만들다 → 만들",
+        "rule": "Remove ㄹ, add 거예요",
+        "future_form": "만들 거예요"
+      },
+      {
+        "verb_stem": "살다 → 살",
+        "rule": "Remove ㄹ, add 거예요",
+        "future_form": "살 거예요"
+      }
+    ],
+    "note": "When the stem ends in ㄹ, you do not add another ㄹ. The existing ㄹ remains."
+  },
+  "future_plans": {
+    "examples": [
+      {
+        "korean": "내일 한국어를 공부할 거예요.",
+        "english": "I will study Korean tomorrow.",
+        "bangla": "আগামীকাল কোরিয়ান পড়ব।",
+        "note": "공부하다 → 공부할 거예요"
+      },
+      {
+        "korean": "주말에 친구를 만날 거예요.",
+        "english": "I will meet my friend on the weekend.",
+        "bangla": "সপ্তাহান্তে বন্ধুর সঙ্গে দেখা করব।",
+        "note": "만나다 → 만날 거예요"
+      },
+      {
+        "korean": "내년에 한국에 갈 거예요.",
+        "english": "I will go to Korea next year.",
+        "bangla": "আগামী বছর কোরিয়ায় যাব।",
+        "note": "가다 → 갈 거예요"
+      },
+      {
+        "korean": "저녁에 영화를 볼 거예요.",
+        "english": "I will watch a movie in the evening.",
+        "bangla": "সন্ধ্যায় সিনেমা দেখব।",
+        "note": "보다 → 볼 거예요"
+      }
+    ],
+    "time_expressions": [
+      { "korean": "내일", "english": "Tomorrow", "bangla": "আগামীকাল" },
+      {
+        "korean": "모레",
+        "english": "The day after tomorrow",
+        "bangla": "পরশু"
+      },
+      { "korean": "오늘 밤", "english": "Tonight", "bangla": "আজ রাতে" },
+      {
+        "korean": "주말에",
+        "english": "On the weekend",
+        "bangla": "সপ্তাহান্তে"
+      },
+      { "korean": "다음 주", "english": "Next week", "bangla": "আগামী সপ্তাহ" },
+      { "korean": "다음 달", "english": "Next month", "bangla": "আগামী মাস" },
+      { "korean": "내년에", "english": "Next year", "bangla": "আগামী বছর" },
+      { "korean": "나중에", "english": "Later", "bangla": "পরে" }
+    ]
+  },
+  "asking_future_plans": {
+    "lead_question": {
+      "korean": "뭐 할 거예요?",
+      "english": "What will you do?",
+      "bangla": "আপনি কী করবেন?",
+      "approx_pronunciation": "মও হাল ক্কয়েয়ো?"
+    },
+    "table": [
+      {
+        "korean": "내일 뭐 할 거예요?",
+        "english": "What will you do tomorrow?",
+        "bangla": "আগামীকাল কী করবেন?"
+      },
+      {
+        "korean": "어디에 갈 거예요?",
+        "english": "Where will you go?",
+        "bangla": "কোথায় যাবেন?"
+      },
+      {
+        "korean": "누구를 만날 거예요?",
+        "english": "Whom will you meet?",
+        "bangla": "কার সঙ্গে দেখা করবেন?"
+      },
+      {
+        "korean": "뭘 먹을 거예요?",
+        "english": "What will you eat?",
+        "bangla": "কী খাবেন?"
+      },
+      {
+        "korean": "언제 올 거예요?",
+        "english": "When will you come?",
+        "bangla": "কখন আসবেন?"
+      }
+    ],
+    "note": "뭘 is the contracted form of 무엇을."
+  },
+  "plans_vs_predictions": {
+    "plan_example": {
+      "korean": "내일 운동할 거예요.",
+      "english": "I will exercise tomorrow."
+    },
+    "prediction_examples": [
+      { "korean": "내일 비가 올 거예요.", "english": "It will rain tomorrow." },
+      {
+        "korean": "날씨가 추울 거예요.",
+        "english": "The weather will be cold."
+      },
+      {
+        "korean": "사람이 많을 거예요.",
+        "english": "There will probably be many people."
+      },
+      {
+        "korean": "시험이 어려울 거예요.",
+        "english": "The exam will probably be difficult."
+      }
+    ]
+  },
+  "negative_future": {
+    "table": [
+      {
+        "positive": "갈 거예요",
+        "negative": "안 갈 거예요",
+        "meaning": "I will not go"
+      },
+      {
+        "positive": "먹을 거예요",
+        "negative": "안 먹을 거예요",
+        "meaning": "I will not eat"
+      },
+      {
+        "positive": "공부할 거예요",
+        "negative": "공부하지 않을 거예요",
+        "meaning": "I will not study"
+      },
+      {
+        "positive": "만날 거예요",
+        "negative": "못 만날 거예요",
+        "meaning": "I won't be able to meet"
+      }
+    ],
+    "comparison": [
+      "내일 안 갈 거예요. — I won't go tomorrow. (decision/intention)",
+      "내일 못 갈 거예요. — I won't be able to go tomorrow. (inability/circumstance)"
+    ]
+  },
+  "pronunciation_practice": [
+    {
+      "korean": "갈 거예요",
+      "english_guide": "gal kkeo-ye-yo",
+      "bangla_approx": "গাল ক্কয়েয়ো",
+      "note": "ㄹ remains audible; ㄱ in 거 becomes tense."
+    },
+    {
+      "korean": "먹을 거예요",
+      "english_guide": "meo-geul kkeo-ye-yo",
+      "bangla_approx": "মগল ক্কয়েয়ো",
+      "note": "Final ㄱ in 먹 links to 을."
+    },
+    {
+      "korean": "공부할 거예요",
+      "english_guide": "gong-bu-hal kkeo-ye-yo",
+      "bangla_approx": "গংবুহাল ক্কয়েয়ো",
+      "note": "Keep final ㄹ in 할 clear."
+    }
+  ],
+  "useful_conversation": {
+    "lines": [
+      {
+        "speaker": "민수",
+        "korean": "이번 주말에 뭐 할 거예요?",
+        "english": "What will you do this weekend?"
+      },
+      {
+        "speaker": "지훈",
+        "korean": "친구를 만나고 영화를 볼 거예요.",
+        "english": "I'll meet a friend and watch a movie."
+      },
+      {
+        "speaker": "민수",
+        "korean": "어디에서 영화를 볼 거예요?",
+        "english": "Where will you watch the movie?"
+      },
+      {
+        "speaker": "지훈",
+        "korean": "영화관에서 볼 거예요. 같이 갈래요?",
+        "english": "I'll watch it at the cinema. Would you like to go together?"
+      }
+    ],
+    "new_vocabulary": [
+      "이번 — this",
+      "영화관 — cinema",
+      "같이 — together",
+      "갈래요? — Would you like to go?"
+    ],
+    "note": "-(으)ㄹ래요? asks about someone's willingness or preference."
+  },
+  "grammar_comparison": [
+    { "korean": "한국에 가요.", "meaning": "I go to Korea." },
+    { "korean": "한국에 안 가요.", "meaning": "I don't go to Korea." },
+    { "korean": "한국에 가고 싶어요.", "meaning": "I want to go to Korea." },
+    { "korean": "한국에 갈까요?", "meaning": "Shall we go to Korea?" },
+    { "korean": "한국에 갈 거예요.", "meaning": "I will go to Korea." },
+    { "korean": "한국에 가니까요.", "meaning": "Because I'm going to Korea." }
+  ],
+  "guided_practice": [
+    "가다 → ______",
+    "먹다 → ______",
+    "공부하다 → ______",
+    "만들다 → ______",
+    "읽다 → ______"
+  ],
+  "quiz": [
+    {
+      "question": "How do you say “I will study tomorrow”?",
+      "options": [
+        "내일 공부하고 싶어요.",
+        "내일 공부할 거예요.",
+        "내일 공부했어요."
+      ]
+    },
+    {
+      "question": "What is the correct future form of 먹다?",
+      "options": ["먹ㄹ 거예요", "먹을 거예요", "먹아요 거예요"]
+    },
+    {
+      "question": "What does 비가 올 거예요 mean?",
+      "options": ["It rained.", "It is raining.", "It will rain."]
+    },
+    {
+      "question": "Which sentence means “I won't be able to go tomorrow”?",
+      "options": [
+        "내일 안 갈 거예요.",
+        "내일 못 갈 거예요.",
+        "내일 가고 싶어요."
+      ]
+    },
+    {
+      "question": "What is the correct future form of 살다?",
+      "options": ["살을 거예요", "살 거예요", "사을 거예요"]
+    }
+  ],
+  "writing_assignment": [
+    "I will learn Korean tomorrow.",
+    "I will meet my friend next week.",
+    "I want to go to Korea next year.",
+    "It will probably be cold tomorrow.",
+    "I won't be able to study tonight."
+  ],
+  "cumulative_revision": [
+    { "lesson": "11", "grammar": "Particles", "example": "저는 학생이에요." },
+    { "lesson": "12", "grammar": "Present tense", "example": "공부해요." },
+    { "lesson": "13", "grammar": "Negation", "example": "안 가요 / 못 가요." },
+    { "lesson": "32", "grammar": "Desire", "example": "가고 싶어요." },
+    { "lesson": "33", "grammar": "Reason", "example": "피곤해서 쉬어요." },
+    {
+      "lesson": "34",
+      "grammar": "Reason + suggestion",
+      "example": "피곤하니까 쉬세요."
+    },
+    { "lesson": "35", "grammar": "Future", "example": "내일 갈 거예요." }
+  ],
+  "learning_targets": [
+    "Form future expressions with -(으)ㄹ 거예요.",
+    "Describe plans and predictions.",
+    "Ask about another person's future plans.",
+    "Express negative future intentions and inability."
+  ],
+  "next_lesson": "Lesson 36: -(으)ㄹ 수 있다/없다 — ability and possibility"
+}

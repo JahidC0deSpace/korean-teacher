@@ -1,0 +1,283 @@
+{
+  "id": 30,
+  "series": "Daily Korean",
+  "lesson_number": "30",
+  "level": "A2 · Elementary",
+  "title": "Asking Permission and Giving Permission",
+  "todays_goals": [
+    "May I come in?",
+    "Can I sit here?",
+    "You may use this.",
+    "You must not take photographs here.",
+    "Is it okay if I ask something?"
+  ],
+  "main_pattern": "-아/어도 되다",
+  "basic_grammar": {
+    "meaning": "Means that an action is permitted or allowed.",
+    "bangla_note": "কোনো কাজ করার অনুমতি আছে কি না, অথবা কোনো কাজ করা যেতে পারে কি না বোঝায়।",
+    "structure": "Verb stem + 아/어도 돼요",
+    "spelling_note": "돼요 comes from 되다. It is not written 되요.",
+    "lead_examples": [
+      {
+        "korean": "들어가도 돼요?",
+        "romanization": "deureogado dwaeyo",
+        "bangla": "আমি কি ভিতরে প্রবেশ করতে পারি?",
+        "english": "May I come in?"
+      },
+      {
+        "korean": "여기 앉아도 돼요?",
+        "romanization": "yeogi anjado dwaeyo",
+        "bangla": "আমি কি এখানে বসতে পারি?",
+        "english": "May I sit here?"
+      },
+      {
+        "korean": "사용해도 돼요.",
+        "romanization": "sayonghaedo dwaeyo",
+        "bangla": "ব্যবহার করা যাবে।",
+        "english": "You may use it."
+      }
+    ],
+    "formation": {
+      "table": [
+        { "verb": "가다", "stem": "가", "correct_form": "가도 돼요" },
+        { "verb": "먹다", "stem": "먹", "correct_form": "먹어도 돼요" },
+        { "verb": "보다", "stem": "보", "correct_form": "봐도 돼요" },
+        { "verb": "마시다", "stem": "마시", "correct_form": "마셔도 돼요" },
+        { "verb": "하다", "stem": "하", "correct_form": "해도 돼요" },
+        { "verb": "읽다", "stem": "읽", "correct_form": "읽어도 돼요" },
+        { "verb": "쓰다", "stem": "쓰", "correct_form": "써도 돼요" },
+        {
+          "verb": "기다리다",
+          "stem": "기다리",
+          "correct_form": "기다려도 돼요"
+        }
+      ],
+      "examples": [
+        "물을 마셔도 돼요? — May I drink water?",
+        "이 책을 읽어도 돼요? — May I read this book?",
+        "사진을 찍어도 돼요? — May I take a photograph?",
+        "여기에서 기다려도 돼요? — May I wait here?"
+      ]
+    }
+  },
+  "giving_permission": [
+    {
+      "korean": "네, 들어와도 돼요.",
+      "bangla": "হ্যাঁ, ভিতরে আসতে পারেন।",
+      "english": "Yes, you may come in."
+    },
+    {
+      "korean": "여기 앉아도 돼요.",
+      "bangla": "এখানে বসতে পারেন।",
+      "english": "You may sit here."
+    },
+    {
+      "korean": "제 컴퓨터를 사용해도 돼요.",
+      "bangla": "আপনি আমার কম্পিউটার ব্যবহার করতে পারেন।",
+      "english": "You may use my computer."
+    }
+  ],
+  "prohibition": {
+    "structure": "Verb stem + (으)면 안 돼요",
+    "meaning": "Must not / Not allowed.",
+    "examples": [
+      {
+        "korean": "여기에서 담배를 피우면 안 돼요.",
+        "bangla": "এখানে ধূমপান করা যাবে না।",
+        "english": "You must not smoke here."
+      },
+      {
+        "korean": "사진을 찍으면 안 돼요.",
+        "bangla": "ছবি তোলা নিষেধ।",
+        "english": "You must not take pictures."
+      },
+      {
+        "korean": "여기에서 먹으면 안 돼요.",
+        "bangla": "এখানে খাওয়া যাবে না।",
+        "english": "You must not eat here."
+      },
+      {
+        "korean": "학교에 늦으면 안 돼요.",
+        "bangla": "স্কুলে দেরি করা যাবে না।",
+        "english": "You must not be late for school."
+      }
+    ]
+  },
+  "asking_politely": {
+    "words": ["실례지만 (excuse me)", "혹시 (by any chance)"],
+    "examples": [
+      "실례지만, 질문해도 돼요? — Excuse me, may I ask a question?",
+      "혹시 여기 앉아도 돼요? — May I sit here, by any chance?",
+      "전화해도 돼요? — May I make a phone call?",
+      "잠깐 들어가도 돼요? — May I come in for a moment?"
+    ],
+    "mini_dialogue": [
+      {
+        "speaker": "A",
+        "korean": "실례지만, 여기 앉아도 돼요?",
+        "english": "Excuse me, may I sit here?"
+      },
+      {
+        "speaker": "B",
+        "korean": "네, 앉아도 돼요.",
+        "english": "Yes, you may sit."
+      },
+      {
+        "speaker": "A",
+        "korean": "여기에서 사진을 찍어도 돼요?",
+        "english": "May I take pictures here?"
+      },
+      {
+        "speaker": "B",
+        "korean": "죄송하지만, 사진을 찍으면 안 돼요.",
+        "english": "Sorry, but you must not take pictures."
+      }
+    ]
+  },
+  "no_obligation": {
+    "pattern": "-지 않아도 돼요",
+    "meaning": "You don't have to do something.",
+    "comparison": [
+      { "korean": "가도 돼요.", "meaning": "You may go." },
+      { "korean": "가면 안 돼요.", "meaning": "You must not go." },
+      { "korean": "가지 않아도 돼요.", "meaning": "You don't have to go." }
+    ],
+    "examples": [
+      {
+        "korean": "오늘 학교에 가지 않아도 돼요.",
+        "bangla": "আজ স্কুলে না গেলেও চলবে।",
+        "english": "You don't have to go to school today."
+      },
+      {
+        "korean": "지금 숙제를 하지 않아도 돼요.",
+        "english": "You don't have to do your homework now."
+      },
+      {
+        "korean": "걱정하지 않아도 돼요.",
+        "english": "You don't have to worry."
+      }
+    ],
+    "distinction": [
+      "Not allowed = -(으)면 안 돼요.",
+      "Not necessary = -지 않아도 돼요."
+    ]
+  },
+  "vocabulary": [
+    { "korean": "허락", "english": "Permission", "bangla": "অনুমতি" },
+    { "korean": "허락하다", "english": "To permit", "bangla": "অনুমতি দেওয়া" },
+    { "korean": "금지", "english": "Prohibition", "bangla": "নিষেধ" },
+    { "korean": "들어가다", "english": "To enter", "bangla": "প্রবেশ করা" },
+    { "korean": "앉다", "english": "To sit", "bangla": "বসা" },
+    { "korean": "찍다", "english": "To take a picture", "bangla": "ছবি তোলা" },
+    { "korean": "사용하다", "english": "To use", "bangla": "ব্যবহার করা" },
+    { "korean": "빌리다", "english": "To borrow", "bangla": "ধার নেওয়া" },
+    {
+      "korean": "질문하다",
+      "english": "To ask a question",
+      "bangla": "প্রশ্ন করা"
+    },
+    { "korean": "기다리다", "english": "To wait", "bangla": "অপেক্ষা করা" },
+    { "korean": "조용히", "english": "Quietly", "bangla": "নীরবে" },
+    { "korean": "여기", "english": "Here", "bangla": "এখানে" },
+    { "korean": "잠깐", "english": "For a moment", "bangla": "একটু সময়" },
+    { "korean": "괜찮다", "english": "To be okay", "bangla": "ঠিক থাকা" },
+    {
+      "korean": "위험하다",
+      "english": "To be dangerous",
+      "bangla": "বিপজ্জনক হওয়া"
+    }
+  ],
+  "pronunciation_practice": [
+    { "korean": "해도 돼요", "approx": "হ্যেদো দ্বেয়ো", "meaning": "May do" },
+    {
+      "korean": "먹어도 돼요",
+      "approx": "মগোদো দ্বেয়ো",
+      "meaning": "May eat"
+    },
+    {
+      "korean": "가면 안 돼요",
+      "approx": "গামিয়ন আন দ্বেয়ো",
+      "meaning": "Must not go"
+    },
+    {
+      "korean": "찍으면 안 돼요",
+      "approx": "চিগুমিয়ন আন দ্বেয়ো",
+      "meaning": "Must not photograph"
+    },
+    {
+      "korean": "하지 않아도 돼요",
+      "approx": "হাজি আনাদো দ্বেয়ো",
+      "meaning": "Don't have to do"
+    }
+  ],
+  "guided_practice": [
+    "May I come in?",
+    "Can I drink water?",
+    "You may sit here.",
+    "You must not smoke here.",
+    "May I use your phone?",
+    "You don't have to come tomorrow.",
+    "May I ask a question?",
+    "You must not take pictures here.",
+    "You don't have to worry.",
+    "Can I read this book?"
+  ],
+  "quiz": [
+    {
+      "question": "What does -아/어도 돼요 mean?",
+      "options": ["Must do", "May do / Is it okay to do?", "Cannot do"]
+    },
+    {
+      "question": "How do you say 'May I eat?'",
+      "options": ["먹어도 돼요?", "먹으면 안 돼요?", "먹지 않아도 돼요?"]
+    },
+    {
+      "question": "What does 사진을 찍으면 안 돼요 mean?",
+      "options": [
+        "You may take pictures",
+        "You must not take pictures",
+        "You don't have to take pictures"
+      ]
+    },
+    {
+      "question": "What does 가지 않아도 돼요 mean?",
+      "options": ["You must not go", "You don't have to go", "You can go"]
+    },
+    {
+      "question": "Choose the correct form of 하다.",
+      "options": ["하아도 돼요", "해도 돼요", "하여도 돼요 only"]
+    },
+    {
+      "question": "How do you politely ask to sit here?",
+      "options": [
+        "여기 앉아도 돼요?",
+        "여기 앉으면 안 돼요.",
+        "여기 앉지 않아도 돼요."
+      ]
+    }
+  ],
+  "cumulative_revision": [
+    { "lesson": "28", "grammar": "-(으)려고 해요", "function": "Planning" },
+    { "lesson": "29", "grammar": "-(으)ㄹ 수 있어요", "function": "Ability" },
+    { "lesson": "30", "grammar": "-아/어도 돼요", "function": "Permission" },
+    { "lesson": "30", "grammar": "-(으)면 안 돼요", "function": "Prohibition" },
+    {
+      "lesson": "30",
+      "grammar": "-지 않아도 돼요",
+      "function": "No obligation"
+    }
+  ],
+  "final_reading_exercise": {
+    "korean": "저는 한국어를 공부하고 있어요. 한국어 책을 읽어도 돼요. 하지만 수업 중에는 사진을 찍으면 안 돼요. 모르는 것이 있으면 선생님에게 질문해도 돼요. 숙제가 많으면 오늘 다 하지 않아도 돼요.",
+    "bangla": "আমি কোরিয়ান ভাষা পড়াশোনা করছি। কোরিয়ান বই পড়তে পারি। কিন্তু ক্লাস চলাকালীন ছবি তোলা নিষেধ। কিছু না বুঝলে শিক্ষককে প্রশ্ন করতে পারি। হোমওয়ার্ক বেশি থাকলে আজ সব শেষ না করলেও চলবে।",
+    "english": "I'm studying Korean. I am allowed to read Korean books. However, I must not take pictures during class. If there's something I don't understand, I can ask the teacher. If there is a lot of homework, I don't have to finish everything today."
+  },
+  "independent_assignment": [
+    "Ask permission to do something.",
+    "Give someone permission.",
+    "Explain something that is prohibited.",
+    "Explain something you don't have to do.",
+    "Ask your teacher a polite question."
+  ],
+  "next_lesson": "Lesson 31 — Making Suggestions with -(으)ㄹ까요? and -(으)ㅂ시다"
+}

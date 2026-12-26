@@ -1,0 +1,340 @@
+{
+  "id": 43,
+  "series": "Daily Korean",
+  "lesson_number": "43",
+  "level": "A2 · Beginner to lower-intermediate",
+  "title": "Conditional sentences: -(으)면",
+  "focus": "Grammar · Conditions · Everyday speaking",
+  "todays_goals": [
+    "If I have time, I'll study Korean.",
+    "If it rains, I'll stay home.",
+    "If you are tired, take a rest.",
+    "If I learn Korean well, I'll visit Korea."
+  ],
+  "main_grammar": {
+    "pattern": "-(으)면",
+    "english": "if / when",
+    "bangla": "যদি / যখন",
+    "structure": "Condition + -(으)면 + Result",
+    "bangla_structure_note": "যদি শর্তটি পূরণ হয় → তাহলে ফলাফল ঘটবে।",
+    "lead_example": {
+      "korean": "시간이 있으면 공부해요.",
+      "english": "If I have time, I study."
+    },
+    "formation_rules": [
+      { "stem_ending": "Vowel", "rule": "+ 면", "example": "가다 → 가면" },
+      { "stem_ending": "ㄹ", "rule": "+ 면", "example": "살다 → 살면" },
+      {
+        "stem_ending": "Other consonant",
+        "rule": "+ 으면",
+        "example": "먹다 → 먹으면"
+      }
+    ],
+    "examples_table": [
+      {
+        "dictionary_form": "가다",
+        "conditional_form": "가면",
+        "meaning": "If I go"
+      },
+      {
+        "dictionary_form": "오다",
+        "conditional_form": "오면",
+        "meaning": "If I come"
+      },
+      {
+        "dictionary_form": "먹다",
+        "conditional_form": "먹으면",
+        "meaning": "If I eat"
+      },
+      {
+        "dictionary_form": "읽다",
+        "conditional_form": "읽으면",
+        "meaning": "If I read"
+      },
+      {
+        "dictionary_form": "있다",
+        "conditional_form": "있으면",
+        "meaning": "If there is / if I have"
+      },
+      {
+        "dictionary_form": "없다",
+        "conditional_form": "없으면",
+        "meaning": "If there isn't / if I don't have"
+      },
+      {
+        "dictionary_form": "만들다",
+        "conditional_form": "만들면",
+        "meaning": "If I make"
+      },
+      {
+        "dictionary_form": "공부하다",
+        "conditional_form": "공부하면",
+        "meaning": "If I study"
+      }
+    ],
+    "note": "ㄹ-ending verbs are special. Do not add 으면 to them."
+  },
+  "sentence_building": [
+    {
+      "title": "If I have time",
+      "korean": "시간이 있으면 한국어를 공부해요.",
+      "bangla": "সময় থাকলে কোরিয়ান পড়ি।",
+      "english": "If I have time, I study Korean.",
+      "breakdown": [
+        "시간 = time",
+        "있다 = to exist / have",
+        "있으면 = if there is / if I have",
+        "한국어를 = Korean (object)",
+        "공부해요 = study"
+      ]
+    },
+    {
+      "title": "If it rains",
+      "korean": "비가 오면 집에 있을 거예요.",
+      "bangla": "বৃষ্টি হলে বাসায় থাকব।",
+      "english": "If it rains, I'll stay home.",
+      "note": "Combines with the future tense from Lesson 35."
+    },
+    {
+      "title": "If you are tired",
+      "korean": "피곤하면 쉬세요.",
+      "bangla": "ক্লান্ত হলে বিশ্রাম নিন।",
+      "english": "If you are tired, please rest.",
+      "note": "쉬세요 is a polite suggestion or instruction."
+    },
+    {
+      "title": "If I go to Korea",
+      "korean": "한국에 가면 한국 음식을 먹고 싶어요.",
+      "bangla": "কোরিয়ায় গেলে কোরিয়ান খাবার খেতে চাই।",
+      "english": "If I go to Korea, I want to eat Korean food.",
+      "note": "Combines Lesson 12 (에), Lesson 32 (-고 싶어요), and Lesson 43 (-(으)면)."
+    }
+  ],
+  "with_adjectives": {
+    "table": [
+      {
+        "adjective": "좋다",
+        "conditional_form": "좋으면",
+        "meaning": "If it's good"
+      },
+      {
+        "adjective": "바쁘다",
+        "conditional_form": "바쁘면",
+        "meaning": "If busy"
+      },
+      {
+        "adjective": "춥다",
+        "conditional_form": "추우면",
+        "meaning": "If it's cold"
+      },
+      {
+        "adjective": "덥다",
+        "conditional_form": "더우면",
+        "meaning": "If it's hot"
+      },
+      {
+        "adjective": "어렵다",
+        "conditional_form": "어려우면",
+        "meaning": "If it's difficult"
+      },
+      {
+        "adjective": "재미있다",
+        "conditional_form": "재미있으면",
+        "meaning": "If it's interesting"
+      }
+    ],
+    "b_irregular_note": "ㅂ changes to 우 before this vowel-initial ending (춥다 → 추우면, 덥다 → 더우면, 어렵다 → 어려우면).",
+    "examples": [
+      {
+        "korean": "날씨가 좋으면 공원에 가요.",
+        "bangla": "আবহাওয়া ভালো থাকলে পার্কে যাই।",
+        "english": "If the weather is good, I go to the park."
+      },
+      {
+        "korean": "너무 더우면 에어컨을 켜요.",
+        "bangla": "খুব গরম হলে এসি চালু করি।",
+        "english": "If it's too hot, I turn on the air conditioner."
+      }
+    ]
+  },
+  "d_irregular_verb": {
+    "verb": "듣다 (to listen) → 들으면 (if I listen)",
+    "example": {
+      "korean": "음악을 들으면 기분이 좋아져요.",
+      "bangla": "গান শুনলে মন ভালো হয়ে যায়।",
+      "english": "When I listen to music, my mood improves."
+    },
+    "note": "Not 듣으면. The ㄷ changes to ㄹ before this vowel-initial ending."
+  },
+  "comparison_eumyeon_vs_eul_ttae": [
+    {
+      "pattern": "-(으)면",
+      "meaning": "If / when a condition is met",
+      "example": "시간이 있으면 전화해요. (If you have time, call me.)"
+    },
+    {
+      "pattern": "-(으)ㄹ 때",
+      "meaning": "At the time something happens",
+      "example": "시간이 있을 때 전화해요. (Call me when you have time.)"
+    }
+  ],
+  "wish_expression": {
+    "pattern": "-(으)면 좋겠어요",
+    "english": "It would be nice if... / I hope...",
+    "bangla": "...হলে ভালো হতো / আশা করি...",
+    "examples": [
+      {
+        "korean": "한국어를 잘하면 좋겠어요.",
+        "bangla": "কোরিয়ান ভালোভাবে বলতে পারলে ভালো হতো।",
+        "english": "I hope I can speak Korean well."
+      },
+      {
+        "korean": "내일 날씨가 좋으면 좋겠어요.",
+        "bangla": "আশা করি আগামীকাল আবহাওয়া ভালো থাকবে।",
+        "english": "I hope the weather is nice tomorrow."
+      }
+    ]
+  },
+  "vocabulary": [
+    { "korean": "비", "english": "Rain", "bangla": "বৃষ্টি" },
+    { "korean": "날씨", "english": "Weather", "bangla": "আবহাওয়া" },
+    { "korean": "시간", "english": "Time", "bangla": "সময়" },
+    { "korean": "돈", "english": "Money", "bangla": "টাকা" },
+    {
+      "korean": "건강하다",
+      "english": "To be healthy",
+      "bangla": "সুস্থ থাকা"
+    },
+    {
+      "korean": "피곤하다",
+      "english": "To be tired",
+      "bangla": "ক্লান্ত হওয়া"
+    },
+    { "korean": "춥다", "english": "To be cold", "bangla": "ঠান্ডা হওয়া" },
+    { "korean": "덥다", "english": "To be hot", "bangla": "গরম হওয়া" },
+    { "korean": "늦다", "english": "To be late", "bangla": "দেরি হওয়া" },
+    { "korean": "성공하다", "english": "To succeed", "bangla": "সফল হওয়া" },
+    { "korean": "연락하다", "english": "To contact", "bangla": "যোগাযোগ করা" },
+    {
+      "korean": "조심하다",
+      "english": "To be careful",
+      "bangla": "সাবধান হওয়া"
+    }
+  ],
+  "natural_conversation": {
+    "lines": [
+      {
+        "speaker": "민수",
+        "korean": "주말에 뭐 할 거예요?",
+        "english": "What will you do on the weekend?"
+      },
+      {
+        "speaker": "지수",
+        "korean": "날씨가 좋으면 친구하고 공원에 갈 거예요.",
+        "english": "If the weather is good, I'll go to the park with my friend."
+      },
+      {
+        "speaker": "민수",
+        "korean": "비가 오면요?",
+        "english": "What if it rains?"
+      },
+      {
+        "speaker": "지수",
+        "korean": "비가 오면 집에서 영화를 볼 거예요.",
+        "english": "If it rains, I'll watch a movie at home."
+      },
+      {
+        "speaker": "민수",
+        "korean": "시간이 있으면 저도 같이 가도 돼요?",
+        "english": "If I have time, may I come along too?"
+      },
+      { "speaker": "지수", "korean": "물론이죠!", "english": "Of course!" }
+    ],
+    "expressions": [
+      "주말 = weekend",
+      "같이 = together",
+      "물론이죠 = of course",
+      "영화를 보다 = to watch a movie"
+    ]
+  },
+  "pronunciation_practice": {
+    "korean": "비가 오면 집에 있을 거예요.",
+    "romanization": "biga omyeon jibe isseul geoyeyo",
+    "notes": [
+      "오면 has a smooth connection between 오 and 면.",
+      "있을 contains a tense final consonant sequence; don't pronounce each written letter separately.",
+      "거예요 is the standard spelling. Avoid writing 거에요."
+    ]
+  },
+  "guided_practice": [
+    { "dictionary_form": "먹다", "target": "If I eat", "answer": "먹으면" },
+    { "dictionary_form": "가다", "target": "If I go", "answer": "가면" },
+    { "dictionary_form": "읽다", "target": "If I read", "answer": "읽으면" },
+    { "dictionary_form": "살다", "target": "If I live", "answer": "살면" },
+    {
+      "dictionary_form": "춥다",
+      "target": "If it is cold",
+      "answer": "추우면"
+    },
+    { "dictionary_form": "듣다", "target": "If I listen", "answer": "들으면" }
+  ],
+  "quiz": [
+    {
+      "question": "What is the conditional form of 먹다?",
+      "options": ["먹면", "먹으면", "먹ㄹ면"],
+      "answer": "먹으면"
+    },
+    {
+      "question": "What is the correct form of 살다?",
+      "options": ["살으면", "사으면", "살면"],
+      "answer": "살면"
+    },
+    {
+      "question": "What is the correct ㅂ-irregular form of 춥다?",
+      "options": ["춥으면", "추우면", "추면"],
+      "answer": "추우면"
+    },
+    {
+      "question": "Which means 'If it rains, I'll stay home'?",
+      "options": [
+        "비가 오면 집에 있을 거예요.",
+        "비가 올 때 집에 있었어요.",
+        "비가 오기 전에 집에 갈 거예요."
+      ],
+      "answer": "비가 오면 집에 있을 거예요."
+    },
+    {
+      "question": "What is the correct form of 듣다?",
+      "options": ["듣으면", "들으면", "들ㄹ면"],
+      "answer": "들으면"
+    }
+  ],
+  "writing_challenge": [
+    "If I have money, I'll buy a new phone.",
+    "If the weather is cold, I'll drink hot coffee.",
+    "If I am tired, I rest at home.",
+    "If I go to Korea, I want to meet Korean friends.",
+    "If I learn Korean well, I'll be happy."
+  ],
+  "cumulative_revision": [
+    { "lesson": "35", "grammar": "-(으)ㄹ 거예요", "meaning": "Future" },
+    { "lesson": "37", "grammar": "-(으)ㄹ래요", "meaning": "Intention" },
+    { "lesson": "38", "grammar": "-아/어야 해요", "meaning": "Obligation" },
+    {
+      "lesson": "39",
+      "grammar": "-(으)면서",
+      "meaning": "Simultaneous actions"
+    },
+    { "lesson": "40", "grammar": "-기 전에", "meaning": "Before" },
+    { "lesson": "40", "grammar": "-(으)ㄴ 후에", "meaning": "After" },
+    { "lesson": "41", "grammar": "-(으)ㄹ 때", "meaning": "When" },
+    { "lesson": "42", "grammar": "-는 동안", "meaning": "During" },
+    { "lesson": "43", "grammar": "-(으)면", "meaning": "If / when" }
+  ],
+  "next_lesson": "Lesson 44: -아/어도 (Even if / Even though)",
+  "references": [
+    "National Institute of Korean Language — -(으)면 grammar explanation and examples.",
+    "HRD Korea EPS-TOPIK — -(으)면 form and exercises.",
+    "Sogang University — Korean conditional grammar."
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "id": 40,
+  "series": "Daily Korean",
+  "lesson_number": "40",
+  "level": "A2 · Beginner to lower-intermediate",
+  "title": "Before and after an action: -기 전에 and -(으)ㄴ 후에",
+  "focus": "Grammar + daily routines",
+  "todays_goals": [
+    "I wash my hands before eating.",
+    "I sleep after studying.",
+    "I exercise before going to work.",
+    "After arriving home, I take a shower."
+  ],
+  "before_doing": {
+    "pattern": "-기 전에",
+    "structure": "Verb stem + 기 전에",
+    "english": "before doing something",
+    "bangla": "কোনো কাজ করার আগে",
+    "rule": "Remove 다 and add 기 전에 (no vowel/consonant rules required).",
+    "table": [
+      {
+        "dictionary_form": "먹다",
+        "correct_form": "먹기 전에",
+        "meaning": "Before eating"
+      },
+      {
+        "dictionary_form": "가다",
+        "correct_form": "가기 전에",
+        "meaning": "Before going"
+      },
+      {
+        "dictionary_form": "공부하다",
+        "correct_form": "공부하기 전에",
+        "meaning": "Before studying"
+      },
+      {
+        "dictionary_form": "자다",
+        "correct_form": "자기 전에",
+        "meaning": "Before sleeping"
+      },
+      {
+        "dictionary_form": "운동하다",
+        "correct_form": "운동하기 전에",
+        "meaning": "Before exercising"
+      },
+      {
+        "dictionary_form": "읽다",
+        "correct_form": "읽기 전에",
+        "meaning": "Before reading"
+      }
+    ],
+    "examples": [
+      {
+        "korean": "밥을 먹기 전에 손을 씻어요.",
+        "bangla": "ভাত খাওয়ার আগে হাত ধুই।",
+        "english": "I wash my hands before eating."
+      },
+      {
+        "korean": "자기 전에 책을 읽어요.",
+        "bangla": "ঘুমানোর আগে বই পড়ি।",
+        "english": "I read a book before sleeping."
+      },
+      {
+        "korean": "학교에 가기 전에 아침을 먹어요.",
+        "bangla": "স্কুলে যাওয়ার আগে সকালের খাবার খাই।",
+        "english": "I eat breakfast before going to school."
+      },
+      {
+        "korean": "운동하기 전에 물을 마셔요.",
+        "bangla": "ব্যায়াম করার আগে পানি পান করি।",
+        "english": "I drink water before exercising."
+      }
+    ]
+  },
+  "after_doing": {
+    "pattern": "-(으)ㄴ 후에",
+    "structure": "Verb stem + (으)ㄴ 후에",
+    "english": "after doing something",
+    "bangla": "কোনো কাজ করার পরে",
+    "rules": [
+      "Vowel-ending stem: + ㄴ 후에",
+      "Consonant-ending stem: + 은 후에",
+      "ㄹ-ending stem: drops ㄹ before ㄴ (만들다 → 만든 후에, 살다 → 산 후에)"
+    ],
+    "table": [
+      {
+        "dictionary_form": "가다",
+        "correct_form": "간 후에",
+        "meaning": "After going"
+      },
+      {
+        "dictionary_form": "오다",
+        "correct_form": "온 후에",
+        "meaning": "After coming"
+      },
+      {
+        "dictionary_form": "먹다",
+        "correct_form": "먹은 후에",
+        "meaning": "After eating"
+      },
+      {
+        "dictionary_form": "읽다",
+        "correct_form": "읽은 후에",
+        "meaning": "After reading"
+      },
+      {
+        "dictionary_form": "공부하다",
+        "correct_form": "공부한 후에",
+        "meaning": "After studying"
+      },
+      {
+        "dictionary_form": "만들다",
+        "correct_form": "만든 후에",
+        "meaning": "After making"
+      }
+    ],
+    "examples": [
+      {
+        "korean": "밥을 먹은 후에 커피를 마셔요.",
+        "bangla": "খাওয়ার পরে কফি পান করি।",
+        "english": "I drink coffee after eating."
+      },
+      {
+        "korean": "숙제를 한 후에 쉬어요.",
+        "bangla": "বাড়ির কাজ করার পরে বিশ্রাম নিই।",
+        "english": "I rest after doing homework."
+      },
+      {
+        "korean": "집에 온 후에 샤워해요.",
+        "bangla": "বাসায় আসার পরে গোসল করি।",
+        "english": "I take a shower after coming home."
+      },
+      {
+        "korean": "책을 읽은 후에 자요.",
+        "bangla": "বই পড়ার পরে ঘুমাই।",
+        "english": "I sleep after reading a book."
+      }
+    ]
+  },
+  "alternative_after": {
+    "pattern": "-(으)ㄴ 다음에",
+    "meaning": "after doing something (similar to -(으)ㄴ 후에)",
+    "examples": [
+      "밥을 먹은 다음에 공부해요. — I study after eating.",
+      "학교에 간 다음에 친구를 만나요. — I meet my friend after going to school."
+    ],
+    "note": "후에 = after; 다음에 = after / next."
+  },
+  "compare_before_after_while": {
+    "table": [
+      {
+        "grammar": "-기 전에",
+        "meaning": "Before doing",
+        "example": "먹기 전에"
+      },
+      {
+        "grammar": "-(으)ㄴ 후에",
+        "meaning": "After doing",
+        "example": "먹은 후에"
+      },
+      {
+        "grammar": "-(으)면서",
+        "meaning": "While doing",
+        "example": "먹으면서"
+      }
+    ],
+    "examples": [
+      "먹기 전에 공부해요. — I study before eating.",
+      "먹은 후에 공부해요. — I study after eating.",
+      "먹으면서 공부해요. — I study while eating."
+    ]
+  },
+  "pronunciation_practice": {
+    "korean": "밥을 먹은 후에 커피를 마셔요.",
+    "romanization": "babeul meogeun hue keopireul masyeoyo",
+    "notes": [
+      "먹은 connects naturally across its syllables.",
+      "후에 has two clear vowel sounds; don't rush them into one.",
+      "마셔요 is the contracted polite form of 마시다."
+    ]
+  },
+  "vocabulary": [
+    { "korean": "손", "english": "Hand", "bangla": "হাত" },
+    { "korean": "씻다", "english": "To wash", "bangla": "ধোয়া" },
+    { "korean": "샤워하다", "english": "To shower", "bangla": "গোসল করা" },
+    {
+      "korean": "아침",
+      "english": "Morning / breakfast",
+      "bangla": "সকাল / সকালের খাবার"
+    },
+    {
+      "korean": "준비하다",
+      "english": "To prepare",
+      "bangla": "প্রস্তুতি নেওয়া"
+    },
+    { "korean": "끝나다", "english": "To finish", "bangla": "শেষ হওয়া" },
+    { "korean": "시작하다", "english": "To start", "bangla": "শুরু করা" },
+    { "korean": "도착하다", "english": "To arrive", "bangla": "পৌঁছানো" },
+    { "korean": "쉬다", "english": "To rest", "bangla": "বিশ্রাম নেওয়া" },
+    { "korean": "잠을 자다", "english": "To sleep", "bangla": "ঘুমানো" }
+  ],
+  "natural_conversation": {
+    "lines": [
+      {
+        "speaker": "수진",
+        "korean": "아침에 일어나서 뭐 해요?",
+        "english": "What do you do after waking up in the morning?"
+      },
+      {
+        "speaker": "민호",
+        "korean": "일어난 후에 세수해요.",
+        "english": "After waking up, I wash my face."
+      },
+      {
+        "speaker": "수진",
+        "korean": "세수한 후에 아침을 먹어요?",
+        "english": "Do you eat breakfast after washing your face?"
+      },
+      {
+        "speaker": "민호",
+        "korean": "네. 아침을 먹기 전에 물을 마셔요.",
+        "english": "Yes. I drink water before eating breakfast."
+      },
+      {
+        "speaker": "수진",
+        "korean": "아침을 먹은 후에 뭐 해요?",
+        "english": "What do you do after breakfast?"
+      },
+      {
+        "speaker": "민호",
+        "korean": "학교에 가요.",
+        "english": "I go to school."
+      }
+    ],
+    "new_vocabulary": ["일어나다 = to wake up", "세수하다 = to wash one's face"]
+  },
+  "guided_practice": [
+    {
+      "prompt": "I read a book before sleeping.",
+      "answer": "자기 전에 책을 읽어요."
+    },
+    {
+      "prompt": "I drink water after exercising.",
+      "answer": "운동한 후에 물을 마셔요."
+    },
+    {
+      "prompt": "I wash my hands before eating.",
+      "answer": "밥을 먹기 전에 손을 씻어요."
+    },
+    {
+      "prompt": "I rest after studying Korean.",
+      "answer": "한국어를 공부한 후에 쉬어요."
+    },
+    {
+      "prompt": "I meet my friend after arriving at school.",
+      "answer": "학교에 도착한 후에 친구를 만나요."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is the correct form of 먹다 for 'before eating'?",
+      "options": ["먹은 전에", "먹기 전에", "먹는 전에"]
+    },
+    {
+      "question": "What is the correct form of 공부하다 for 'after studying'?",
+      "options": ["공부하기 후에", "공부한 후에", "공부는 후에"]
+    },
+    {
+      "question": "Which sentence means 'I wash my hands before eating'?",
+      "options": [
+        "밥을 먹은 후에 손을 씻어요.",
+        "밥을 먹으면서 손을 씻어요.",
+        "밥을 먹기 전에 손을 씻어요."
+      ]
+    },
+    {
+      "question": "What is the correct form of 만들다 for 'after making'?",
+      "options": ["만들은 후에", "만든 후에", "만들ㄴ 후에"]
+    },
+    {
+      "question": "Which grammar means 'while doing something'?",
+      "options": ["-기 전에", "-(으)ㄴ 후에", "-(으)면서"]
+    }
+  ],
+  "cumulative_revision": [
+    { "lesson": "37", "grammar": "-(으)ㄹ래요", "example": "갈래요" },
+    { "lesson": "38", "grammar": "-아/어야 해요", "example": "가야 해요" },
+    { "lesson": "39", "grammar": "-(으)면서", "example": "가면서" },
+    { "lesson": "40", "grammar": "-기 전에", "example": "가기 전에" },
+    { "lesson": "40", "grammar": "-(으)ㄴ 후에", "example": "간 후에" }
+  ],
+  "writing_challenge": "Write a short daily routine in Korean using at least three of today's expressions (e.g., before breakfast, after breakfast, and before sleeping).",
+  "next_lesson": "Lesson 41 — -(으)ㄹ 때 (when / at the time of)"
+}

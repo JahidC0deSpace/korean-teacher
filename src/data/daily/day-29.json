@@ -1,0 +1,437 @@
+{
+  "id": 29,
+  "series": "Daily Korean",
+  "lesson_number": "29",
+  "level": "A2 · Elementary",
+  "title": "Expressing Ability and Inability with -(으)ㄹ 수 있다 / 없다",
+  "subtitle": "আজ আমরা শিখব কীভাবে কোরিয়ান ভাষায় বলতে হয় আমি পারি, আমি পারি না, তুমি কি পারো, এবং কোনো কাজ করা সম্ভব বা অসম্ভব।",
+  "todays_goals": [
+    "I can speak Korean.",
+    "I cannot swim.",
+    "Can you read Hangul?",
+    "I can understand a little Korean.",
+    "I cannot go tomorrow because I'm busy."
+  ],
+  "main_pattern": "-(으)ㄹ 수 있어요 / 없어요",
+  "basic_grammar": {
+    "meaning": "The word 수 means a way, method, or possibility.",
+    "positive_structure": "Verb stem + (으)ㄹ 수 있어요 (Can / be able to / possible)",
+    "negative_structure": "Verb stem + (으)ㄹ 수 없어요 (Cannot / be unable to / impossible)",
+    "lead_examples": [
+      {
+        "korean": "한국어를 할 수 있어요.",
+        "romanization": "hangugeoreul hal su isseoyo",
+        "bangla": "আমি কোরিয়ান বলতে পারি।",
+        "english": "I can speak Korean."
+      },
+      {
+        "korean": "수영할 수 없어요.",
+        "romanization": "suyeonghal su eopseoyo",
+        "bangla": "আমি সাঁতার কাটতে পারি না।",
+        "english": "I cannot swim."
+      }
+    ],
+    "breakdown": [
+      { "korean": "한국어를", "meaning": "Korean language (object)" },
+      { "korean": "하", "meaning": "Do" },
+      { "korean": "ㄹ 수", "meaning": "Ability / possibility" },
+      { "korean": "있어요", "meaning": "Exists / is possible" }
+    ],
+    "formation": {
+      "rule_a_vowel_stem": {
+        "addition": "-ㄹ 수 있어요",
+        "table": [
+          {
+            "dictionary_form": "가다",
+            "stem": "가",
+            "ability_form": "갈 수 있어요"
+          },
+          {
+            "dictionary_form": "보다",
+            "stem": "보",
+            "ability_form": "볼 수 있어요"
+          },
+          {
+            "dictionary_form": "배우다",
+            "stem": "배우",
+            "ability_form": "배울 수 있어요"
+          },
+          {
+            "dictionary_form": "마시다",
+            "stem": "마시",
+            "ability_form": "마실 수 있어요"
+          },
+          {
+            "dictionary_form": "하다",
+            "stem": "하",
+            "ability_form": "할 수 있어요"
+          },
+          {
+            "dictionary_form": "읽다",
+            "stem": "읽",
+            "ability_form": "읽을 수 있어요"
+          }
+        ],
+        "note": "읽다 is actually consonant-ending, so it follows Rule B, not Rule A."
+      },
+      "rule_b_consonant_stem": {
+        "addition": "-을 수 있어요",
+        "table": [
+          {
+            "dictionary_form": "먹다",
+            "stem": "먹",
+            "ability_form": "먹을 수 있어요"
+          },
+          {
+            "dictionary_form": "읽다",
+            "stem": "읽",
+            "ability_form": "읽을 수 있어요"
+          },
+          {
+            "dictionary_form": "받다",
+            "stem": "받",
+            "ability_form": "받을 수 있어요"
+          },
+          {
+            "dictionary_form": "찾다",
+            "stem": "찾",
+            "ability_form": "찾을 수 있어요"
+          },
+          {
+            "dictionary_form": "입다",
+            "stem": "입",
+            "ability_form": "입을 수 있어요"
+          },
+          {
+            "dictionary_form": "앉다",
+            "stem": "앉",
+            "ability_form": "앉을 수 있어요"
+          }
+        ]
+      },
+      "rule_c_r_final_stem": {
+        "rule": "Attach - 수 있어요 (the ㄹ remains).",
+        "table": [
+          { "dictionary_form": "만들다", "correct_form": "만들 수 있어요" },
+          { "dictionary_form": "살다", "correct_form": "살 수 있어요" },
+          { "dictionary_form": "놀다", "correct_form": "놀 수 있어요" },
+          { "dictionary_form": "열다", "correct_form": "열 수 있어요" }
+        ]
+      },
+      "summary": [
+        "Vowel ending → ㄹ 수",
+        "Consonant ending → 을 수",
+        "ㄹ ending → just 수"
+      ]
+    },
+    "everyday_examples": [
+      {
+        "korean": "한국어를 읽을 수 있어요.",
+        "romanization": "hangugeoreul ilgeul su isseoyo",
+        "bangla": "আমি কোরিয়ান পড়তে পারি।",
+        "english": "I can read Korean."
+      },
+      {
+        "korean": "한글을 쓸 수 있어요.",
+        "romanization": "hangeureul sseul su isseoyo",
+        "bangla": "আমি হাঙ্গুল লিখতে পারি।",
+        "english": "I can write Hangul."
+      },
+      {
+        "korean": "혼자 요리할 수 있어요.",
+        "romanization": "honja yorihal su isseoyo",
+        "bangla": "আমি একা রান্না করতে পারি।",
+        "english": "I can cook alone."
+      },
+      {
+        "korean": "내일 갈 수 없어요.",
+        "romanization": "naeil gal su eopseoyo",
+        "bangla": "আমি আগামীকাল যেতে পারব না।",
+        "english": "I cannot go tomorrow."
+      },
+      {
+        "korean": "한국어를 조금 이해할 수 있어요.",
+        "romanization": "hangugeoreul jogeum ihaehal su isseoyo",
+        "bangla": "আমি কোরিয়ান কিছুটা বুঝতে পারি।",
+        "english": "I can understand a little Korean."
+      }
+    ]
+  },
+  "comparisons": {
+    "mot_vs_eul_su_eopseoyo": [
+      {
+        "expression": "못 가요",
+        "main_emphasis": "I can't go / I'm unable to go"
+      },
+      {
+        "expression": "갈 수 없어요",
+        "main_emphasis": "I am unable to go / It isn't possible to go"
+      }
+    ],
+    "three_way_comparison": [
+      "안 가요 = I don't go / I'm not going.",
+      "못 가요 = I can't go.",
+      "갈 수 없어요 = I cannot go / It is not possible for me to go."
+    ],
+    "jalhada_vs_hal_su_itda": [
+      "할 수 있어요 = Can do it (ability).",
+      "잘해요 = Do it well (skill/proficiency).",
+      "잘할 수 있어요 = Can do it well.",
+      "아직 한국어를 잘하지 못해요. = I'm not good at Korean yet."
+    ]
+  },
+  "asking_about_ability": {
+    "questions": [
+      "한국어를 할 수 있어요? — Can you speak Korean?",
+      "수영할 수 있어요? — Can you swim?",
+      "한글을 읽을 수 있어요? — Can you read Hangul?",
+      "혼자 갈 수 있어요? — Can you go alone?"
+    ],
+    "possible_answers": [
+      {
+        "korean": "네, 할 수 있어요.",
+        "english": "Yes, I can.",
+        "bangla": "হ্যাঁ, পারি।"
+      },
+      {
+        "korean": "아니요, 할 수 없어요.",
+        "english": "No, I cannot.",
+        "bangla": "না, পারি না।"
+      },
+      {
+        "korean": "조금 할 수 있어요.",
+        "english": "I can a little.",
+        "bangla": "একটু পারি।"
+      },
+      {
+        "korean": "아직 못 해요.",
+        "english": "I can't yet.",
+        "bangla": "এখনো পারি না।"
+      }
+    ],
+    "useful_expression": "아직 = Not yet / এখনও (e.g., 한국어를 아직 잘할 수 없어요.)"
+  },
+  "combining_with_previous_lessons": [
+    {
+      "type": "Ability + reason",
+      "korean": "한국어를 배우고 싶어서 매일 공부할 수 있어요.",
+      "english": "I want to learn Korean, so I can study every day."
+    },
+    {
+      "type": "Ability + condition",
+      "korean": "시간이 있으면 한국어를 더 공부할 수 있어요.",
+      "english": "If I have time, I can study Korean more."
+    },
+    {
+      "type": "Ability + intention",
+      "korean": "한국에 가려고 해요. 한국어로 이야기할 수 있도록 연습하려고 해요.",
+      "english": "I'm planning to go to Korea. I'm planning to practise so that I can speak in Korean."
+    },
+    {
+      "type": "Past experience + ability",
+      "korean": "한글을 읽을 수 있지만 한국어를 빠르게 이해하지 못해요.",
+      "english": "I can read Hangul, but I cannot understand Korean quickly."
+    }
+  ],
+  "pronunciation_workshop": [
+    {
+      "korean": "할 수 있어요",
+      "pronunciation": "[할 쑤 이써요]",
+      "romanization": "hal ssu isseoyo",
+      "bangla_approx": "হাল সু ইস্সয়ো",
+      "meaning": "Can do."
+    },
+    {
+      "korean": "먹을 수 있어요",
+      "pronunciation": "[머글 쑤 이써요]",
+      "romanization": "meogeul ssu isseoyo",
+      "bangla_approx": "মগল সু ইস্সয়ো",
+      "meaning": "Can eat."
+    },
+    {
+      "korean": "갈 수 없어요",
+      "pronunciation": "[갈 쑤 업써요]",
+      "romanization": "gal ssu eopseoyo",
+      "bangla_approx": "গাল সু অপ্সয়ো",
+      "meaning": "Cannot go."
+    },
+    {
+      "korean": "읽을 수 있어요",
+      "pronunciation": "[일글 쑤 이써요]",
+      "romanization": "ilgeul ssu isseoyo",
+      "bangla_approx": "ইলগুল সু ইস্সয়ো",
+      "meaning": "Can read."
+    }
+  ],
+  "vocabulary": [
+    { "korean": "수영하다", "english": "To swim", "bangla": "সাঁতার কাটা" },
+    { "korean": "운전하다", "english": "To drive", "bangla": "গাড়ি চালানো" },
+    { "korean": "요리하다", "english": "To cook", "bangla": "রান্না করা" },
+    { "korean": "이해하다", "english": "To understand", "bangla": "বোঝা" },
+    { "korean": "설명하다", "english": "To explain", "bangla": "ব্যাখ্যা করা" },
+    { "korean": "말하다", "english": "To speak", "bangla": "কথা বলা" },
+    { "korean": "읽다", "english": "To read", "bangla": "পড়া" },
+    { "korean": "쓰다", "english": "To write", "bangla": "লেখা" },
+    { "korean": "듣다", "english": "To listen", "bangla": "শোনা" },
+    { "korean": "기억하다", "english": "To remember", "bangla": "মনে রাখা" },
+    { "korean": "도와주다", "english": "To help", "bangla": "সাহায্য করা" },
+    { "korean": "혼자", "english": "Alone", "bangla": "একা" },
+    { "korean": "함께", "english": "Together", "bangla": "একসঙ্গে" },
+    {
+      "korean": "가능하다",
+      "english": "To be possible",
+      "bangla": "সম্ভব হওয়া"
+    },
+    {
+      "korean": "불가능하다",
+      "english": "To be impossible",
+      "bangla": "অসম্ভব হওয়া"
+    }
+  ],
+  "five_practical_sentences": [
+    "저는 운전할 수 있어요. — I can drive.",
+    "저는 한국어를 이해할 수 있어요. — I can understand Korean.",
+    "저는 혼자 요리할 수 없어요. — I cannot cook alone.",
+    "이 문제를 설명할 수 있어요? — Can you explain this problem?",
+    "같이 갈 수 있어요? — Can you go together?"
+  ],
+  "mini_dialogue": {
+    "title": "Talking about abilities",
+    "lines": [
+      {
+        "speaker": "A",
+        "korean": "한국어를 읽을 수 있어요?",
+        "english": "Can you read Korean?"
+      },
+      {
+        "speaker": "B",
+        "korean": "네, 읽을 수 있어요. 하지만 아직 잘 이해하지 못해요.",
+        "english": "Yes, I can read it. But I still can't understand it very well."
+      },
+      {
+        "speaker": "A",
+        "korean": "한국어로 말할 수 있어요?",
+        "english": "Can you speak in Korean?"
+      },
+      {
+        "speaker": "B",
+        "korean": "조금 말할 수 있어요. 더 연습하려고 해요.",
+        "english": "I can speak a little. I'm planning to practise more."
+      },
+      {
+        "speaker": "A",
+        "korean": "아주 좋아요! 계속 연습하세요.",
+        "english": "Very good! Keep practising."
+      }
+    ],
+    "new_expressions": [
+      "하지만 = But",
+      "아직 = Not yet / still",
+      "계속 = Continuously / keep",
+      "연습하세요 = Please practise."
+    ]
+  },
+  "guided_practice": [
+    "I can speak Korean.",
+    "I cannot swim.",
+    "Can you read Hangul?",
+    "I can cook alone.",
+    "I cannot go tomorrow.",
+    "I can understand a little Korean.",
+    "I cannot drive a car.",
+    "Can you help me?",
+    "I want to learn Korean, so I can study every day.",
+    "I can read Korean, but I cannot understand it well yet."
+  ],
+  "quiz": [
+    {
+      "question": "What does -(으)ㄹ 수 있어요 mean?",
+      "options": [
+        "Want to do something",
+        "Can do something",
+        "Have done something"
+      ]
+    },
+    {
+      "question": "Choose the correct form of 먹다.",
+      "options": ["먹ㄹ 수 있어요", "먹을 수 있어요", "먹는 수 있어요"]
+    },
+    {
+      "question": "How do you say 'I cannot go'?",
+      "options": ["안 가고 싶어요", "갈 수 없어요", "간 적이 있어요"]
+    },
+    {
+      "question": "What is the difference between 안 가요 and 못 가요?",
+      "options": [
+        "No difference at all",
+        "안 가요 = don't go; 못 가요 = can't go",
+        "안 가요 = went; 못 가요 = want to go"
+      ]
+    },
+    {
+      "question": "What does 한국어를 잘해요 mean?",
+      "options": [
+        "I can speak Korean",
+        "I'm good at Korean",
+        "I want to learn Korean"
+      ]
+    },
+    {
+      "question": "Which is correct for 만들다?",
+      "options": ["만들을 수 있어요", "만들ㄹ 수 있어요", "만들 수 있어요"]
+    },
+    {
+      "question": "How do you ask 'Can you swim?'",
+      "options": [
+        "수영할 수 있어요?",
+        "수영한 적이 있어요.",
+        "수영하려고 해요."
+      ]
+    }
+  ],
+  "cumulative_revision": [
+    { "lesson": "23", "grammar": "-고 싶어요", "meaning": "Want to" },
+    { "lesson": "24", "grammar": "-아/어서", "meaning": "Because / so" },
+    { "lesson": "25", "grammar": "-지만", "meaning": "But / although" },
+    { "lesson": "26", "grammar": "-(으)면", "meaning": "If / when" },
+    {
+      "lesson": "27",
+      "grammar": "-(으)ㄴ 적이 있어요",
+      "meaning": "Have experienced"
+    },
+    { "lesson": "28", "grammar": "-(으)려고 해요", "meaning": "Plan / intend" },
+    {
+      "lesson": "29",
+      "grammar": "-(으)ㄹ 수 있어요",
+      "meaning": "Can / be able to"
+    }
+  ],
+  "final_reading_challenge": {
+    "korean": "저는 한글을 읽을 수 있어요. 하지만 한국어를 아직 잘 말할 수 없어요. 그래서 매일 한국어를 공부하려고 해요. 시간이 있으면 한국 영화를 볼 수 있어요. 언젠가 한국에 가고 싶어요.",
+    "bangla": "আমি হাঙ্গুল পড়তে পারি। কিন্তু এখনো কোরিয়ান ভাষায় ভালোভাবে কথা বলতে পারি না। তাই প্রতিদিন কোরিয়ান পড়ার পরিকল্পনা করছি। সময় থাকলে কোরিয়ান সিনেমা দেখতে পারি। একদিন কোরিয়ায় যেতে চাই।",
+    "english": "I can read Hangul. However, I cannot speak Korean well yet. So I'm planning to study Korean every day. If I have time, I can watch Korean movies. I want to visit Korea someday.",
+    "patterns": [
+      "읽을 수 있어요 — Ability.",
+      "말할 수 없어요 — Inability.",
+      "공부하려고 해요 — Intention.",
+      "시간이 있으면 — Condition.",
+      "가고 싶어요 — Desire."
+    ]
+  },
+  "independent_speaking_writing_challenge": [
+    "A language you can speak.",
+    "Something you cannot do yet.",
+    "Something you can read or write.",
+    "Something you want to learn.",
+    "Something you are planning to practise."
+  ],
+  "essential_takeaway": [
+    "할 수 있어요 = I can do it.",
+    "할 수 없어요 = I cannot do it.",
+    "못 해요 = I can't do it.",
+    "안 해요 = I don't do it.",
+    "하고 싶어요 = I want to do it.",
+    "하려고 해요 = I intend to do it."
+  ],
+  "next_lesson": "Lesson 30: Giving Permission and Asking Permission with -아/어도 되다"
+}

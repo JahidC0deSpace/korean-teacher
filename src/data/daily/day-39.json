@@ -1,0 +1,222 @@
+{
+  "id": 39,
+  "series": "Daily Korean",
+  "lesson_number": "39",
+  "level": "A2 · Beginner to lower-intermediate",
+  "title": "Doing two things at the same time with -(으)면서",
+  "focus": "Grammar + daily conversation",
+  "todays_goals": [
+    "I study while listening to music.",
+    "I eat while watching television.",
+    "I walk while talking on the phone."
+  ],
+  "main_grammar": {
+    "pattern": "-(으)면서",
+    "structure": "Verb stem + (으)면서",
+    "english": "while doing something",
+    "bangla": "কোনো কাজ করার সময় একই সঙ্গে অন্য কাজ করা",
+    "note": "Two actions performed by the same subject at the same time.",
+    "conjugation_rules": [
+      {
+        "verb_stem_ending": "Vowel",
+        "rule": "+ 면서",
+        "example": "가다 → 가면서"
+      },
+      {
+        "verb_stem_ending": "Consonant except ㄹ",
+        "rule": "+ 으면서",
+        "example": "먹다 → 먹으면서"
+      },
+      {
+        "verb_stem_ending": "Final ㄹ",
+        "rule": "+ 면서",
+        "example": "만들다 → 만들면서"
+      }
+    ],
+    "examples": [
+      "가다 → 가면서",
+      "보다 → 보면서",
+      "먹다 → 먹으면서",
+      "읽다 → 읽으면서",
+      "만들다 → 만들면서",
+      "살다 → 살면서",
+      "공부하다 → 공부하면서"
+    ],
+    "important_note": "하다 verbs follow the vowel-ending pattern because the stem is 하 (공부하다 → 공부하면서)."
+  },
+  "sentence_structure": {
+    "pattern": "First action + -(으)면서 + second action",
+    "examples": [
+      {
+        "korean": "음악을 들으면서 공부해요.",
+        "romanization": "Eumageul deureumyeonseo gongbuhaeyo.",
+        "bangla": "গান শুনতে শুনতে পড়াশোনা করি।",
+        "english": "I study while listening to music."
+      },
+      {
+        "korean": "밥을 먹으면서 TV를 봐요.",
+        "romanization": "Babeul meogeumyeonseo TV-reul bwayo.",
+        "bangla": "ভাত খেতে খেতে টিভি দেখি।",
+        "english": "I watch TV while eating."
+      },
+      {
+        "korean": "걸으면서 전화해요.",
+        "romanization": "Georeumyeonseo jeonhwahaeyo.",
+        "bangla": "হাঁটতে হাঁটতে ফোনে কথা বলি।",
+        "english": "I talk on the phone while walking."
+      },
+      {
+        "korean": "한국어를 배우면서 한국 문화를 공부해요.",
+        "romanization": "Hangugeoreul baeumyeonseo hanguk munhwareul gongbuhaeyo.",
+        "bangla": "কোরিয়ান শেখার পাশাপাশি কোরিয়ান সংস্কৃতি পড়াশোনা করি।",
+        "english": "I study Korean culture while learning Korean."
+      }
+    ]
+  },
+  "same_subject_rule": {
+    "rule": "The two actions normally have the same subject.",
+    "valid_example": "저는 음악을 들으면서 공부해요. (I study while listening to music.)",
+    "invalid_split_example": [
+      "저는 공부해요. — I study.",
+      "친구는 음악을 들어요. — My friend listens to music."
+    ],
+    "alternative": "For actions performed by different people, use -는 동안 or -(으)ㄹ 때 depending on the intended meaning."
+  },
+  "comparison_with_go": {
+    "table": [
+      {
+        "grammar": "-고",
+        "meaning": "And / then",
+        "example": "밥을 먹고 공부해요."
+      },
+      {
+        "grammar": "-(으)면서",
+        "meaning": "While doing",
+        "example": "밥을 먹으면서 공부해요."
+      }
+    ],
+    "notes": [
+      "밥을 먹고 공부해요. — I eat and then study. (The sequence can be understood from context.)",
+      "밥을 먹으면서 공부해요. — I study while eating.",
+      "-고 connects actions without necessarily saying they happen simultaneously; -(으)면서 specifically expresses simultaneous actions."
+    ]
+  },
+  "vocabulary": [
+    { "korean": "듣다", "english": "To listen", "bangla": "শোনা" },
+    { "korean": "걷다", "english": "To walk", "bangla": "হাঁটা" },
+    {
+      "korean": "전화하다",
+      "english": "To make a phone call",
+      "bangla": "ফোন করা"
+    },
+    { "korean": "먹다", "english": "To eat", "bangla": "খাওয়া" },
+    { "korean": "보다", "english": "To watch / see", "bangla": "দেখা" },
+    { "korean": "이야기하다", "english": "To talk", "bangla": "কথা বলা" },
+    { "korean": "일하다", "english": "To work", "bangla": "কাজ করা" },
+    { "korean": "운전하다", "english": "To drive", "bangla": "গাড়ি চালানো" },
+    { "korean": "노래하다", "english": "To sing", "bangla": "গান গাওয়া" },
+    { "korean": "웃다", "english": "To laugh", "bangla": "হাসা" }
+  ],
+  "pronunciation_practice": {
+    "korean": "음악을 들으면서 공부해요.",
+    "romanization": "eumageul deureumyeonseo gongbuhaeyo",
+    "notes": [
+      "듣다 becomes 들으면서 because the ㄷ irregular conjugation changes ㄷ to ㄹ before a vowel.",
+      "걷다 becomes 걸으면서 for the same reason.",
+      "먹다 becomes 먹으면서; it is not an irregular verb in this form."
+    ]
+  },
+  "natural_conversation": {
+    "lines": [
+      {
+        "speaker": "민수",
+        "korean": "보통 음악을 들으면서 공부해요?",
+        "english": "Do you usually study while listening to music?"
+      },
+      {
+        "speaker": "지훈",
+        "korean": "네, 음악을 들으면서 공부해요.",
+        "english": "Yes, I study while listening to music."
+      },
+      {
+        "speaker": "민수",
+        "korean": "저는 조용히 공부해요.",
+        "english": "I study quietly."
+      },
+      {
+        "speaker": "지훈",
+        "korean": "아, 그래요? 저는 음악을 들으면서 공부하는 게 좋아요.",
+        "english": "Oh, really? I like studying while listening to music."
+      }
+    ],
+    "new_expression": "-는 게 좋아요 means \"like doing something\" in this example."
+  },
+  "guided_practice": [
+    {
+      "prompt": "I study while listening to music.",
+      "answer": "음악을 들으면서 공부해요."
+    },
+    {
+      "prompt": "I watch television while eating.",
+      "answer": "밥을 먹으면서 TV를 봐요."
+    },
+    { "prompt": "I talk while walking.", "answer": "걸으면서 이야기해요." },
+    {
+      "prompt": "I work while drinking coffee.",
+      "answer": "커피를 마시면서 일해요."
+    },
+    {
+      "prompt": "I learn Korean while watching Korean dramas.",
+      "answer": "한국 드라마를 보면서 한국어를 배워요."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Choose the correct form of 먹다.",
+      "options": ["먹면서", "먹으면서", "먹면서요"]
+    },
+    {
+      "question": "What does 음악을 들으면서 공부해요 mean?",
+      "options": [
+        "I study after listening to music.",
+        "I study while listening to music.",
+        "I don't listen to music."
+      ]
+    },
+    {
+      "question": "Choose the correct form of 만들다.",
+      "options": ["만들으면서", "만들면서", "만들면서요"]
+    },
+    {
+      "question": "Which sentence clearly expresses sequential actions rather than simultaneous actions?",
+      "options": [
+        "밥을 먹으면서 공부해요.",
+        "밥을 먹고 공부해요.",
+        "음악을 들으면서 걸어요."
+      ]
+    },
+    {
+      "question": "What happens to 듣다 in this construction?",
+      "options": ["듣으면서", "들으면서", "듣면서"]
+    }
+  ],
+  "cumulative_revision": [
+    { "lesson": "12", "grammar": "Present", "example": "공부해요" },
+    { "lesson": "13", "grammar": "Negation", "example": "공부 안 해요" },
+    { "lesson": "35", "grammar": "Future", "example": "공부할 거예요" },
+    { "lesson": "36", "grammar": "Ability", "example": "공부할 수 있어요" },
+    { "lesson": "37", "grammar": "Intention", "example": "공부할래요" },
+    { "lesson": "38", "grammar": "Obligation", "example": "공부해야 해요" },
+    {
+      "lesson": "39",
+      "grammar": "Simultaneous actions",
+      "example": "음악을 들으면서 공부해요"
+    }
+  ],
+  "writing_challenge": [
+    "Something you do while listening to music.",
+    "Something you do while eating.",
+    "Something you do while studying Korean."
+  ],
+  "next_lesson": "Lesson 40: -기 전에 and -(으)ㄴ 후에"
+}

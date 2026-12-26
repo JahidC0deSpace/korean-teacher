@@ -1,0 +1,408 @@
+{
+  "id": 28,
+  "series": "Daily Korean",
+  "lesson_number": "28",
+  "level": "A2 · Elementary",
+  "title": "Expressing Plans and Intentions with -(으)려고 하다",
+  "subtitle": "আজ আমরা শিখব কীভাবে কোরিয়ান ভাষায় নিজের পরিকল্পনা, ইচ্ছাকৃত কাজ এবং ভবিষ্যৎ উদ্দেশ্য প্রকাশ করতে হয়।",
+  "todays_goals": [
+    "I'm planning to study Korean.",
+    "I'm going to visit Seoul.",
+    "I'm planning to meet my friend.",
+    "What are you planning to do tomorrow?",
+    "I'm trying to learn Korean."
+  ],
+  "main_pattern": "-(으)려고 하다",
+  "basic_grammar": {
+    "meaning": "Expresses intention or a plan to do something (intend to, plan to, be about to / going to).",
+    "structure": "Verb stem + (으)려고 하다",
+    "lead_example": {
+      "korean": "한국어를 공부하려고 해요.",
+      "romanization": "hangugeoreul gongbuharyeogo haeyo",
+      "bangla": "আমি কোরিয়ান পড়াশোনা করার পরিকল্পনা করছি।",
+      "english": "I'm planning to study Korean.",
+      "breakdown": [
+        { "korean": "한국어를", "meaning": "Korean language (object)" },
+        { "korean": "공부하", "meaning": "Study (verb stem)" },
+        { "korean": "려고", "meaning": "Intention marker" },
+        { "korean": "해요", "meaning": "Do (하다)" }
+      ]
+    },
+    "formation": {
+      "rule_a_vowel_stem": {
+        "addition": "-려고 하다",
+        "table": [
+          {
+            "dictionary_form": "가다",
+            "stem": "가",
+            "correct_form": "가려고 해요"
+          },
+          {
+            "dictionary_form": "오다",
+            "stem": "오",
+            "correct_form": "오려고 해요"
+          },
+          {
+            "dictionary_form": "보다",
+            "stem": "보",
+            "correct_form": "보려고 해요"
+          },
+          {
+            "dictionary_form": "배우다",
+            "stem": "배우",
+            "correct_form": "배우려고 해요"
+          },
+          {
+            "dictionary_form": "마시다",
+            "stem": "마시",
+            "correct_form": "마시려고 해요"
+          },
+          {
+            "dictionary_form": "공부하다",
+            "stem": "공부하",
+            "correct_form": "공부하려고 해요"
+          },
+          {
+            "dictionary_form": "만나다",
+            "stem": "만나",
+            "correct_form": "만나려고 해요"
+          }
+        ],
+        "examples": [
+          "한국에 가려고 해요. — I'm planning to go to Korea.",
+          "친구를 만나려고 해요. — I'm planning to meet a friend."
+        ]
+      },
+      "rule_b_consonant_stem": {
+        "addition": "-으려고 하다",
+        "table": [
+          {
+            "dictionary_form": "먹다",
+            "stem": "먹",
+            "correct_form": "먹으려고 해요"
+          },
+          {
+            "dictionary_form": "읽다",
+            "stem": "읽",
+            "correct_form": "읽으려고 해요"
+          },
+          {
+            "dictionary_form": "받다",
+            "stem": "받",
+            "correct_form": "받으려고 해요"
+          },
+          {
+            "dictionary_form": "찾다",
+            "stem": "찾",
+            "correct_form": "찾으려고 해요"
+          },
+          {
+            "dictionary_form": "입다",
+            "stem": "입",
+            "correct_form": "입으려고 해요"
+          },
+          {
+            "dictionary_form": "만들다",
+            "stem": "만들",
+            "correct_form": "만들려고 해요"
+          }
+        ],
+        "examples": [
+          "밥을 먹으려고 해요. — I'm planning to eat.",
+          "책을 읽으려고 해요. — I'm planning to read a book."
+        ]
+      },
+      "rule_c_r_final_stem": {
+        "rule": "For stems ending in ㄹ, attach -려고 directly.",
+        "examples": [
+          "살다 → 살려고 해요.",
+          "만들다 → 만들려고 해요.",
+          "놀다 → 놀려고 해요."
+        ]
+      }
+    },
+    "practical_examples": [
+      {
+        "korean": "오늘 운동하려고 해요.",
+        "romanization": "oneul undongharyeogo haeyo",
+        "bangla": "আজ ব্যায়াম করার পরিকল্পনা করছি।",
+        "english": "I'm planning to exercise today."
+      },
+      {
+        "korean": "내일 일찍 일어나려고 해요.",
+        "romanization": "naeil iljjik ireonaryeogo haeyo",
+        "bangla": "আগামীকাল সকালে তাড়াতাড়ি ওঠার পরিকল্পনা করছি।",
+        "english": "I'm planning to wake up early tomorrow."
+      },
+      {
+        "korean": "한국어 실력을 향상시키려고 해요.",
+        "romanization": "hangugeo sillyeogeul hyangsangsikiryeogo haeyo",
+        "bangla": "কোরিয়ান ভাষার দক্ষতা উন্নত করার পরিকল্পনা করছি।",
+        "english": "I'm planning to improve my Korean skills."
+      },
+      {
+        "korean": "주말에 영화를 보려고 해요.",
+        "romanization": "jumare yeonghwareul boryeogo haeyo",
+        "bangla": "সপ্তাহান্তে সিনেমা দেখার পরিকল্পনা করছি।",
+        "english": "I'm planning to watch a movie on the weekend."
+      },
+      {
+        "korean": "돈을 모으려고 해요.",
+        "romanization": "doneul moeuryeogo haeyo",
+        "bangla": "টাকা জমানোর পরিকল্পনা করছি।",
+        "english": "I'm planning to save money."
+      }
+    ]
+  },
+  "comparisons": {
+    "want_vs_plan": [
+      {
+        "grammar": "-고 싶어요",
+        "meaning": "Want to do (desire)",
+        "example": "한국에 가고 싶어요."
+      },
+      {
+        "grammar": "-(으)려고 해요",
+        "meaning": "Plan or intend to do (intention)",
+        "example": "한국에 가려고 해요."
+      }
+    ],
+    "three_future_expressions": [
+      {
+        "expression": "-고 싶어요",
+        "main_idea": "Desire",
+        "example": "공부하고 싶어요."
+      },
+      {
+        "expression": "-(으)려고 해요",
+        "main_idea": "Intention / plan",
+        "example": "공부하려고 해요."
+      },
+      {
+        "expression": "-(으)ㄹ 거예요",
+        "main_idea": "Future prediction or intention",
+        "example": "공부할 거예요."
+      }
+    ],
+    "combined_example": "한국에 가고 싶어서 돈을 모으려고 해요. — I want to go to Korea, so I'm planning to save money."
+  },
+  "asking_about_plans": {
+    "questions": [
+      "내일 뭐 하려고 해요? — What are you planning to do tomorrow?",
+      "주말에 어디에 가려고 해요? — Where are you planning to go on the weekend?",
+      "왜 한국어를 배우려고 해요? — Why are you planning to learn Korean?",
+      "무엇을 사려고 해요? — What are you planning to buy?"
+    ],
+    "question_vocabulary": [
+      { "korean": "뭐", "english": "What", "bangla": "কী" },
+      { "korean": "어디", "english": "Where", "bangla": "কোথায়" },
+      { "korean": "왜", "english": "Why", "bangla": "কেন" },
+      { "korean": "언제", "english": "When", "bangla": "কখন" },
+      { "korean": "누구", "english": "Who", "bangla": "কে" },
+      { "korean": "어떻게", "english": "How", "bangla": "কীভাবে" }
+    ],
+    "sample_conversation": [
+      {
+        "speaker": "A",
+        "korean": "이번 주말에 뭐 하려고 해요?",
+        "english": "What are you planning to do this weekend?"
+      },
+      {
+        "speaker": "B",
+        "korean": "친구를 만나려고 해요.",
+        "english": "I'm planning to meet a friend."
+      },
+      {
+        "speaker": "A",
+        "korean": "어디에서 만날 거예요?",
+        "english": "Where will you meet?"
+      },
+      {
+        "speaker": "B",
+        "korean": "카페에서 만나려고 해요.",
+        "english": "I'm planning to meet at a café."
+      }
+    ]
+  },
+  "negation_and_past_intention": {
+    "negation_examples": [
+      "오늘은 밖에 나가려고 하지 않아요. — I'm not planning to go outside today.",
+      "한국어 공부를 포기하려고 하지 않아요. — I'm not planning to give up studying Korean.",
+      "오늘은 운동하려고 했지만 시간이 없어요. — I planned to exercise today, but I don't have time."
+    ],
+    "past_intention": {
+      "pattern": "-(으)려고 했어요 = Was planning to / intended to",
+      "examples": [
+        "가려고 했어요. — I was planning to go.",
+        "먹으려고 했어요. — I was planning to eat.",
+        "공부하려고 했어요. — I was planning to study."
+      ]
+    }
+  },
+  "pronunciation_workshop": [
+    {
+      "korean": "가려고 해요",
+      "pronunciation": "[가려고 해요]",
+      "romanization": "garyeogo haeyo",
+      "bangla_approx": "গারিয়গো হেয়ো",
+      "meaning": "I'm planning to go."
+    },
+    {
+      "korean": "먹으려고 해요",
+      "pronunciation": "[머그려고 해요]",
+      "romanization": "meogeuryeogo haeyo",
+      "bangla_approx": "মগুরিয়গো হেয়ো",
+      "meaning": "I'm planning to eat."
+    },
+    {
+      "korean": "만나려고 해요",
+      "pronunciation": "[만나려고 해요]",
+      "romanization": "mannaryeogo haeyo",
+      "bangla_approx": "মান্নারিয়গো হেয়ো",
+      "meaning": "I'm planning to meet."
+    },
+    {
+      "korean": "공부하려고 해요",
+      "pronunciation": "[공부하려고 해요]",
+      "romanization": "gongbuharyeogo haeyo",
+      "bangla_approx": "গংবুহারিয়গো হেয়ো",
+      "meaning": "I'm planning to study."
+    }
+  ],
+  "vocabulary": [
+    { "korean": "계획", "english": "Plan", "bangla": "পরিকল্পনা" },
+    { "korean": "계획하다", "english": "To plan", "bangla": "পরিকল্পনা করা" },
+    { "korean": "목표", "english": "Goal", "bangla": "লক্ষ্য" },
+    {
+      "korean": "준비하다",
+      "english": "To prepare",
+      "bangla": "প্রস্তুতি নেওয়া"
+    },
+    { "korean": "시작하다", "english": "To start", "bangla": "শুরু করা" },
+    { "korean": "끝내다", "english": "To finish", "bangla": "শেষ করা" },
+    { "korean": "방문하다", "english": "To visit", "bangla": "পরিদর্শন করা" },
+    { "korean": "신청하다", "english": "To apply", "bangla": "আবেদন করা" },
+    {
+      "korean": "저축하다",
+      "english": "To save money",
+      "bangla": "সঞ্চয় করা"
+    },
+    {
+      "korean": "운동하다",
+      "english": "To exercise",
+      "bangla": "ব্যায়াম করা"
+    },
+    {
+      "korean": "취업하다",
+      "english": "To get a job",
+      "bangla": "চাকরি পাওয়া"
+    },
+    { "korean": "여행하다", "english": "To travel", "bangla": "ভ্রমণ করা" },
+    {
+      "korean": "도전하다",
+      "english": "To challenge oneself",
+      "bangla": "চ্যালেঞ্জ নেওয়া"
+    },
+    { "korean": "연습하다", "english": "To practise", "bangla": "অনুশীলন করা" },
+    { "korean": "향상시키다", "english": "To improve", "bangla": "উন্নত করা" }
+  ],
+  "useful_expressions": [
+    "계획이 있어요. — I have a plan.",
+    "아직 계획이 없어요. — I don't have a plan yet.",
+    "열심히 공부하려고 해요. — I'm planning to study hard.",
+    "새로운 것을 배우려고 해요. — I'm planning to learn something new.",
+    "목표를 이루려고 해요. — I'm planning to achieve my goal."
+  ],
+  "guided_practice": [
+    "I'm planning to study Korean today.",
+    "I'm planning to visit Seoul tomorrow.",
+    "I'm planning to meet my friend.",
+    "I'm planning to eat Korean food.",
+    "I'm planning to read a book.",
+    "What are you planning to do tomorrow?",
+    "I'm planning to save money.",
+    "I was planning to go, but I couldn't.",
+    "I'm planning to improve my Korean skills.",
+    "I want to go to Korea, so I'm planning to study Korean."
+  ],
+  "quiz": [
+    {
+      "question": "What does -(으)려고 하다 express?",
+      "options": ["Past experience", "Intention or plan", "A reason"]
+    },
+    {
+      "question": "What is the correct form of 가다?",
+      "options": ["가으려고 해요", "가려고 해요", "간려고 해요"]
+    },
+    {
+      "question": "What is the correct form of 먹다?",
+      "options": ["먹려고 해요", "먹으려고 해요", "먹ㄴ려고 해요"]
+    },
+    {
+      "question": "What is the difference between 공부하고 싶어요 and 공부하려고 해요?",
+      "options": [
+        "They are always identical",
+        "The first means want to; the second means intend to",
+        "The first is past tense"
+      ]
+    },
+    {
+      "question": "How do you ask 'What are you planning to do tomorrow?'",
+      "options": [
+        "내일 뭐 했어요?",
+        "내일 뭐 하려고 해요?",
+        "내일 뭐 하고 싶었어요?"
+      ]
+    },
+    {
+      "question": "What does 가려고 했어요 mean?",
+      "options": ["I went", "I want to go", "I was planning to go"]
+    },
+    {
+      "question": "Which is correct for a ㄹ-ending stem like 살다?",
+      "options": ["살으려고 해요", "살려고 해요", "산려고 해요"]
+    }
+  ],
+  "cumulative_revision": [
+    { "lesson": "23", "grammar": "-고 싶어요", "function": "Want to" },
+    { "lesson": "24", "grammar": "-아/어서", "function": "Because / so" },
+    { "lesson": "25", "grammar": "-지만", "function": "But / although" },
+    { "lesson": "26", "grammar": "-(으)면", "function": "If / when" },
+    {
+      "lesson": "27",
+      "grammar": "-(으)ㄴ 적이 있어요",
+      "function": "Have experienced"
+    },
+    {
+      "lesson": "28",
+      "grammar": "-(으)려고 해요",
+      "function": "Intend / plan to"
+    }
+  ],
+  "final_reading_challenge": {
+    "korean": "저는 한국어를 더 잘하고 싶어요. 그래서 매일 공부하려고 해요. 시간이 있으면 한국 영화를 보려고 해요. 한국에 가 본 적은 없지만 언젠가 꼭 방문하려고 해요.",
+    "bangla": "আমি কোরিয়ান ভাষায় আরও ভালো হতে চাই। তাই প্রতিদিন পড়াশোনা করার পরিকল্পনা করছি। সময় থাকলে কোরিয়ান সিনেমা দেখার পরিকল্পনা করছি। আগে কখনো কোরিয়ায় যাইনি, কিন্তু একদিন অবশ্যই সেখানে যাওয়ার পরিকল্পনা করছি।",
+    "english": "I want to become better at Korean. So I'm planning to study every day. If I have time, I'm planning to watch Korean movies. I've never been to Korea, but I intend to visit someday.",
+    "patterns": [
+      "잘하고 싶어요 — Desire.",
+      "공부하려고 해요 — Intention.",
+      "시간이 있으면 — Condition.",
+      "본 적이 없어요 / 가 본 적은 없지만 — Experience and contrast.",
+      "방문하려고 해요 — Plan."
+    ]
+  },
+  "independent_writing_assignment": [
+    "What you are planning to do tomorrow.",
+    "Why you are learning Korean.",
+    "What you want to achieve in the future.",
+    "What you are planning to do if you have free time.",
+    "Whether you are planning to visit Korea."
+  ],
+  "essential_takeaway": [
+    "가고 싶어요 = I want to go.",
+    "가려고 해요 = I'm planning to go.",
+    "갈 거예요 = I will go.",
+    "가려고 했어요 = I was planning to go."
+  ],
+  "next_lesson": "Lesson 29: Expressing Ability and Inability with -(으)ㄹ 수 있다/없다"
+}

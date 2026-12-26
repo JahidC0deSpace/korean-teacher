@@ -1,0 +1,264 @@
+{
+  "id": 32,
+  "series": "Daily Korean",
+  "lesson_number": "32",
+  "level": "A2 · Beginner to lower-intermediate",
+  "title": "Expressing What You Want to Do",
+  "focus": "Everyday conversation",
+  "todays_goals": [
+    "I want to eat.",
+    "I want to learn Korean.",
+    "I want to travel to Korea.",
+    "He wants to study.",
+    "What do you want to do?"
+  ],
+  "grammar_1_go_sipeoyo": {
+    "pattern": "-고 싶어요",
+    "meaning": "I want to…",
+    "formation": "Take the verb stem and attach -고 싶어요 directly (no vowel change needed).",
+    "table": [
+      {
+        "dictionary_form": "가다 — to go",
+        "verb_stem": "가",
+        "want_to": "가고 싶어요"
+      },
+      {
+        "dictionary_form": "먹다 — to eat",
+        "verb_stem": "먹",
+        "want_to": "먹고 싶어요"
+      },
+      {
+        "dictionary_form": "보다 — to watch",
+        "verb_stem": "보",
+        "want_to": "보고 싶어요"
+      },
+      {
+        "dictionary_form": "배우다 — to learn",
+        "verb_stem": "배우",
+        "want_to": "배우고 싶어요"
+      },
+      {
+        "dictionary_form": "공부하다 — to study",
+        "verb_stem": "공부하",
+        "want_to": "공부하고 싶어요"
+      },
+      {
+        "dictionary_form": "마시다 — to drink",
+        "verb_stem": "마시",
+        "want_to": "마시고 싶어요"
+      },
+      {
+        "dictionary_form": "여행하다 — to travel",
+        "verb_stem": "여행하",
+        "want_to": "여행하고 싶어요"
+      }
+    ],
+    "examples": [
+      {
+        "korean": "한국어를 배우고 싶어요.",
+        "english": "I want to learn Korean.",
+        "bangla": "আমি কোরিয়ান শিখতে চাই।"
+      },
+      {
+        "korean": "김밥을 먹고 싶어요.",
+        "english": "I want to eat gimbap.",
+        "bangla": "আমি কিমবাপ খেতে চাই।"
+      },
+      {
+        "korean": "한국에 가고 싶어요.",
+        "english": "I want to go to Korea.",
+        "bangla": "আমি কোরিয়ায় যেতে চাই।"
+      },
+      {
+        "korean": "물을 마시고 싶어요.",
+        "english": "I want to drink water.",
+        "bangla": "আমি পানি পান করতে চাই।"
+      }
+    ],
+    "pronunciation_point": {
+      "korean": "싶어요",
+      "approx": "[시퍼요]",
+      "bangla_approx": "শিপ-অ-য়ো",
+      "english_guide": "shi-peo-yo",
+      "note": "The final ㅂ links into the following vowel and changes the audible pronunciation."
+    }
+  },
+  "asking_wants": {
+    "lead_question": {
+      "korean": "뭐 하고 싶어요?",
+      "english": "What do you want to do?",
+      "bangla": "আপনি কী করতে চান?",
+      "pronunciation": "মও হাগো শিপওয়ো?"
+    },
+    "table": [
+      {
+        "korean": "뭐 먹고 싶어요?",
+        "english": "What do you want to eat?",
+        "bangla": "কী খেতে চান?"
+      },
+      {
+        "korean": "어디에 가고 싶어요?",
+        "english": "Where do you want to go?",
+        "bangla": "কোথায় যেতে চান?"
+      },
+      {
+        "korean": "뭘 배우고 싶어요?",
+        "english": "What do you want to learn?",
+        "bangla": "কী শিখতে চান?"
+      },
+      {
+        "korean": "어떤 영화를 보고 싶어요?",
+        "english": "What kind of movie do you want to watch?",
+        "bangla": "কেমন সিনেমা দেখতে চান?"
+      }
+    ],
+    "note": "뭘 is a contracted form of 무엇을, meaning \"what\" as an object."
+  },
+  "other_peoples_desires": {
+    "pattern": "-고 싶어 해요",
+    "note": "-고 싶어요 is normally for the speaker's own desire; -고 싶어 해요 is the common neutral way to describe another person's expressed desire.",
+    "examples": [
+      {
+        "korean": "저는 한국에 가고 싶어요.",
+        "english": "I want to go to Korea.",
+        "bangla": "আমি কোরিয়ায় যেতে চাই।"
+      },
+      {
+        "korean": "친구는 한국에 가고 싶어 해요.",
+        "english": "My friend wants to go to Korea.",
+        "bangla": "আমার বন্ধু কোরিয়ায় যেতে চায়।"
+      }
+    ],
+    "comparison_table": [
+      {
+        "person": "Myself",
+        "korean": "저는 쉬고 싶어요.",
+        "meaning": "I want to rest."
+      },
+      {
+        "person": "My friend",
+        "korean": "친구는 쉬고 싶어 해요.",
+        "meaning": "My friend wants to rest."
+      },
+      {
+        "person": "My brother",
+        "korean": "형은 게임하고 싶어 해요.",
+        "meaning": "My older brother wants to play games."
+      },
+      {
+        "person": "My sister",
+        "korean": "언니는 여행하고 싶어 해요.",
+        "meaning": "My older sister wants to travel."
+      }
+    ]
+  },
+  "vocabulary": [
+    { "korean": "여행하다", "english": "to travel", "bangla": "ভ্রমণ করা" },
+    { "korean": "만나다", "english": "to meet", "bangla": "দেখা করা" },
+    { "korean": "쉬다", "english": "to rest", "bangla": "বিশ্রাম নেওয়া" },
+    { "korean": "배우다", "english": "to learn", "bangla": "শেখা" },
+    {
+      "korean": "운동하다",
+      "english": "to exercise",
+      "bangla": "ব্যায়াম করা"
+    },
+    { "korean": "요리하다", "english": "to cook", "bangla": "রান্না করা" },
+    { "korean": "친구", "english": "friend", "bangla": "বন্ধু" },
+    { "korean": "음식", "english": "food", "bangla": "খাবার" }
+  ],
+  "natural_conversation": {
+    "lines": [
+      {
+        "speaker": "민수",
+        "korean": "주말에 뭐 하고 싶어요?",
+        "english": "What do you want to do on the weekend?"
+      },
+      {
+        "speaker": "지훈",
+        "korean": "영화를 보고 싶어요. 그리고 맛있는 음식을 먹고 싶어요.",
+        "english": "I want to watch a movie. And I want to eat delicious food."
+      },
+      {
+        "speaker": "민수",
+        "korean": "좋아요! 제 친구도 영화를 보고 싶어 해요.",
+        "english": "Great! My friend also wants to watch a movie."
+      },
+      {
+        "speaker": "지훈",
+        "korean": "그럼 같이 영화를 볼까요?",
+        "english": "Then shall we watch a movie together?"
+      }
+    ],
+    "grammar_combination": [
+      "보고 싶어요 — I want to watch.",
+      "보고 싶어 해요 — My friend wants to watch.",
+      "볼까요? — Shall we watch?"
+    ]
+  },
+  "grammar_comparison": [
+    { "korean": "먹어요", "meaning": "I eat / I am eating" },
+    { "korean": "먹고 싶어요", "meaning": "I want to eat" },
+    { "korean": "먹을까요?", "meaning": "Shall we eat?" },
+    { "korean": "먹읍시다", "meaning": "Let's eat" },
+    { "korean": "먹을 거예요", "meaning": "I will eat" },
+    { "korean": "먹고 싶어 해요", "meaning": "He/she wants to eat" }
+  ],
+  "guided_practice": [
+    "I want to study Korean.",
+    "I want to drink coffee.",
+    "What do you want to eat?",
+    "My friend wants to travel.",
+    "My younger brother wants to play games."
+  ],
+  "quiz": [
+    {
+      "question": "How do you say “I want to go”?",
+      "options": ["가고 싶어요", "가요", "갑시다"]
+    },
+    {
+      "question": "What does 친구는 먹고 싶어 해요 mean?",
+      "options": [
+        "I want to eat with my friend.",
+        "My friend wants to eat.",
+        "Let's eat with a friend."
+      ]
+    },
+    {
+      "question": "Choose the correct form of 배우다.",
+      "options": ["배워고 싶어요", "배우고 싶어요", "배우어요 싶어요"]
+    },
+    {
+      "question": "How do you ask “What do you want to do?”",
+      "options": ["뭐 했어요?", "뭐 하고 싶어요?", "뭐 할 거예요?"]
+    },
+    {
+      "question": "Which sentence means “I want to go to Korea”?",
+      "options": [
+        "한국에 가고 싶어요.",
+        "한국에서 가고 싶어요.",
+        "한국을 가고 싶어요."
+      ]
+    }
+  ],
+  "speaking_and_writing_assignment": [
+    "Something you want to eat.",
+    "Something you want to learn.",
+    "A country you want to visit.",
+    "Something your friend wants to do.",
+    "Ask another person what they want to do."
+  ],
+  "cumulative_revision": [
+    "한국에 가요. — I go to Korea.",
+    "한국에 안 가요. — I don't go to Korea.",
+    "한국에 못 가요. — I can't go to Korea.",
+    "한국에 가고 싶어요. — I want to go to Korea.",
+    "한국에 갈까요? — Shall we go to Korea?"
+  ],
+  "learning_targets": [
+    "Express your own desires with -고 싶어요.",
+    "Describe another person's desire with -고 싶어 해요.",
+    "Ask what someone wants to do.",
+    "Combine desire grammar with particles and previously learned verb endings."
+  ],
+  "next_lesson": "Lesson 33: Expressing reasons with -아/어서 — learning how to say “because,” “so,” and connect two related actions naturally."
+}

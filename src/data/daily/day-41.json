@@ -1,0 +1,284 @@
+{
+  "id": 41,
+  "series": "Daily Korean",
+  "lesson_number": "41",
+  "level": "A2 · Beginner to lower-intermediate",
+  "title": "Talking about time: -(으)ㄹ 때",
+  "focus": "Grammar + everyday conversation",
+  "todays_goals": [
+    "I study Korean when I have free time.",
+    "When I was young, I liked cartoons.",
+    "Call me when you arrive.",
+    "I listen to music when I exercise."
+  ],
+  "main_grammar": {
+    "pattern": "-(으)ㄹ 때",
+    "english": "when / whenever / at the time of",
+    "bangla": "যখন / কোনো সময়ে / যখন কোনো কাজ ঘটে",
+    "formation_rules": [
+      {
+        "stem_ending": "Vowel or ㄹ",
+        "add": "+ ㄹ 때",
+        "examples": ["가다 → 갈 때", "보다 → 볼 때", "살다 → 살 때"]
+      },
+      {
+        "stem_ending": "Another consonant",
+        "add": "+ 을 때",
+        "examples": ["먹다 → 먹을 때", "읽다 → 읽을 때", "좋다 → 좋을 때"]
+      }
+    ],
+    "examples_table": [
+      {
+        "korean": "먹을 때",
+        "bangla": "খাওয়ার সময়",
+        "english": "When eating"
+      },
+      { "korean": "갈 때", "bangla": "যাওয়ার সময়", "english": "When going" },
+      {
+        "korean": "공부할 때",
+        "bangla": "পড়াশোনা করার সময়",
+        "english": "When studying"
+      },
+      {
+        "korean": "읽을 때",
+        "bangla": "পড়ার সময়",
+        "english": "When reading"
+      },
+      {
+        "korean": "운동할 때",
+        "bangla": "ব্যায়াম করার সময়",
+        "english": "When exercising"
+      }
+    ]
+  },
+  "complete_sentences": [
+    {
+      "korean": "시간이 있을 때 한국어를 공부해요.",
+      "bangla": "যখন সময় থাকে, তখন কোরিয়ান পড়ি।",
+      "english": "I study Korean when I have time.",
+      "breakdown": [
+        "시간 = time",
+        "이 = subject particle",
+        "있다 = to exist / to have",
+        "있을 때 = when there is / when I have",
+        "한국어를 공부해요 = study Korean"
+      ]
+    },
+    {
+      "korean": "밥을 먹을 때 물을 마셔요.",
+      "bangla": "খাওয়ার সময় পানি পান করি।",
+      "english": "I drink water when eating."
+    },
+    {
+      "korean": "학교에 갈 때 버스를 타요.",
+      "bangla": "স্কুলে যাওয়ার সময় বাসে উঠি।",
+      "english": "I take the bus when going to school."
+    },
+    {
+      "korean": "힘들 때 음악을 들어요.",
+      "bangla": "যখন কষ্ট হয়, তখন গান শুনি।",
+      "english": "I listen to music when things are difficult."
+    }
+  ],
+  "adjective_usage": [
+    "힘들다 → 힘들 때 = when tired / when things are difficult",
+    "바쁘다 → 바쁠 때 = when busy",
+    "좋다 → 좋을 때 = when good"
+  ],
+  "past_tense_form": {
+    "pattern": "-았/었을 때",
+    "structure": "Past-tense verb/adjective + 때",
+    "table": [
+      { "base": "가다", "past_ttae": "갔을 때", "meaning": "When I went" },
+      { "base": "먹다", "past_ttae": "먹었을 때", "meaning": "When I ate" },
+      {
+        "base": "공부하다",
+        "past_ttae": "공부했을 때",
+        "meaning": "When I studied"
+      },
+      {
+        "base": "어리다",
+        "past_ttae": "어렸을 때",
+        "meaning": "When I was young"
+      },
+      {
+        "base": "바쁘다",
+        "past_ttae": "바빴을 때",
+        "meaning": "When I was busy"
+      }
+    ],
+    "examples": [
+      {
+        "korean": "어렸을 때 만화를 좋아했어요.",
+        "bangla": "ছোটবেলায় কার্টুন পছন্দ করতাম।",
+        "english": "I liked cartoons when I was young."
+      },
+      {
+        "korean": "한국에 갔을 때 김치를 먹었어요.",
+        "bangla": "কোরিয়ায় গিয়েছিলাম যখন, তখন কিমচি খেয়েছিলাম।",
+        "english": "I ate kimchi when I went to Korea."
+      },
+      {
+        "korean": "시험을 봤을 때 정말 긴장했어요.",
+        "bangla": "পরীক্ষা দেওয়ার সময় খুব নার্ভাস ছিলাম।",
+        "english": "I was really nervous when I took the exam."
+      }
+    ]
+  },
+  "distinction_before_when_after": {
+    "comparison": [
+      {
+        "grammar": "-기 전에",
+        "example": "먹기 전에",
+        "meaning": "Before eating"
+      },
+      {
+        "grammar": "-(으)ㄹ 때",
+        "example": "먹을 때",
+        "meaning": "When eating"
+      },
+      {
+        "grammar": "-(으)ㄴ 후에",
+        "example": "먹은 후에",
+        "meaning": "After eating"
+      }
+    ],
+    "notes": [
+      "-기 전에 = before doing something (자기 전에 책을 읽어요. — I read a book before sleeping.)",
+      "-(으)ㄹ 때 = when doing something (잘 때 음악을 들어요. — I listen to music when sleeping.)"
+    ]
+  },
+  "useful_expressions": [
+    {
+      "korean": "시간이 있을 때",
+      "english": "When I have time",
+      "bangla": "যখন সময় থাকে"
+    },
+    {
+      "korean": "시간이 없을 때",
+      "english": "When I don't have time",
+      "bangla": "যখন সময় থাকে না"
+    },
+    {
+      "korean": "집에 갈 때",
+      "english": "When going home",
+      "bangla": "বাসায় যাওয়ার সময়"
+    },
+    {
+      "korean": "잠을 잘 때",
+      "english": "When sleeping",
+      "bangla": "ঘুমানোর সময়"
+    },
+    {
+      "korean": "친구를 만날 때",
+      "english": "When meeting a friend",
+      "bangla": "বন্ধুর সঙ্গে দেখা করার সময়"
+    },
+    {
+      "korean": "기분이 좋을 때",
+      "english": "When feeling good",
+      "bangla": "মন ভালো থাকলে"
+    },
+    {
+      "korean": "비가 올 때",
+      "english": "When it rains",
+      "bangla": "যখন বৃষ্টি হয়"
+    },
+    { "korean": "아플 때", "english": "When sick", "bangla": "অসুস্থ হলে" }
+  ],
+  "mini_conversation": [
+    {
+      "speaker": "지수",
+      "korean": "시간이 있을 때 뭐 해요?",
+      "english": "When you have free time, what do you do?"
+    },
+    {
+      "speaker": "민수",
+      "korean": "한국어를 공부해요.",
+      "english": "I study Korean."
+    },
+    {
+      "speaker": "지수",
+      "korean": "피곤할 때는 뭐 해요?",
+      "english": "What do you do when you're tired?"
+    },
+    {
+      "speaker": "민수",
+      "korean": "음악을 들어요.",
+      "english": "I listen to music."
+    },
+    {
+      "speaker": "지수",
+      "korean": "어렸을 때도 음악을 좋아했어요?",
+      "english": "Did you also like music when you were young?"
+    },
+    {
+      "speaker": "민수",
+      "korean": "네, 어렸을 때 음악을 정말 좋아했어요.",
+      "english": "Yes, I really liked music when I was young."
+    }
+  ],
+  "pronunciation_practice": {
+    "korean": "시간이 있을 때 한국어를 공부해요.",
+    "romanization": "sigani isseul ttae hangugeoreul gongbuhaeyo",
+    "notes": [
+      "때 begins with a tense ㄸ sound (stronger and tighter than ordinary ㄷ).",
+      "있을 contains a double final consonant; focus on its connected pronunciation.",
+      "Speak in natural syllable groups rather than separating every syllable."
+    ]
+  },
+  "quiz": [
+    {
+      "question": "What is the correct form of 먹다 + 때?",
+      "options": ["먹ㄹ 때", "먹을 때", "먹는 때"]
+    },
+    {
+      "question": "What is the correct form of 가다 + 때?",
+      "options": ["갈 때", "가을 때", "간 때"]
+    },
+    {
+      "question": "What does 어렸을 때 mean?",
+      "options": [
+        "When I will be young",
+        "Before being young",
+        "When I was young"
+      ]
+    },
+    {
+      "question": "Which sentence means 'I study Korean when I have time'?",
+      "options": [
+        "시간이 있을 때 한국어를 공부해요.",
+        "시간이 있기 전에 한국어를 공부해요.",
+        "시간이 있는 후에 한국어를 공부해요."
+      ]
+    },
+    {
+      "question": "Which expression means 'before sleeping'?",
+      "options": ["잘 때", "잔 후에", "자기 전에"]
+    }
+  ],
+  "writing_challenge": [
+    "I listen to music when I am tired.",
+    "I study Korean when I have time.",
+    "When I was young, I liked football.",
+    "I drink coffee when I work.",
+    "I stay home when it rains."
+  ],
+  "cumulative_grammar_tracker": [
+    {
+      "lesson": "37",
+      "grammar": "-(으)ㄹ래요",
+      "main_use": "Intention / willingness"
+    },
+    { "lesson": "38", "grammar": "-아/어야 해요", "main_use": "Obligation" },
+    {
+      "lesson": "39",
+      "grammar": "-(으)면서",
+      "main_use": "Simultaneous actions"
+    },
+    { "lesson": "40", "grammar": "-기 전에", "main_use": "Before" },
+    { "lesson": "40", "grammar": "-(으)ㄴ 후에", "main_use": "After" },
+    { "lesson": "41", "grammar": "-(으)ㄹ 때", "main_use": "When" }
+  ],
+  "next_lesson": "Lesson 42 — -(으)ㄹ 때 vs -는 동안 (distinguishing 'when' from 'while/during')"
+}

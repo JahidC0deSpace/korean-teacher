@@ -1,0 +1,319 @@
+{
+  "id": 37,
+  "series": "Daily Korean",
+  "lesson_number": "37",
+  "level": "A2 · Beginner to lower-intermediate",
+  "title": "Expressing willingness and intentions with -(으)ㄹ래요",
+  "focus": "Speaking + grammar",
+  "main_grammar": {
+    "forms": [
+      {
+        "korean": "-(으)ㄹ래요",
+        "english": "I want to / I'll / would like to",
+        "bangla": "করতে চাই / করব"
+      },
+      {
+        "korean": "-(으)ㄹ래요?",
+        "english": "Would you like to? / Will you?",
+        "bangla": "করতে চাও? / করবেন?"
+      }
+    ],
+    "formation_rules": [
+      { "verb_ending": "Vowel", "rule": "ㄹ래요", "example": "가다 → 갈래요" },
+      {
+        "verb_ending": "Consonant except ㄹ",
+        "rule": "을래요",
+        "example": "먹다 → 먹을래요"
+      },
+      {
+        "verb_ending": "Final ㄹ",
+        "rule": "래요",
+        "example": "만들다 → 만들래요"
+      }
+    ],
+    "practice_examples": [
+      "가다 → 갈래요 — I'll go / I want to go.",
+      "보다 → 볼래요 — I'll watch / I want to watch.",
+      "먹다 → 먹을래요 — I'll eat / I want to eat.",
+      "읽다 → 읽을래요 — I'll read / I want to read.",
+      "만들다 → 만들래요 — I'll make it."
+    ]
+  },
+  "expressing_your_wants": [
+    {
+      "korean": "저는 커피 마실래요.",
+      "romanization": "Jeoneun keopi masillaeyo.",
+      "bangla": "আমি কফি খাব / পান করব।",
+      "english": "I'll have coffee."
+    },
+    {
+      "korean": "오늘 집에 있을래요.",
+      "romanization": "Oneul jibe isseullaeyo.",
+      "bangla": "আজ বাসায় থাকতে চাই।",
+      "english": "I want to stay home today."
+    },
+    {
+      "korean": "한국어를 공부할래요.",
+      "romanization": "Hangugeoreul gongbuhallaeyo.",
+      "bangla": "আমি কোরিয়ান পড়তে চাই।",
+      "english": "I want to study Korean."
+    },
+    {
+      "korean": "이 영화를 볼래요.",
+      "romanization": "I yeonghwareul bollaeyo.",
+      "bangla": "আমি এই সিনেমাটি দেখতে চাই।",
+      "english": "I want to watch this movie."
+    }
+  ],
+  "asking_someone_what_they_want": [
+    {
+      "korean": "뭐 먹을래요?",
+      "romanization": "Mwo meogeullaeyo?",
+      "bangla": "কী খেতে চাও?",
+      "english": "What would you like to eat?"
+    },
+    {
+      "korean": "어디 갈래요?",
+      "romanization": "Eodi gallaeyo?",
+      "bangla": "কোথায় যেতে চাও?",
+      "english": "Where would you like to go?"
+    },
+    {
+      "korean": "같이 공부할래요?",
+      "romanization": "Gachi gongbuhallaeyo?",
+      "bangla": "একসাথে পড়তে চাও?",
+      "english": "Would you like to study together?"
+    }
+  ],
+  "comparison_table": [
+    {
+      "expression": "갈 거예요",
+      "meaning": "I will go",
+      "main_idea": "Future plan or prediction"
+    },
+    {
+      "expression": "갈래요",
+      "meaning": "I want to go / I'll go",
+      "main_idea": "Personal intention or willingness"
+    },
+    {
+      "expression": "갈 수 있어요",
+      "meaning": "I can go",
+      "main_idea": "Ability or possibility"
+    },
+    {
+      "expression": "못 가요",
+      "meaning": "I cannot go",
+      "main_idea": "Inability or circumstances"
+    }
+  ],
+  "comparison_examples": [
+    {
+      "korean": "내일 한국어를 공부할 거예요.",
+      "english": "I will study Korean tomorrow.",
+      "bangla": "আমি আগামীকাল কোরিয়ান পড়ব।",
+      "note": "Future plan."
+    },
+    {
+      "korean": "내일 한국어를 공부할래요.",
+      "english": "I want to study Korean tomorrow.",
+      "bangla": "আমি আগামীকাল কোরিয়ান পড়তে চাই।",
+      "note": "Intention or willingness."
+    },
+    {
+      "korean": "내일 한국어를 공부할 수 있어요.",
+      "english": "I can study Korean tomorrow.",
+      "bangla": "আমি আগামীকাল কোরিয়ান পড়তে পারব।",
+      "note": "Possibility."
+    }
+  ],
+  "negative_form": {
+    "pattern": "안 -(으)ㄹ래요",
+    "examples": [
+      "안 갈래요. — I don't want to go.",
+      "안 먹을래요. — I don't want to eat.",
+      "안 볼래요. — I don't want to watch.",
+      "오늘은 안 나갈래요. — I don't want to go out today."
+    ],
+    "distinction": [
+      "안 갈래요 = I don't want to go.",
+      "못 가요 = I can't go.",
+      "안 갈 거예요 = I won't go / I don't plan to go."
+    ]
+  },
+  "conversation": {
+    "lines": [
+      {
+        "speaker": "민수",
+        "korean": "오늘 저녁에 뭐 할래요?",
+        "english": "What would you like to do this evening?"
+      },
+      {
+        "speaker": "지훈",
+        "korean": "영화를 볼래요.",
+        "english": "I'd like to watch a movie."
+      },
+      {
+        "speaker": "민수",
+        "korean": "같이 볼래요?",
+        "english": "Would you like to watch together?"
+      },
+      {
+        "speaker": "지훈",
+        "korean": "네, 좋아요!",
+        "english": "Yes, sounds good!"
+      },
+      {
+        "speaker": "민수",
+        "korean": "그럼 7시에 만날래요?",
+        "english": "Then shall we meet at 7?"
+      },
+      {
+        "speaker": "지훈",
+        "korean": "네, 그렇게 해요.",
+        "english": "Yes, let's do that."
+      }
+    ],
+    "note": "In natural conversation, -(으)ㄹ래요? can be used to invite or suggest something, but it is not the only way to make suggestions."
+  },
+  "vocabulary": [
+    {
+      "korean": "뭐",
+      "pronunciation_approx": "মুয়ো",
+      "english": "What",
+      "bangla": "কী"
+    },
+    {
+      "korean": "어디",
+      "pronunciation_approx": "অডি",
+      "english": "Where",
+      "bangla": "কোথায়"
+    },
+    {
+      "korean": "같이",
+      "pronunciation_approx": "গাচি",
+      "english": "Together",
+      "bangla": "একসাথে"
+    },
+    {
+      "korean": "저녁",
+      "pronunciation_approx": "জওনিয়ক",
+      "english": "Evening / dinner",
+      "bangla": "সন্ধ্যা / রাতের খাবার"
+    },
+    {
+      "korean": "영화",
+      "pronunciation_approx": "ইয়ংহওয়া",
+      "english": "Movie",
+      "bangla": "সিনেমা"
+    },
+    {
+      "korean": "나가다",
+      "pronunciation_approx": "নাগাদা",
+      "english": "To go out",
+      "bangla": "বাইরে যাওয়া"
+    },
+    {
+      "korean": "만나다",
+      "pronunciation_approx": "মান্নাদা",
+      "english": "To meet",
+      "bangla": "দেখা করা"
+    },
+    {
+      "korean": "쉬다",
+      "pronunciation_approx": "শুইদা",
+      "english": "To rest",
+      "bangla": "বিশ্রাম নেওয়া"
+    },
+    {
+      "korean": "마시다",
+      "pronunciation_approx": "মাসিদা",
+      "english": "To drink",
+      "bangla": "পান করা"
+    },
+    {
+      "korean": "고르다",
+      "pronunciation_approx": "গোরুদা",
+      "english": "To choose",
+      "bangla": "বেছে নেওয়া"
+    }
+  ],
+  "guided_practice": [
+    { "prompt": "I want to eat rice.", "answer": "밥을 먹을래요." },
+    { "prompt": "Would you like to go together?", "answer": "같이 갈래요?" },
+    {
+      "prompt": "I don't want to study today.",
+      "answer": "오늘은 공부 안 할래요."
+    },
+    { "prompt": "What would you like to drink?", "answer": "뭐 마실래요?" },
+    {
+      "prompt": "I want to watch a movie tomorrow.",
+      "answer": "내일 영화를 볼래요."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is the correct form of 가다?",
+      "options": ["가을래요", "갈래요", "가래요"]
+    },
+    {
+      "question": "What does 안 먹을래요 mean?",
+      "options": ["I cannot eat.", "I want to eat.", "I don't want to eat."]
+    },
+    {
+      "question": "Which sentence asks 'What would you like to eat?'",
+      "options": ["뭐 먹을래요?", "뭐 먹을 거예요.", "뭐 먹을 수 있어요?"]
+    },
+    {
+      "question": "Which sentence expresses ability?",
+      "options": ["갈래요.", "갈 거예요.", "갈 수 있어요."]
+    },
+    {
+      "question": "Choose the correct form of 만들다.",
+      "options": ["만들래요", "만들을래요", "만들ㄹ래요"]
+    }
+  ],
+  "cumulative_revision": [
+    {
+      "grammar": "은/는",
+      "example": "저는 학생이에요.",
+      "meaning": "I am a student."
+    },
+    {
+      "grammar": "이/가",
+      "example": "비가 와요.",
+      "meaning": "It is raining."
+    },
+    { "grammar": "을/를", "example": "밥을 먹어요.", "meaning": "I eat rice." },
+    {
+      "grammar": "에",
+      "example": "학교에 가요.",
+      "meaning": "I go to school."
+    },
+    { "grammar": "안", "example": "안 가요.", "meaning": "I don't go." },
+    { "grammar": "못", "example": "못 가요.", "meaning": "I cannot go." },
+    { "grammar": "아요/어요", "example": "먹어요.", "meaning": "I eat." },
+    {
+      "grammar": "-(으)ㄹ 거예요",
+      "example": "갈 거예요.",
+      "meaning": "I will go."
+    },
+    {
+      "grammar": "-(으)ㄹ 수 있어요",
+      "example": "갈 수 있어요.",
+      "meaning": "I can go."
+    },
+    {
+      "grammar": "-(으)ㄹ래요",
+      "example": "갈래요.",
+      "meaning": "I want to go / I'll go."
+    }
+  ],
+  "key_takeaway": [
+    "갈 거예요 — future plan.",
+    "갈 수 있어요 — ability or possibility.",
+    "갈래요 — personal intention or willingness.",
+    "안 갈래요 — I don't want to go."
+  ],
+  "next_lesson": "Lesson 38 — Obligation with -아/어야 해요"
+}
